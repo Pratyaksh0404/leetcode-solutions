@@ -1,6 +1,6 @@
 # Solutions
 
-**Total solved:** 251 &nbsp;|&nbsp; 🟢 Easy: 67 &nbsp;|&nbsp; 🟡 Medium: 138 &nbsp;|&nbsp; 🔴 Hard: 46
+**Total solved:** 252 &nbsp;|&nbsp; 🟢 Easy: 67 &nbsp;|&nbsp; 🟡 Medium: 138 &nbsp;|&nbsp; 🔴 Hard: 47
 
 _Auto-generated. Do not edit by hand — it will be overwritten on the next sync._
 
@@ -523,7 +523,8 @@ _Auto-generated. Do not edit by hand — it will be overwritten on the next sync
 | # | My Solution | Difficulty | Language |
 |---|---|---|---|
 | 1 | [Course Schedule](course-schedule/) | Medium | python3 |
-| 2 | [Shortest Path With At Most K Consecutive Identical Characters](shortest-path-with-at-most-k-consecutive-identical-characters/) | Medium | python3 |
+| 2 | [Process Restricted Friend Requests](process-restricted-friend-requests/) | Hard | python3 |
+| 3 | [Shortest Path With At Most K Consecutive Identical Characters](shortest-path-with-at-most-k-consecutive-identical-characters/) | Medium | python3 |
 
 ## Greatest Common Divisor
 
@@ -1139,6 +1140,7 @@ _Auto-generated. Do not edit by hand — it will be overwritten on the next sync
 | 4 | [Number of Closed Islands](number-of-closed-islands/) | Medium | python3 |
 | 5 | [Number of Islands](number-of-islands/) | Medium | python3 |
 | 6 | [Number of Ways to Reorder Array to Get Same BST](number-of-ways-to-reorder-array-to-get-same-bst/) | Hard | python3 |
+| 7 | [Process Restricted Friend Requests](process-restricted-friend-requests/) | Hard | python3 |
 
 ## Uncategorized
 
