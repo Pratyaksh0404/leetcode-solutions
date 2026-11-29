@@ -3275,5 +3275,17 @@
       "Sorting",
       "Heap (Priority Queue)"
     ]
+  },
+  {
+    "slug": "process-restricted-friend-requests",
+    "title": "Process Restricted Friend Requests",
+    "difficulty": "Hard",
+    "language": "python3",
+    "path": "process-restricted-friend-requests/",
+    "url": "https://leetcode.com/problems/process-restricted-friend-requests/",
+    "topics": [
+      "Union-Find",
+      "Graph Theory"
+    ]
   }
 ]
