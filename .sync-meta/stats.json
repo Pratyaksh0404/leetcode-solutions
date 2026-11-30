@@ -3287,5 +3287,18 @@
       "Union-Find",
       "Graph Theory"
     ]
+  },
+  {
+    "slug": "apply-discount-every-n-orders",
+    "title": "Apply Discount Every n Orders",
+    "difficulty": "Medium",
+    "language": "python3",
+    "path": "apply-discount-every-n-orders/",
+    "url": "https://leetcode.com/problems/apply-discount-every-n-orders/",
+    "topics": [
+      "Array",
+      "Hash Table",
+      "Design"
+    ]
   }
 ]
