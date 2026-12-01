@@ -3300,5 +3300,23 @@
       "Hash Table",
       "Design"
     ]
+  },
+  {
+    "slug": "ugly-number-iii",
+    "title": "Ugly Number III",
+    "difficulty": "Medium",
+    "language": "python3",
+    "path": "ugly-number-iii/",
+    "url": "https://leetcode.com/problems/ugly-number-iii/",
+    "topics": [
+      "Math",
+      "Binary Search",
+      "Combinatorics",
+      "Number Theory",
+      "Least Common Multiple",
+      "Euclidean Algorithm",
+      "Greatest Common Divisor",
+      "Inclusion-Exclusion Principle"
+    ]
   }
 ]
