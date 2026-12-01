@@ -1,6 +1,6 @@
 # Solutions
 
-**Total solved:** 253 &nbsp;|&nbsp; 🟢 Easy: 67 &nbsp;|&nbsp; 🟡 Medium: 139 &nbsp;|&nbsp; 🔴 Hard: 47
+**Total solved:** 254 &nbsp;|&nbsp; 🟢 Easy: 67 &nbsp;|&nbsp; 🟡 Medium: 140 &nbsp;|&nbsp; 🔴 Hard: 47
 
 _Auto-generated. Do not edit by hand — it will be overwritten on the next sync._
 
@@ -222,8 +222,9 @@ _Auto-generated. Do not edit by hand — it will be overwritten on the next sync
 | 35 | [Snapshot Array](snapshot-array/) | Medium | python3 |
 | 36 | [Successful Pairs of Spells and Potions](successful-pairs-of-spells-and-potions/) | Medium | python3 |
 | 37 | [Time Based Key-Value Store](time-based-key-value-store/) | Medium | python3 |
-| 38 | [Valid Perfect Square](valid-perfect-square/) | Easy | python3 |
-| 39 | [Valid Triangle Number](valid-triangle-number/) | Medium | python3 |
+| 38 | [Ugly Number III](ugly-number-iii/) | Medium | python3 |
+| 39 | [Valid Perfect Square](valid-perfect-square/) | Easy | python3 |
+| 40 | [Valid Triangle Number](valid-triangle-number/) | Medium | python3 |
 
 ## Binary Search Tree
 
@@ -326,6 +327,7 @@ _Auto-generated. Do not edit by hand — it will be overwritten on the next sync
 |---|---|---|---|
 | 1 | [Number of Sets of K Non-Overlapping Line Segments](number-of-sets-of-k-non-overlapping-line-segments/) | Medium | python3 |
 | 2 | [Number of Ways to Reorder Array to Get Same BST](number-of-ways-to-reorder-array-to-get-same-bst/) | Hard | python3 |
+| 3 | [Ugly Number III](ugly-number-iii/) | Medium | python3 |
 
 ## Complete Knapsack
 
@@ -493,6 +495,7 @@ _Auto-generated. Do not edit by hand — it will be overwritten on the next sync
 | # | My Solution | Difficulty | Language |
 |---|---|---|---|
 | 1 | [Max Points on a Line](max-points-on-a-line/) | Hard | python3 |
+| 2 | [Ugly Number III](ugly-number-iii/) | Medium | python3 |
 
 ## Fermat's Little Theorem
 
@@ -534,6 +537,7 @@ _Auto-generated. Do not edit by hand — it will be overwritten on the next sync
 |---|---|---|---|
 | 1 | [Max Points on a Line](max-points-on-a-line/) | Hard | python3 |
 | 2 | [Mirror Reflection](mirror-reflection/) | Medium | python3 |
+| 3 | [Ugly Number III](ugly-number-iii/) | Medium | python3 |
 
 ## Greedy
 
@@ -633,6 +637,12 @@ _Auto-generated. Do not edit by hand — it will be overwritten on the next sync
 | 10 | [Shortest Path With At Most K Consecutive Identical Characters](shortest-path-with-at-most-k-consecutive-identical-characters/) | Medium | python3 |
 | 11 | [Sliding Window Maximum](sliding-window-maximum/) | Hard | python3 |
 
+## Inclusion-Exclusion Principle
+
+| # | My Solution | Difficulty | Language |
+|---|---|---|---|
+| 1 | [Ugly Number III](ugly-number-iii/) | Medium | python3 |
+
 ## Interactive
 
 | # | My Solution | Difficulty | Language |
@@ -652,6 +662,7 @@ _Auto-generated. Do not edit by hand — it will be overwritten on the next sync
 | # | My Solution | Difficulty | Language |
 |---|---|---|---|
 | 1 | [Mirror Reflection](mirror-reflection/) | Medium | python3 |
+| 2 | [Ugly Number III](ugly-number-iii/) | Medium | python3 |
 
 ## Linked List
 
@@ -719,8 +730,9 @@ _Auto-generated. Do not edit by hand — it will be overwritten on the next sync
 | 35 | [Smallest Index With Digit Sum Equal to Index](smallest-index-with-digit-sum-equal-to-index/) | Easy | python3 |
 | 36 | [Stone Removal Game](stone-removal-game/) | Easy | python3 |
 | 37 | [Sum of Sortable Integers](sum-of-sortable-integers/) | Hard | python3 |
-| 38 | [Unique Binary Search Trees](unique-binary-search-trees/) | Medium | python3 |
-| 39 | [Valid Perfect Square](valid-perfect-square/) | Easy | python3 |
+| 38 | [Ugly Number III](ugly-number-iii/) | Medium | python3 |
+| 39 | [Unique Binary Search Trees](unique-binary-search-trees/) | Medium | python3 |
+| 40 | [Valid Perfect Square](valid-perfect-square/) | Easy | python3 |
 
 ## Matrix
 
@@ -786,6 +798,7 @@ _Auto-generated. Do not edit by hand — it will be overwritten on the next sync
 | 1 | [Closest Prime Numbers in Range](closest-prime-numbers-in-range/) | Medium | python3 |
 | 2 | [Maximum Subarray With Equal Products](maximum-subarray-with-equal-products/) | Easy | python3 |
 | 3 | [Mirror Reflection](mirror-reflection/) | Medium | python3 |
+| 4 | [Ugly Number III](ugly-number-iii/) | Medium | python3 |
 
 ## Ordered Set
 
