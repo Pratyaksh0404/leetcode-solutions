@@ -1,6 +1,6 @@
 # Solutions
 
-**Total solved:** 254 &nbsp;|&nbsp; 🟢 Easy: 67 &nbsp;|&nbsp; 🟡 Medium: 140 &nbsp;|&nbsp; 🔴 Hard: 47
+**Total solved:** 255 &nbsp;|&nbsp; 🟢 Easy: 67 &nbsp;|&nbsp; 🟡 Medium: 141 &nbsp;|&nbsp; 🔴 Hard: 47
 
 _Auto-generated. Do not edit by hand — it will be overwritten on the next sync._
 
@@ -128,25 +128,26 @@ _Auto-generated. Do not edit by hand — it will be overwritten on the next sync
 | 112 | [Smallest Index With Digit Sum Equal to Index](smallest-index-with-digit-sum-equal-to-index/) | Easy | python3 |
 | 113 | [Smallest Stable Index I](smallest-stable-index-i/) | Easy | python3 |
 | 114 | [Smallest Stable Index II](smallest-stable-index-ii/) | Medium | python3 |
-| 115 | [Smallest Unique Subarray](smallest-unique-subarray/) | Hard | python3 |
-| 116 | [Snapshot Array](snapshot-array/) | Medium | python3 |
-| 117 | [Sort Colors](sort-colors/) | Medium | python3 |
-| 118 | [Spiral Matrix II](spiral-matrix-ii/) | Medium | python3 |
-| 119 | [Subarrays Distinct Element Sum of Squares I](subarrays-distinct-element-sum-of-squares-i/) | Easy | python3 |
-| 120 | [Subarrays Distinct Element Sum of Squares II](subarrays-distinct-element-sum-of-squares-ii/) | Hard | python3 |
-| 121 | [Subsets](subsets/) | Medium | python3 |
-| 122 | [Successful Pairs of Spells and Potions](successful-pairs-of-spells-and-potions/) | Medium | python3 |
-| 123 | [Sum of Sortable Integers](sum-of-sortable-integers/) | Hard | python3 |
-| 124 | [Sum of Squares of Special Elements ](sum-of-squares-of-special-elements/) | Easy | python3 |
-| 125 | [Time Needed to Buy Tickets](time-needed-to-buy-tickets/) | Easy | python3 |
-| 126 | [Trapping Rain Water](trapping-rain-water/) | Hard | python3 |
-| 127 | [Twisted Mirror Path Count](twisted-mirror-path-count/) | Medium | python3 |
-| 128 | [Two-Letter Card Game](two-letter-card-game/) | Medium | python3 |
-| 129 | [Unique 3-Digit Even Numbers](unique-3-digit-even-numbers/) | Easy | python3 |
-| 130 | [Valid Sudoku](valid-sudoku/) | Medium | python3 |
-| 131 | [Valid Triangle Number](valid-triangle-number/) | Medium | python3 |
-| 132 | [Word Break](word-break/) | Medium | python3 |
-| 133 | [Word Search](word-search/) | Medium | python3 |
+| 115 | [Smallest String With Swaps](smallest-string-with-swaps/) | Medium | python3 |
+| 116 | [Smallest Unique Subarray](smallest-unique-subarray/) | Hard | python3 |
+| 117 | [Snapshot Array](snapshot-array/) | Medium | python3 |
+| 118 | [Sort Colors](sort-colors/) | Medium | python3 |
+| 119 | [Spiral Matrix II](spiral-matrix-ii/) | Medium | python3 |
+| 120 | [Subarrays Distinct Element Sum of Squares I](subarrays-distinct-element-sum-of-squares-i/) | Easy | python3 |
+| 121 | [Subarrays Distinct Element Sum of Squares II](subarrays-distinct-element-sum-of-squares-ii/) | Hard | python3 |
+| 122 | [Subsets](subsets/) | Medium | python3 |
+| 123 | [Successful Pairs of Spells and Potions](successful-pairs-of-spells-and-potions/) | Medium | python3 |
+| 124 | [Sum of Sortable Integers](sum-of-sortable-integers/) | Hard | python3 |
+| 125 | [Sum of Squares of Special Elements ](sum-of-squares-of-special-elements/) | Easy | python3 |
+| 126 | [Time Needed to Buy Tickets](time-needed-to-buy-tickets/) | Easy | python3 |
+| 127 | [Trapping Rain Water](trapping-rain-water/) | Hard | python3 |
+| 128 | [Twisted Mirror Path Count](twisted-mirror-path-count/) | Medium | python3 |
+| 129 | [Two-Letter Card Game](two-letter-card-game/) | Medium | python3 |
+| 130 | [Unique 3-Digit Even Numbers](unique-3-digit-even-numbers/) | Easy | python3 |
+| 131 | [Valid Sudoku](valid-sudoku/) | Medium | python3 |
+| 132 | [Valid Triangle Number](valid-triangle-number/) | Medium | python3 |
+| 133 | [Word Break](word-break/) | Medium | python3 |
+| 134 | [Word Search](word-search/) | Medium | python3 |
 
 ## Backtracking
 
@@ -307,7 +308,8 @@ _Auto-generated. Do not edit by hand — it will be overwritten on the next sync
 | 11 | [Perfect Squares](perfect-squares/) | Medium | python3 |
 | 12 | [Remove Invalid Parentheses](remove-invalid-parentheses/) | Hard | python3 |
 | 13 | [Rotting Oranges](rotting-oranges/) | Medium | python3 |
-| 14 | [Word Ladder](word-ladder/) | Hard | python3 |
+| 14 | [Smallest String With Swaps](smallest-string-with-swaps/) | Medium | python3 |
+| 15 | [Word Ladder](word-ladder/) | Hard | python3 |
 
 ## Brute-Force Search
 
@@ -386,8 +388,9 @@ _Auto-generated. Do not edit by hand — it will be overwritten on the next sync
 | 11 | [Number of Closed Islands](number-of-closed-islands/) | Medium | python3 |
 | 12 | [Number of Islands](number-of-islands/) | Medium | python3 |
 | 13 | [Palindromic Path Queries in a Tree](palindromic-path-queries-in-a-tree/) | Hard | python3 |
-| 14 | [Validate Binary Search Tree](validate-binary-search-tree/) | Medium | python3 |
-| 15 | [Word Search](word-search/) | Medium | python3 |
+| 14 | [Smallest String With Swaps](smallest-string-with-swaps/) | Medium | python3 |
+| 15 | [Validate Binary Search Tree](validate-binary-search-tree/) | Medium | python3 |
+| 16 | [Word Search](word-search/) | Medium | python3 |
 
 ## Design
 
@@ -610,16 +613,17 @@ _Auto-generated. Do not edit by hand — it will be overwritten on the next sync
 | 31 | [Ransom Note](ransom-note/) | Easy | python3 |
 | 32 | [Roman to Integer](roman-to-integer/) | Easy | python3 |
 | 33 | [Set Matrix Zeroes](set-matrix-zeroes/) | Medium | python3 |
-| 34 | [Smallest Unique Subarray](smallest-unique-subarray/) | Hard | python3 |
-| 35 | [Snapshot Array](snapshot-array/) | Medium | python3 |
-| 36 | [Subarrays Distinct Element Sum of Squares I](subarrays-distinct-element-sum-of-squares-i/) | Easy | python3 |
-| 37 | [Subarrays Distinct Element Sum of Squares II](subarrays-distinct-element-sum-of-squares-ii/) | Hard | python3 |
-| 38 | [Time Based Key-Value Store](time-based-key-value-store/) | Medium | python3 |
-| 39 | [Two-Letter Card Game](two-letter-card-game/) | Medium | python3 |
-| 40 | [Unique 3-Digit Even Numbers](unique-3-digit-even-numbers/) | Easy | python3 |
-| 41 | [Valid Sudoku](valid-sudoku/) | Medium | python3 |
-| 42 | [Word Break](word-break/) | Medium | python3 |
-| 43 | [Word Ladder](word-ladder/) | Hard | python3 |
+| 34 | [Smallest String With Swaps](smallest-string-with-swaps/) | Medium | python3 |
+| 35 | [Smallest Unique Subarray](smallest-unique-subarray/) | Hard | python3 |
+| 36 | [Snapshot Array](snapshot-array/) | Medium | python3 |
+| 37 | [Subarrays Distinct Element Sum of Squares I](subarrays-distinct-element-sum-of-squares-i/) | Easy | python3 |
+| 38 | [Subarrays Distinct Element Sum of Squares II](subarrays-distinct-element-sum-of-squares-ii/) | Hard | python3 |
+| 39 | [Time Based Key-Value Store](time-based-key-value-store/) | Medium | python3 |
+| 40 | [Two-Letter Card Game](two-letter-card-game/) | Medium | python3 |
+| 41 | [Unique 3-Digit Even Numbers](unique-3-digit-even-numbers/) | Easy | python3 |
+| 42 | [Valid Sudoku](valid-sudoku/) | Medium | python3 |
+| 43 | [Word Break](word-break/) | Medium | python3 |
+| 44 | [Word Ladder](word-ladder/) | Hard | python3 |
 
 ## Heap (Priority Queue)
 
@@ -984,11 +988,12 @@ _Auto-generated. Do not edit by hand — it will be overwritten on the next sync
 | 24 | [Number of Subsequences That Satisfy the Given Sum Condition](number-of-subsequences-that-satisfy-the-given-sum-condition/) | Medium | python3 |
 | 25 | [Permutations II](permutations-ii/) | Medium | python3 |
 | 26 | [Russian Doll Envelopes](russian-doll-envelopes/) | Hard | python3 |
-| 27 | [Sort Colors](sort-colors/) | Medium | python3 |
-| 28 | [Sort List](sort-list/) | Medium | python3 |
-| 29 | [Successful Pairs of Spells and Potions](successful-pairs-of-spells-and-potions/) | Medium | python3 |
-| 30 | [Sum of Sortable Integers](sum-of-sortable-integers/) | Hard | python3 |
-| 31 | [Valid Triangle Number](valid-triangle-number/) | Medium | python3 |
+| 27 | [Smallest String With Swaps](smallest-string-with-swaps/) | Medium | python3 |
+| 28 | [Sort Colors](sort-colors/) | Medium | python3 |
+| 29 | [Sort List](sort-list/) | Medium | python3 |
+| 30 | [Successful Pairs of Spells and Potions](successful-pairs-of-spells-and-potions/) | Medium | python3 |
+| 31 | [Sum of Sortable Integers](sum-of-sortable-integers/) | Hard | python3 |
+| 32 | [Valid Triangle Number](valid-triangle-number/) | Medium | python3 |
 
 ## Stack
 
@@ -1061,14 +1066,15 @@ _Auto-generated. Do not edit by hand — it will be overwritten on the next sync
 | 38 | [Shortest and Lexicographically Smallest Beautiful String](shortest-and-lexicographically-smallest-beautiful-string/) | Medium | python3 |
 | 39 | [Shortest Path With At Most K Consecutive Identical Characters](shortest-path-with-at-most-k-consecutive-identical-characters/) | Medium | python3 |
 | 40 | [Simplify Path](simplify-path/) | Medium | python3 |
-| 41 | [Smallest Subsequence of Distinct Characters](smallest-subsequence-of-distinct-characters/) | Medium | python3 |
-| 42 | [Time Based Key-Value Store](time-based-key-value-store/) | Medium | python3 |
-| 43 | [Two-Letter Card Game](two-letter-card-game/) | Medium | python3 |
-| 44 | [Valid Parentheses](valid-parentheses/) | Easy | python3 |
-| 45 | [Valid Parenthesis String](valid-parenthesis-string/) | Medium | python3 |
-| 46 | [Word Break](word-break/) | Medium | python3 |
-| 47 | [Word Ladder](word-ladder/) | Hard | python3 |
-| 48 | [Word Search](word-search/) | Medium | python3 |
+| 41 | [Smallest String With Swaps](smallest-string-with-swaps/) | Medium | python3 |
+| 42 | [Smallest Subsequence of Distinct Characters](smallest-subsequence-of-distinct-characters/) | Medium | python3 |
+| 43 | [Time Based Key-Value Store](time-based-key-value-store/) | Medium | python3 |
+| 44 | [Two-Letter Card Game](two-letter-card-game/) | Medium | python3 |
+| 45 | [Valid Parentheses](valid-parentheses/) | Easy | python3 |
+| 46 | [Valid Parenthesis String](valid-parenthesis-string/) | Medium | python3 |
+| 47 | [Word Break](word-break/) | Medium | python3 |
+| 48 | [Word Ladder](word-ladder/) | Hard | python3 |
+| 49 | [Word Search](word-search/) | Medium | python3 |
 
 ## Suffix Array
 
@@ -1157,6 +1163,7 @@ _Auto-generated. Do not edit by hand — it will be overwritten on the next sync
 | 5 | [Number of Islands](number-of-islands/) | Medium | python3 |
 | 6 | [Number of Ways to Reorder Array to Get Same BST](number-of-ways-to-reorder-array-to-get-same-bst/) | Hard | python3 |
 | 7 | [Process Restricted Friend Requests](process-restricted-friend-requests/) | Hard | python3 |
+| 8 | [Smallest String With Swaps](smallest-string-with-swaps/) | Medium | python3 |
 
 ## Uncategorized
 
