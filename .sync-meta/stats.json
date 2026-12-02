@@ -3318,5 +3318,22 @@
       "Greatest Common Divisor",
       "Inclusion-Exclusion Principle"
     ]
+  },
+  {
+    "slug": "smallest-string-with-swaps",
+    "title": "Smallest String With Swaps",
+    "difficulty": "Medium",
+    "language": "python3",
+    "path": "smallest-string-with-swaps/",
+    "url": "https://leetcode.com/problems/smallest-string-with-swaps/",
+    "topics": [
+      "Array",
+      "Hash Table",
+      "String",
+      "Depth-First Search",
+      "Breadth-First Search",
+      "Union-Find",
+      "Sorting"
+    ]
   }
 ]
