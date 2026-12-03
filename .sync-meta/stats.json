@@ -3335,5 +3335,20 @@
       "Union-Find",
       "Sorting"
     ]
+  },
+  {
+    "slug": "sort-items-by-groups-respecting-dependencies",
+    "title": "Sort Items by Groups Respecting Dependencies",
+    "difficulty": "Hard",
+    "language": "python3",
+    "path": "sort-items-by-groups-respecting-dependencies/",
+    "url": "https://leetcode.com/problems/sort-items-by-groups-respecting-dependencies/",
+    "topics": [
+      "Depth-First Search",
+      "Breadth-First Search",
+      "Graph Theory",
+      "Topological Sort",
+      "Directed Acyclic Graph"
+    ]
   }
 ]
