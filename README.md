@@ -1,6 +1,6 @@
 # Solutions
 
-**Total solved:** 255 &nbsp;|&nbsp; 🟢 Easy: 67 &nbsp;|&nbsp; 🟡 Medium: 141 &nbsp;|&nbsp; 🔴 Hard: 47
+**Total solved:** 256 &nbsp;|&nbsp; 🟢 Easy: 67 &nbsp;|&nbsp; 🟡 Medium: 141 &nbsp;|&nbsp; 🔴 Hard: 48
 
 _Auto-generated. Do not edit by hand — it will be overwritten on the next sync._
 
@@ -309,7 +309,8 @@ _Auto-generated. Do not edit by hand — it will be overwritten on the next sync
 | 12 | [Remove Invalid Parentheses](remove-invalid-parentheses/) | Hard | python3 |
 | 13 | [Rotting Oranges](rotting-oranges/) | Medium | python3 |
 | 14 | [Smallest String With Swaps](smallest-string-with-swaps/) | Medium | python3 |
-| 15 | [Word Ladder](word-ladder/) | Hard | python3 |
+| 15 | [Sort Items by Groups Respecting Dependencies](sort-items-by-groups-respecting-dependencies/) | Hard | python3 |
+| 16 | [Word Ladder](word-ladder/) | Hard | python3 |
 
 ## Brute-Force Search
 
@@ -389,8 +390,9 @@ _Auto-generated. Do not edit by hand — it will be overwritten on the next sync
 | 12 | [Number of Islands](number-of-islands/) | Medium | python3 |
 | 13 | [Palindromic Path Queries in a Tree](palindromic-path-queries-in-a-tree/) | Hard | python3 |
 | 14 | [Smallest String With Swaps](smallest-string-with-swaps/) | Medium | python3 |
-| 15 | [Validate Binary Search Tree](validate-binary-search-tree/) | Medium | python3 |
-| 16 | [Word Search](word-search/) | Medium | python3 |
+| 15 | [Sort Items by Groups Respecting Dependencies](sort-items-by-groups-respecting-dependencies/) | Hard | python3 |
+| 16 | [Validate Binary Search Tree](validate-binary-search-tree/) | Medium | python3 |
+| 17 | [Word Search](word-search/) | Medium | python3 |
 
 ## Design
 
@@ -410,6 +412,7 @@ _Auto-generated. Do not edit by hand — it will be overwritten on the next sync
 | # | My Solution | Difficulty | Language |
 |---|---|---|---|
 | 1 | [Course Schedule](course-schedule/) | Medium | python3 |
+| 2 | [Sort Items by Groups Respecting Dependencies](sort-items-by-groups-respecting-dependencies/) | Hard | python3 |
 
 ## Divide and Conquer
 
@@ -533,6 +536,7 @@ _Auto-generated. Do not edit by hand — it will be overwritten on the next sync
 | 1 | [Course Schedule](course-schedule/) | Medium | python3 |
 | 2 | [Process Restricted Friend Requests](process-restricted-friend-requests/) | Hard | python3 |
 | 3 | [Shortest Path With At Most K Consecutive Identical Characters](shortest-path-with-at-most-k-consecutive-identical-characters/) | Medium | python3 |
+| 4 | [Sort Items by Groups Respecting Dependencies](sort-items-by-groups-respecting-dependencies/) | Hard | python3 |
 
 ## Greatest Common Divisor
 
@@ -1093,6 +1097,7 @@ _Auto-generated. Do not edit by hand — it will be overwritten on the next sync
 | # | My Solution | Difficulty | Language |
 |---|---|---|---|
 | 1 | [Course Schedule](course-schedule/) | Medium | python3 |
+| 2 | [Sort Items by Groups Respecting Dependencies](sort-items-by-groups-respecting-dependencies/) | Hard | python3 |
 
 ## Tournament Sort
 
