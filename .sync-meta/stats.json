@@ -3350,5 +3350,17 @@
       "Topological Sort",
       "Directed Acyclic Graph"
     ]
+  },
+  {
+    "slug": "first-matching-character-from-both-ends",
+    "title": "First Matching Character From Both Ends",
+    "difficulty": "Easy",
+    "language": "python3",
+    "path": "first-matching-character-from-both-ends/",
+    "url": "https://leetcode.com/problems/first-matching-character-from-both-ends/",
+    "topics": [
+      "Two Pointers",
+      "String"
+    ]
   }
 ]
