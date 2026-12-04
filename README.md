@@ -1,6 +1,6 @@
 # Solutions
 
-**Total solved:** 256 &nbsp;|&nbsp; 🟢 Easy: 67 &nbsp;|&nbsp; 🟡 Medium: 141 &nbsp;|&nbsp; 🔴 Hard: 48
+**Total solved:** 257 &nbsp;|&nbsp; 🟢 Easy: 68 &nbsp;|&nbsp; 🟡 Medium: 141 &nbsp;|&nbsp; 🔴 Hard: 48
 
 _Auto-generated. Do not edit by hand — it will be overwritten on the next sync._
 
@@ -1040,45 +1040,46 @@ _Auto-generated. Do not edit by hand — it will be overwritten on the next sync
 | 8 | [Find All Anagrams in a String](find-all-anagrams-in-a-string/) | Medium | python3 |
 | 9 | [Find Maximum Number of Non Intersecting Substrings](find-maximum-number-of-non-intersecting-substrings/) | Medium | python3 |
 | 10 | [Find Subtree Sizes After Changes](find-subtree-sizes-after-changes/) | Medium | python3 |
-| 11 | [Generate Parentheses](generate-parentheses/) | Medium | python3 |
-| 12 | [Letter Combinations of a Phone Number](letter-combinations-of-a-phone-number/) | Medium | python3 |
-| 13 | [Lexicographically Smallest Permutation Greater Than Target](lexicographically-smallest-permutation-greater-than-target/) | Medium | python3 |
-| 14 | [Longest Almost-Palindromic Substring](longest-almost-palindromic-substring/) | Medium | python3 |
-| 15 | [Longest Palindrome](longest-palindrome/) | Easy | python3 |
-| 16 | [Longest Valid Parentheses](longest-valid-parentheses/) | Hard | python3 |
-| 17 | [Maximum Nesting Depth of the Parentheses](maximum-nesting-depth-of-the-parentheses/) | Easy | python3 |
-| 18 | [Maximum Nesting Depth of Two Valid Parentheses Strings](maximum-nesting-depth-of-two-valid-parentheses-strings/) | Medium | python3 |
-| 19 | [Maximum Number of Non-overlapping Palindrome Substrings](maximum-number-of-non-overlapping-palindrome-substrings/) | Hard | python3 |
-| 20 | [Maximum Number of Non-Overlapping Substrings](maximum-number-of-non-overlapping-substrings/) | Hard | python3 |
-| 21 | [Minimum Add to Make Parentheses Valid](minimum-add-to-make-parentheses-valid/) | Medium | python3 |
-| 22 | [Minimum Changes to Make K Semi-palindromes](minimum-changes-to-make-k-semi-palindromes/) | Hard | python3 |
-| 23 | [Minimum Insertions to Balance a Parentheses String](minimum-insertions-to-balance-a-parentheses-string/) | Medium | python3 |
-| 24 | [Minimum Number of Changes to Make Binary String Beautiful](minimum-number-of-changes-to-make-binary-string-beautiful/) | Medium | python3 |
-| 25 | [Minimum Operations to Sort a String](minimum-operations-to-sort-a-string/) | Medium | python3 |
-| 26 | [Minimum Window Substring](minimum-window-substring/) | Hard | python3 |
-| 27 | [Palindrome Partitioning](palindrome-partitioning/) | Medium | python3 |
-| 28 | [Palindromic Path Queries in a Tree](palindromic-path-queries-in-a-tree/) | Hard | python3 |
-| 29 | [Partition Labels](partition-labels/) | Medium | python3 |
-| 30 | [Ransom Note](ransom-note/) | Easy | python3 |
-| 31 | [Regular Expression Matching](regular-expression-matching/) | Hard | python3 |
-| 32 | [Remove Invalid Parentheses](remove-invalid-parentheses/) | Hard | python3 |
-| 33 | [Remove Outermost Parentheses](remove-outermost-parentheses/) | Easy | python3 |
-| 34 | [Reverse Degree of a String](reverse-degree-of-a-string/) | Easy | python3 |
-| 35 | [Reverse Substrings Between Each Pair of Parentheses](reverse-substrings-between-each-pair-of-parentheses/) | Medium | python3 |
-| 36 | [Roman to Integer](roman-to-integer/) | Easy | python3 |
-| 37 | [Score of Parentheses](score-of-parentheses/) | Medium | python3 |
-| 38 | [Shortest and Lexicographically Smallest Beautiful String](shortest-and-lexicographically-smallest-beautiful-string/) | Medium | python3 |
-| 39 | [Shortest Path With At Most K Consecutive Identical Characters](shortest-path-with-at-most-k-consecutive-identical-characters/) | Medium | python3 |
-| 40 | [Simplify Path](simplify-path/) | Medium | python3 |
-| 41 | [Smallest String With Swaps](smallest-string-with-swaps/) | Medium | python3 |
-| 42 | [Smallest Subsequence of Distinct Characters](smallest-subsequence-of-distinct-characters/) | Medium | python3 |
-| 43 | [Time Based Key-Value Store](time-based-key-value-store/) | Medium | python3 |
-| 44 | [Two-Letter Card Game](two-letter-card-game/) | Medium | python3 |
-| 45 | [Valid Parentheses](valid-parentheses/) | Easy | python3 |
-| 46 | [Valid Parenthesis String](valid-parenthesis-string/) | Medium | python3 |
-| 47 | [Word Break](word-break/) | Medium | python3 |
-| 48 | [Word Ladder](word-ladder/) | Hard | python3 |
-| 49 | [Word Search](word-search/) | Medium | python3 |
+| 11 | [First Matching Character From Both Ends](first-matching-character-from-both-ends/) | Easy | python3 |
+| 12 | [Generate Parentheses](generate-parentheses/) | Medium | python3 |
+| 13 | [Letter Combinations of a Phone Number](letter-combinations-of-a-phone-number/) | Medium | python3 |
+| 14 | [Lexicographically Smallest Permutation Greater Than Target](lexicographically-smallest-permutation-greater-than-target/) | Medium | python3 |
+| 15 | [Longest Almost-Palindromic Substring](longest-almost-palindromic-substring/) | Medium | python3 |
+| 16 | [Longest Palindrome](longest-palindrome/) | Easy | python3 |
+| 17 | [Longest Valid Parentheses](longest-valid-parentheses/) | Hard | python3 |
+| 18 | [Maximum Nesting Depth of the Parentheses](maximum-nesting-depth-of-the-parentheses/) | Easy | python3 |
+| 19 | [Maximum Nesting Depth of Two Valid Parentheses Strings](maximum-nesting-depth-of-two-valid-parentheses-strings/) | Medium | python3 |
+| 20 | [Maximum Number of Non-overlapping Palindrome Substrings](maximum-number-of-non-overlapping-palindrome-substrings/) | Hard | python3 |
+| 21 | [Maximum Number of Non-Overlapping Substrings](maximum-number-of-non-overlapping-substrings/) | Hard | python3 |
+| 22 | [Minimum Add to Make Parentheses Valid](minimum-add-to-make-parentheses-valid/) | Medium | python3 |
+| 23 | [Minimum Changes to Make K Semi-palindromes](minimum-changes-to-make-k-semi-palindromes/) | Hard | python3 |
+| 24 | [Minimum Insertions to Balance a Parentheses String](minimum-insertions-to-balance-a-parentheses-string/) | Medium | python3 |
+| 25 | [Minimum Number of Changes to Make Binary String Beautiful](minimum-number-of-changes-to-make-binary-string-beautiful/) | Medium | python3 |
+| 26 | [Minimum Operations to Sort a String](minimum-operations-to-sort-a-string/) | Medium | python3 |
+| 27 | [Minimum Window Substring](minimum-window-substring/) | Hard | python3 |
+| 28 | [Palindrome Partitioning](palindrome-partitioning/) | Medium | python3 |
+| 29 | [Palindromic Path Queries in a Tree](palindromic-path-queries-in-a-tree/) | Hard | python3 |
+| 30 | [Partition Labels](partition-labels/) | Medium | python3 |
+| 31 | [Ransom Note](ransom-note/) | Easy | python3 |
+| 32 | [Regular Expression Matching](regular-expression-matching/) | Hard | python3 |
+| 33 | [Remove Invalid Parentheses](remove-invalid-parentheses/) | Hard | python3 |
+| 34 | [Remove Outermost Parentheses](remove-outermost-parentheses/) | Easy | python3 |
+| 35 | [Reverse Degree of a String](reverse-degree-of-a-string/) | Easy | python3 |
+| 36 | [Reverse Substrings Between Each Pair of Parentheses](reverse-substrings-between-each-pair-of-parentheses/) | Medium | python3 |
+| 37 | [Roman to Integer](roman-to-integer/) | Easy | python3 |
+| 38 | [Score of Parentheses](score-of-parentheses/) | Medium | python3 |
+| 39 | [Shortest and Lexicographically Smallest Beautiful String](shortest-and-lexicographically-smallest-beautiful-string/) | Medium | python3 |
+| 40 | [Shortest Path With At Most K Consecutive Identical Characters](shortest-path-with-at-most-k-consecutive-identical-characters/) | Medium | python3 |
+| 41 | [Simplify Path](simplify-path/) | Medium | python3 |
+| 42 | [Smallest String With Swaps](smallest-string-with-swaps/) | Medium | python3 |
+| 43 | [Smallest Subsequence of Distinct Characters](smallest-subsequence-of-distinct-characters/) | Medium | python3 |
+| 44 | [Time Based Key-Value Store](time-based-key-value-store/) | Medium | python3 |
+| 45 | [Two-Letter Card Game](two-letter-card-game/) | Medium | python3 |
+| 46 | [Valid Parentheses](valid-parentheses/) | Easy | python3 |
+| 47 | [Valid Parenthesis String](valid-parenthesis-string/) | Medium | python3 |
+| 48 | [Word Break](word-break/) | Medium | python3 |
+| 49 | [Word Ladder](word-ladder/) | Hard | python3 |
+| 50 | [Word Search](word-search/) | Medium | python3 |
 
 ## Suffix Array
 
@@ -1140,22 +1141,23 @@ _Auto-generated. Do not edit by hand — it will be overwritten on the next sync
 | 5 | [Find Median from Data Stream](find-median-from-data-stream/) | Hard | python3 |
 | 6 | [Find the Distance Value Between Two Arrays](find-the-distance-value-between-two-arrays/) | Easy | python3 |
 | 7 | [Find the Duplicate Number](find-the-duplicate-number/) | Medium | python3 |
-| 8 | [Linked List Cycle](linked-list-cycle/) | Easy | python3 |
-| 9 | [Linked List Cycle II](linked-list-cycle-ii/) | Medium | python3 |
-| 10 | [Longest Almost-Palindromic Substring](longest-almost-palindromic-substring/) | Medium | python3 |
-| 11 | [Maximum Number of Non-overlapping Palindrome Substrings](maximum-number-of-non-overlapping-palindrome-substrings/) | Hard | python3 |
-| 12 | [Minimum Changes to Make K Semi-palindromes](minimum-changes-to-make-k-semi-palindromes/) | Hard | python3 |
-| 13 | [Move Zeroes](move-zeroes/) | Easy | python3 |
-| 14 | [Next Permutation](next-permutation/) | Medium | python3 |
-| 15 | [Number of Subsequences That Satisfy the Given Sum Condition](number-of-subsequences-that-satisfy-the-given-sum-condition/) | Medium | python3 |
-| 16 | [Palindrome Linked List](palindrome-linked-list/) | Easy | python3 |
-| 17 | [Partition Labels](partition-labels/) | Medium | python3 |
-| 18 | [Rotate Array](rotate-array/) | Medium | python3 |
-| 19 | [Sort Colors](sort-colors/) | Medium | python3 |
-| 20 | [Sort List](sort-list/) | Medium | python3 |
-| 21 | [Successful Pairs of Spells and Potions](successful-pairs-of-spells-and-potions/) | Medium | python3 |
-| 22 | [Trapping Rain Water](trapping-rain-water/) | Hard | python3 |
-| 23 | [Valid Triangle Number](valid-triangle-number/) | Medium | python3 |
+| 8 | [First Matching Character From Both Ends](first-matching-character-from-both-ends/) | Easy | python3 |
+| 9 | [Linked List Cycle](linked-list-cycle/) | Easy | python3 |
+| 10 | [Linked List Cycle II](linked-list-cycle-ii/) | Medium | python3 |
+| 11 | [Longest Almost-Palindromic Substring](longest-almost-palindromic-substring/) | Medium | python3 |
+| 12 | [Maximum Number of Non-overlapping Palindrome Substrings](maximum-number-of-non-overlapping-palindrome-substrings/) | Hard | python3 |
+| 13 | [Minimum Changes to Make K Semi-palindromes](minimum-changes-to-make-k-semi-palindromes/) | Hard | python3 |
+| 14 | [Move Zeroes](move-zeroes/) | Easy | python3 |
+| 15 | [Next Permutation](next-permutation/) | Medium | python3 |
+| 16 | [Number of Subsequences That Satisfy the Given Sum Condition](number-of-subsequences-that-satisfy-the-given-sum-condition/) | Medium | python3 |
+| 17 | [Palindrome Linked List](palindrome-linked-list/) | Easy | python3 |
+| 18 | [Partition Labels](partition-labels/) | Medium | python3 |
+| 19 | [Rotate Array](rotate-array/) | Medium | python3 |
+| 20 | [Sort Colors](sort-colors/) | Medium | python3 |
+| 21 | [Sort List](sort-list/) | Medium | python3 |
+| 22 | [Successful Pairs of Spells and Potions](successful-pairs-of-spells-and-potions/) | Medium | python3 |
+| 23 | [Trapping Rain Water](trapping-rain-water/) | Hard | python3 |
+| 24 | [Valid Triangle Number](valid-triangle-number/) | Medium | python3 |
 
 ## Union-Find
 
