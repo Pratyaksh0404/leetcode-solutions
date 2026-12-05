@@ -1,6 +1,6 @@
 # Solutions
 
-**Total solved:** 257 &nbsp;|&nbsp; 🟢 Easy: 68 &nbsp;|&nbsp; 🟡 Medium: 141 &nbsp;|&nbsp; 🔴 Hard: 48
+**Total solved:** 258 &nbsp;|&nbsp; 🟢 Easy: 68 &nbsp;|&nbsp; 🟡 Medium: 142 &nbsp;|&nbsp; 🔴 Hard: 48
 
 _Auto-generated. Do not edit by hand — it will be overwritten on the next sync._
 
@@ -938,10 +938,11 @@ _Auto-generated. Do not edit by hand — it will be overwritten on the next sync
 | 3 | [Elevator Requests I](elevator-requests-i/) | Easy | python3 |
 | 4 | [Find Servers That Handled Most Number of Requests](find-servers-that-handled-most-number-of-requests/) | Hard | python3 |
 | 5 | [Number of Students Unable to Eat Lunch](number-of-students-unable-to-eat-lunch/) | Easy | python3 |
-| 6 | [Reverse Degree of a String](reverse-degree-of-a-string/) | Easy | python3 |
-| 7 | [Spiral Matrix II](spiral-matrix-ii/) | Medium | python3 |
-| 8 | [Stone Removal Game](stone-removal-game/) | Easy | python3 |
-| 9 | [Time Needed to Buy Tickets](time-needed-to-buy-tickets/) | Easy | python3 |
+| 6 | [Resulting String After Adjacent Removals](resulting-string-after-adjacent-removals/) | Medium | python3 |
+| 7 | [Reverse Degree of a String](reverse-degree-of-a-string/) | Easy | python3 |
+| 8 | [Spiral Matrix II](spiral-matrix-ii/) | Medium | python3 |
+| 9 | [Stone Removal Game](stone-removal-game/) | Easy | python3 |
+| 10 | [Time Needed to Buy Tickets](time-needed-to-buy-tickets/) | Easy | python3 |
 
 ## Sliding Window
 
@@ -1018,13 +1019,14 @@ _Auto-generated. Do not edit by hand — it will be overwritten on the next sync
 | 13 | [Number of Students Unable to Eat Lunch](number-of-students-unable-to-eat-lunch/) | Easy | python3 |
 | 14 | [Palindrome Linked List](palindrome-linked-list/) | Easy | python3 |
 | 15 | [Remove Outermost Parentheses](remove-outermost-parentheses/) | Easy | python3 |
-| 16 | [Reverse Substrings Between Each Pair of Parentheses](reverse-substrings-between-each-pair-of-parentheses/) | Medium | python3 |
-| 17 | [Score of Parentheses](score-of-parentheses/) | Medium | python3 |
-| 18 | [Simplify Path](simplify-path/) | Medium | python3 |
-| 19 | [Smallest Subsequence of Distinct Characters](smallest-subsequence-of-distinct-characters/) | Medium | python3 |
-| 20 | [Trapping Rain Water](trapping-rain-water/) | Hard | python3 |
-| 21 | [Valid Parentheses](valid-parentheses/) | Easy | python3 |
-| 22 | [Valid Parenthesis String](valid-parenthesis-string/) | Medium | python3 |
+| 16 | [Resulting String After Adjacent Removals](resulting-string-after-adjacent-removals/) | Medium | python3 |
+| 17 | [Reverse Substrings Between Each Pair of Parentheses](reverse-substrings-between-each-pair-of-parentheses/) | Medium | python3 |
+| 18 | [Score of Parentheses](score-of-parentheses/) | Medium | python3 |
+| 19 | [Simplify Path](simplify-path/) | Medium | python3 |
+| 20 | [Smallest Subsequence of Distinct Characters](smallest-subsequence-of-distinct-characters/) | Medium | python3 |
+| 21 | [Trapping Rain Water](trapping-rain-water/) | Hard | python3 |
+| 22 | [Valid Parentheses](valid-parentheses/) | Easy | python3 |
+| 23 | [Valid Parenthesis String](valid-parenthesis-string/) | Medium | python3 |
 
 ## String
 
@@ -1064,22 +1066,23 @@ _Auto-generated. Do not edit by hand — it will be overwritten on the next sync
 | 32 | [Regular Expression Matching](regular-expression-matching/) | Hard | python3 |
 | 33 | [Remove Invalid Parentheses](remove-invalid-parentheses/) | Hard | python3 |
 | 34 | [Remove Outermost Parentheses](remove-outermost-parentheses/) | Easy | python3 |
-| 35 | [Reverse Degree of a String](reverse-degree-of-a-string/) | Easy | python3 |
-| 36 | [Reverse Substrings Between Each Pair of Parentheses](reverse-substrings-between-each-pair-of-parentheses/) | Medium | python3 |
-| 37 | [Roman to Integer](roman-to-integer/) | Easy | python3 |
-| 38 | [Score of Parentheses](score-of-parentheses/) | Medium | python3 |
-| 39 | [Shortest and Lexicographically Smallest Beautiful String](shortest-and-lexicographically-smallest-beautiful-string/) | Medium | python3 |
-| 40 | [Shortest Path With At Most K Consecutive Identical Characters](shortest-path-with-at-most-k-consecutive-identical-characters/) | Medium | python3 |
-| 41 | [Simplify Path](simplify-path/) | Medium | python3 |
-| 42 | [Smallest String With Swaps](smallest-string-with-swaps/) | Medium | python3 |
-| 43 | [Smallest Subsequence of Distinct Characters](smallest-subsequence-of-distinct-characters/) | Medium | python3 |
-| 44 | [Time Based Key-Value Store](time-based-key-value-store/) | Medium | python3 |
-| 45 | [Two-Letter Card Game](two-letter-card-game/) | Medium | python3 |
-| 46 | [Valid Parentheses](valid-parentheses/) | Easy | python3 |
-| 47 | [Valid Parenthesis String](valid-parenthesis-string/) | Medium | python3 |
-| 48 | [Word Break](word-break/) | Medium | python3 |
-| 49 | [Word Ladder](word-ladder/) | Hard | python3 |
-| 50 | [Word Search](word-search/) | Medium | python3 |
+| 35 | [Resulting String After Adjacent Removals](resulting-string-after-adjacent-removals/) | Medium | python3 |
+| 36 | [Reverse Degree of a String](reverse-degree-of-a-string/) | Easy | python3 |
+| 37 | [Reverse Substrings Between Each Pair of Parentheses](reverse-substrings-between-each-pair-of-parentheses/) | Medium | python3 |
+| 38 | [Roman to Integer](roman-to-integer/) | Easy | python3 |
+| 39 | [Score of Parentheses](score-of-parentheses/) | Medium | python3 |
+| 40 | [Shortest and Lexicographically Smallest Beautiful String](shortest-and-lexicographically-smallest-beautiful-string/) | Medium | python3 |
+| 41 | [Shortest Path With At Most K Consecutive Identical Characters](shortest-path-with-at-most-k-consecutive-identical-characters/) | Medium | python3 |
+| 42 | [Simplify Path](simplify-path/) | Medium | python3 |
+| 43 | [Smallest String With Swaps](smallest-string-with-swaps/) | Medium | python3 |
+| 44 | [Smallest Subsequence of Distinct Characters](smallest-subsequence-of-distinct-characters/) | Medium | python3 |
+| 45 | [Time Based Key-Value Store](time-based-key-value-store/) | Medium | python3 |
+| 46 | [Two-Letter Card Game](two-letter-card-game/) | Medium | python3 |
+| 47 | [Valid Parentheses](valid-parentheses/) | Easy | python3 |
+| 48 | [Valid Parenthesis String](valid-parenthesis-string/) | Medium | python3 |
+| 49 | [Word Break](word-break/) | Medium | python3 |
+| 50 | [Word Ladder](word-ladder/) | Hard | python3 |
+| 51 | [Word Search](word-search/) | Medium | python3 |
 
 ## Suffix Array
 
