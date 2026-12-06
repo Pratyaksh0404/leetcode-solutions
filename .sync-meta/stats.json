@@ -3375,5 +3375,21 @@
       "Stack",
       "Simulation"
     ]
+  },
+  {
+    "slug": "valid-arrangement-of-pairs",
+    "title": "Valid Arrangement of Pairs",
+    "difficulty": "Hard",
+    "language": "python3",
+    "path": "valid-arrangement-of-pairs/",
+    "url": "https://leetcode.com/problems/valid-arrangement-of-pairs/",
+    "topics": [
+      "Array",
+      "Depth-First Search",
+      "Graph Theory",
+      "Eulerian Circuit",
+      "Eulerian Path",
+      "Semi-Eulerian Graph"
+    ]
   }
 ]
