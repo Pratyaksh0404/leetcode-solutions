@@ -1,6 +1,6 @@
 # Solutions
 
-**Total solved:** 258 &nbsp;|&nbsp; 🟢 Easy: 68 &nbsp;|&nbsp; 🟡 Medium: 142 &nbsp;|&nbsp; 🔴 Hard: 48
+**Total solved:** 259 &nbsp;|&nbsp; 🟢 Easy: 68 &nbsp;|&nbsp; 🟡 Medium: 142 &nbsp;|&nbsp; 🔴 Hard: 49
 
 _Auto-generated. Do not edit by hand — it will be overwritten on the next sync._
 
@@ -144,10 +144,11 @@ _Auto-generated. Do not edit by hand — it will be overwritten on the next sync
 | 128 | [Twisted Mirror Path Count](twisted-mirror-path-count/) | Medium | python3 |
 | 129 | [Two-Letter Card Game](two-letter-card-game/) | Medium | python3 |
 | 130 | [Unique 3-Digit Even Numbers](unique-3-digit-even-numbers/) | Easy | python3 |
-| 131 | [Valid Sudoku](valid-sudoku/) | Medium | python3 |
-| 132 | [Valid Triangle Number](valid-triangle-number/) | Medium | python3 |
-| 133 | [Word Break](word-break/) | Medium | python3 |
-| 134 | [Word Search](word-search/) | Medium | python3 |
+| 131 | [Valid Arrangement of Pairs](valid-arrangement-of-pairs/) | Hard | python3 |
+| 132 | [Valid Sudoku](valid-sudoku/) | Medium | python3 |
+| 133 | [Valid Triangle Number](valid-triangle-number/) | Medium | python3 |
+| 134 | [Word Break](word-break/) | Medium | python3 |
+| 135 | [Word Search](word-search/) | Medium | python3 |
 
 ## Backtracking
 
@@ -391,8 +392,9 @@ _Auto-generated. Do not edit by hand — it will be overwritten on the next sync
 | 13 | [Palindromic Path Queries in a Tree](palindromic-path-queries-in-a-tree/) | Hard | python3 |
 | 14 | [Smallest String With Swaps](smallest-string-with-swaps/) | Medium | python3 |
 | 15 | [Sort Items by Groups Respecting Dependencies](sort-items-by-groups-respecting-dependencies/) | Hard | python3 |
-| 16 | [Validate Binary Search Tree](validate-binary-search-tree/) | Medium | python3 |
-| 17 | [Word Search](word-search/) | Medium | python3 |
+| 16 | [Valid Arrangement of Pairs](valid-arrangement-of-pairs/) | Hard | python3 |
+| 17 | [Validate Binary Search Tree](validate-binary-search-tree/) | Medium | python3 |
+| 18 | [Word Search](word-search/) | Medium | python3 |
 
 ## Design
 
@@ -503,6 +505,18 @@ _Auto-generated. Do not edit by hand — it will be overwritten on the next sync
 | 1 | [Max Points on a Line](max-points-on-a-line/) | Hard | python3 |
 | 2 | [Ugly Number III](ugly-number-iii/) | Medium | python3 |
 
+## Eulerian Circuit
+
+| # | My Solution | Difficulty | Language |
+|---|---|---|---|
+| 1 | [Valid Arrangement of Pairs](valid-arrangement-of-pairs/) | Hard | python3 |
+
+## Eulerian Path
+
+| # | My Solution | Difficulty | Language |
+|---|---|---|---|
+| 1 | [Valid Arrangement of Pairs](valid-arrangement-of-pairs/) | Hard | python3 |
+
 ## Fermat's Little Theorem
 
 | # | My Solution | Difficulty | Language |
@@ -537,6 +551,7 @@ _Auto-generated. Do not edit by hand — it will be overwritten on the next sync
 | 2 | [Process Restricted Friend Requests](process-restricted-friend-requests/) | Hard | python3 |
 | 3 | [Shortest Path With At Most K Consecutive Identical Characters](shortest-path-with-at-most-k-consecutive-identical-characters/) | Medium | python3 |
 | 4 | [Sort Items by Groups Respecting Dependencies](sort-items-by-groups-respecting-dependencies/) | Hard | python3 |
+| 5 | [Valid Arrangement of Pairs](valid-arrangement-of-pairs/) | Hard | python3 |
 
 ## Greatest Common Divisor
 
@@ -916,6 +931,12 @@ _Auto-generated. Do not edit by hand — it will be overwritten on the next sync
 | 4 | [Palindromic Path Queries in a Tree](palindromic-path-queries-in-a-tree/) | Hard | python3 |
 | 5 | [Subarrays Distinct Element Sum of Squares I](subarrays-distinct-element-sum-of-squares-i/) | Easy | python3 |
 | 6 | [Subarrays Distinct Element Sum of Squares II](subarrays-distinct-element-sum-of-squares-ii/) | Hard | python3 |
+
+## Semi-Eulerian Graph
+
+| # | My Solution | Difficulty | Language |
+|---|---|---|---|
+| 1 | [Valid Arrangement of Pairs](valid-arrangement-of-pairs/) | Hard | python3 |
 
 ## Shortest Path
 
