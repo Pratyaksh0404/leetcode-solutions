@@ -3391,5 +3391,18 @@
       "Eulerian Path",
       "Semi-Eulerian Graph"
     ]
+  },
+  {
+    "slug": "minimum-number-of-food-buckets-to-feed-the-hamsters",
+    "title": "Minimum Number of Food Buckets to Feed the Hamsters",
+    "difficulty": "Medium",
+    "language": "python3",
+    "path": "minimum-number-of-food-buckets-to-feed-the-hamsters/",
+    "url": "https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/",
+    "topics": [
+      "String",
+      "Dynamic Programming",
+      "Greedy"
+    ]
   }
 ]
