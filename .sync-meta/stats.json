@@ -3404,5 +3404,17 @@
       "Dynamic Programming",
       "Greedy"
     ]
+  },
+  {
+    "slug": "minimum-average-difference",
+    "title": "Minimum Average Difference",
+    "difficulty": "Medium",
+    "language": "python3",
+    "path": "minimum-average-difference/",
+    "url": "https://leetcode.com/problems/minimum-average-difference/",
+    "topics": [
+      "Array",
+      "Prefix Sum"
+    ]
   }
 ]
