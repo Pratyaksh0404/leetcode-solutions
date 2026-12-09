@@ -3416,5 +3416,19 @@
       "Array",
       "Prefix Sum"
     ]
+  },
+  {
+    "slug": "match-substring-after-replacement",
+    "title": "Match Substring After Replacement",
+    "difficulty": "Hard",
+    "language": "python3",
+    "path": "match-substring-after-replacement/",
+    "url": "https://leetcode.com/problems/match-substring-after-replacement/",
+    "topics": [
+      "Array",
+      "Hash Table",
+      "String",
+      "String Matching"
+    ]
   }
 ]
