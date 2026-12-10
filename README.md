@@ -1,6 +1,6 @@
 # Solutions
 
-**Total solved:** 262 &nbsp;|&nbsp; 🟢 Easy: 68 &nbsp;|&nbsp; 🟡 Medium: 144 &nbsp;|&nbsp; 🔴 Hard: 50
+**Total solved:** 263 &nbsp;|&nbsp; 🟢 Easy: 68 &nbsp;|&nbsp; 🟡 Medium: 145 &nbsp;|&nbsp; 🔴 Hard: 50
 
 _Auto-generated. Do not edit by hand — it will be overwritten on the next sync._
 
@@ -118,39 +118,40 @@ _Auto-generated. Do not edit by hand — it will be overwritten on the next sync
 | 102 | [Projection Area of 3D Shapes](projection-area-of-3d-shapes/) | Easy | python3 |
 | 103 | [Random Pick with Weight](random-pick-with-weight/) | Medium | python3 |
 | 104 | [Removing Minimum and Maximum From Array](removing-minimum-and-maximum-from-array/) | Medium | python3 |
-| 105 | [Rotate Array](rotate-array/) | Medium | python3 |
-| 106 | [Rotting Oranges](rotting-oranges/) | Medium | python3 |
-| 107 | [Russian Doll Envelopes](russian-doll-envelopes/) | Hard | python3 |
-| 108 | [Search a 2D Matrix](search-a-2d-matrix/) | Medium | python3 |
-| 109 | [Search a 2D Matrix II](search-a-2d-matrix-ii/) | Medium | python3 |
-| 110 | [Search Insert Position](search-insert-position/) | Easy | python |
-| 111 | [Set Matrix Zeroes](set-matrix-zeroes/) | Medium | python3 |
-| 112 | [Single Element in a Sorted Array](single-element-in-a-sorted-array/) | Medium | python3 |
-| 113 | [Sliding Window Maximum](sliding-window-maximum/) | Hard | python3 |
-| 114 | [Smallest Index With Digit Sum Equal to Index](smallest-index-with-digit-sum-equal-to-index/) | Easy | python3 |
-| 115 | [Smallest Stable Index I](smallest-stable-index-i/) | Easy | python3 |
-| 116 | [Smallest Stable Index II](smallest-stable-index-ii/) | Medium | python3 |
-| 117 | [Smallest String With Swaps](smallest-string-with-swaps/) | Medium | python3 |
-| 118 | [Smallest Unique Subarray](smallest-unique-subarray/) | Hard | python3 |
-| 119 | [Snapshot Array](snapshot-array/) | Medium | python3 |
-| 120 | [Sort Colors](sort-colors/) | Medium | python3 |
-| 121 | [Spiral Matrix II](spiral-matrix-ii/) | Medium | python3 |
-| 122 | [Subarrays Distinct Element Sum of Squares I](subarrays-distinct-element-sum-of-squares-i/) | Easy | python3 |
-| 123 | [Subarrays Distinct Element Sum of Squares II](subarrays-distinct-element-sum-of-squares-ii/) | Hard | python3 |
-| 124 | [Subsets](subsets/) | Medium | python3 |
-| 125 | [Successful Pairs of Spells and Potions](successful-pairs-of-spells-and-potions/) | Medium | python3 |
-| 126 | [Sum of Sortable Integers](sum-of-sortable-integers/) | Hard | python3 |
-| 127 | [Sum of Squares of Special Elements ](sum-of-squares-of-special-elements/) | Easy | python3 |
-| 128 | [Time Needed to Buy Tickets](time-needed-to-buy-tickets/) | Easy | python3 |
-| 129 | [Trapping Rain Water](trapping-rain-water/) | Hard | python3 |
-| 130 | [Twisted Mirror Path Count](twisted-mirror-path-count/) | Medium | python3 |
-| 131 | [Two-Letter Card Game](two-letter-card-game/) | Medium | python3 |
-| 132 | [Unique 3-Digit Even Numbers](unique-3-digit-even-numbers/) | Easy | python3 |
-| 133 | [Valid Arrangement of Pairs](valid-arrangement-of-pairs/) | Hard | python3 |
-| 134 | [Valid Sudoku](valid-sudoku/) | Medium | python3 |
-| 135 | [Valid Triangle Number](valid-triangle-number/) | Medium | python3 |
-| 136 | [Word Break](word-break/) | Medium | python3 |
-| 137 | [Word Search](word-search/) | Medium | python3 |
+| 105 | [Replace Elements in an Array](replace-elements-in-an-array/) | Medium | python3 |
+| 106 | [Rotate Array](rotate-array/) | Medium | python3 |
+| 107 | [Rotting Oranges](rotting-oranges/) | Medium | python3 |
+| 108 | [Russian Doll Envelopes](russian-doll-envelopes/) | Hard | python3 |
+| 109 | [Search a 2D Matrix](search-a-2d-matrix/) | Medium | python3 |
+| 110 | [Search a 2D Matrix II](search-a-2d-matrix-ii/) | Medium | python3 |
+| 111 | [Search Insert Position](search-insert-position/) | Easy | python |
+| 112 | [Set Matrix Zeroes](set-matrix-zeroes/) | Medium | python3 |
+| 113 | [Single Element in a Sorted Array](single-element-in-a-sorted-array/) | Medium | python3 |
+| 114 | [Sliding Window Maximum](sliding-window-maximum/) | Hard | python3 |
+| 115 | [Smallest Index With Digit Sum Equal to Index](smallest-index-with-digit-sum-equal-to-index/) | Easy | python3 |
+| 116 | [Smallest Stable Index I](smallest-stable-index-i/) | Easy | python3 |
+| 117 | [Smallest Stable Index II](smallest-stable-index-ii/) | Medium | python3 |
+| 118 | [Smallest String With Swaps](smallest-string-with-swaps/) | Medium | python3 |
+| 119 | [Smallest Unique Subarray](smallest-unique-subarray/) | Hard | python3 |
+| 120 | [Snapshot Array](snapshot-array/) | Medium | python3 |
+| 121 | [Sort Colors](sort-colors/) | Medium | python3 |
+| 122 | [Spiral Matrix II](spiral-matrix-ii/) | Medium | python3 |
+| 123 | [Subarrays Distinct Element Sum of Squares I](subarrays-distinct-element-sum-of-squares-i/) | Easy | python3 |
+| 124 | [Subarrays Distinct Element Sum of Squares II](subarrays-distinct-element-sum-of-squares-ii/) | Hard | python3 |
+| 125 | [Subsets](subsets/) | Medium | python3 |
+| 126 | [Successful Pairs of Spells and Potions](successful-pairs-of-spells-and-potions/) | Medium | python3 |
+| 127 | [Sum of Sortable Integers](sum-of-sortable-integers/) | Hard | python3 |
+| 128 | [Sum of Squares of Special Elements ](sum-of-squares-of-special-elements/) | Easy | python3 |
+| 129 | [Time Needed to Buy Tickets](time-needed-to-buy-tickets/) | Easy | python3 |
+| 130 | [Trapping Rain Water](trapping-rain-water/) | Hard | python3 |
+| 131 | [Twisted Mirror Path Count](twisted-mirror-path-count/) | Medium | python3 |
+| 132 | [Two-Letter Card Game](two-letter-card-game/) | Medium | python3 |
+| 133 | [Unique 3-Digit Even Numbers](unique-3-digit-even-numbers/) | Easy | python3 |
+| 134 | [Valid Arrangement of Pairs](valid-arrangement-of-pairs/) | Hard | python3 |
+| 135 | [Valid Sudoku](valid-sudoku/) | Medium | python3 |
+| 136 | [Valid Triangle Number](valid-triangle-number/) | Medium | python3 |
+| 137 | [Word Break](word-break/) | Medium | python3 |
+| 138 | [Word Search](word-search/) | Medium | python3 |
 
 ## Backtracking
 
@@ -635,19 +636,20 @@ _Auto-generated. Do not edit by hand — it will be overwritten on the next sync
 | 30 | [Minimum Window Substring](minimum-window-substring/) | Hard | python3 |
 | 31 | [Partition Labels](partition-labels/) | Medium | python3 |
 | 32 | [Ransom Note](ransom-note/) | Easy | python3 |
-| 33 | [Roman to Integer](roman-to-integer/) | Easy | python3 |
-| 34 | [Set Matrix Zeroes](set-matrix-zeroes/) | Medium | python3 |
-| 35 | [Smallest String With Swaps](smallest-string-with-swaps/) | Medium | python3 |
-| 36 | [Smallest Unique Subarray](smallest-unique-subarray/) | Hard | python3 |
-| 37 | [Snapshot Array](snapshot-array/) | Medium | python3 |
-| 38 | [Subarrays Distinct Element Sum of Squares I](subarrays-distinct-element-sum-of-squares-i/) | Easy | python3 |
-| 39 | [Subarrays Distinct Element Sum of Squares II](subarrays-distinct-element-sum-of-squares-ii/) | Hard | python3 |
-| 40 | [Time Based Key-Value Store](time-based-key-value-store/) | Medium | python3 |
-| 41 | [Two-Letter Card Game](two-letter-card-game/) | Medium | python3 |
-| 42 | [Unique 3-Digit Even Numbers](unique-3-digit-even-numbers/) | Easy | python3 |
-| 43 | [Valid Sudoku](valid-sudoku/) | Medium | python3 |
-| 44 | [Word Break](word-break/) | Medium | python3 |
-| 45 | [Word Ladder](word-ladder/) | Hard | python3 |
+| 33 | [Replace Elements in an Array](replace-elements-in-an-array/) | Medium | python3 |
+| 34 | [Roman to Integer](roman-to-integer/) | Easy | python3 |
+| 35 | [Set Matrix Zeroes](set-matrix-zeroes/) | Medium | python3 |
+| 36 | [Smallest String With Swaps](smallest-string-with-swaps/) | Medium | python3 |
+| 37 | [Smallest Unique Subarray](smallest-unique-subarray/) | Hard | python3 |
+| 38 | [Snapshot Array](snapshot-array/) | Medium | python3 |
+| 39 | [Subarrays Distinct Element Sum of Squares I](subarrays-distinct-element-sum-of-squares-i/) | Easy | python3 |
+| 40 | [Subarrays Distinct Element Sum of Squares II](subarrays-distinct-element-sum-of-squares-ii/) | Hard | python3 |
+| 41 | [Time Based Key-Value Store](time-based-key-value-store/) | Medium | python3 |
+| 42 | [Two-Letter Card Game](two-letter-card-game/) | Medium | python3 |
+| 43 | [Unique 3-Digit Even Numbers](unique-3-digit-even-numbers/) | Easy | python3 |
+| 44 | [Valid Sudoku](valid-sudoku/) | Medium | python3 |
+| 45 | [Word Break](word-break/) | Medium | python3 |
+| 46 | [Word Ladder](word-ladder/) | Hard | python3 |
 
 ## Heap (Priority Queue)
 
@@ -965,11 +967,12 @@ _Auto-generated. Do not edit by hand — it will be overwritten on the next sync
 | 3 | [Elevator Requests I](elevator-requests-i/) | Easy | python3 |
 | 4 | [Find Servers That Handled Most Number of Requests](find-servers-that-handled-most-number-of-requests/) | Hard | python3 |
 | 5 | [Number of Students Unable to Eat Lunch](number-of-students-unable-to-eat-lunch/) | Easy | python3 |
-| 6 | [Resulting String After Adjacent Removals](resulting-string-after-adjacent-removals/) | Medium | python3 |
-| 7 | [Reverse Degree of a String](reverse-degree-of-a-string/) | Easy | python3 |
-| 8 | [Spiral Matrix II](spiral-matrix-ii/) | Medium | python3 |
-| 9 | [Stone Removal Game](stone-removal-game/) | Easy | python3 |
-| 10 | [Time Needed to Buy Tickets](time-needed-to-buy-tickets/) | Easy | python3 |
+| 6 | [Replace Elements in an Array](replace-elements-in-an-array/) | Medium | python3 |
+| 7 | [Resulting String After Adjacent Removals](resulting-string-after-adjacent-removals/) | Medium | python3 |
+| 8 | [Reverse Degree of a String](reverse-degree-of-a-string/) | Easy | python3 |
+| 9 | [Spiral Matrix II](spiral-matrix-ii/) | Medium | python3 |
+| 10 | [Stone Removal Game](stone-removal-game/) | Easy | python3 |
+| 11 | [Time Needed to Buy Tickets](time-needed-to-buy-tickets/) | Easy | python3 |
 
 ## Sliding Window
 
