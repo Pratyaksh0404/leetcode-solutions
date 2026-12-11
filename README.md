@@ -1,6 +1,6 @@
 # Solutions
 
-**Total solved:** 263 &nbsp;|&nbsp; 🟢 Easy: 68 &nbsp;|&nbsp; 🟡 Medium: 145 &nbsp;|&nbsp; 🔴 Hard: 50
+**Total solved:** 264 &nbsp;|&nbsp; 🟢 Easy: 68 &nbsp;|&nbsp; 🟡 Medium: 146 &nbsp;|&nbsp; 🔴 Hard: 50
 
 _Auto-generated. Do not edit by hand — it will be overwritten on the next sync._
 
@@ -1108,13 +1108,14 @@ _Auto-generated. Do not edit by hand — it will be overwritten on the next sync
 | 44 | [Simplify Path](simplify-path/) | Medium | python3 |
 | 45 | [Smallest String With Swaps](smallest-string-with-swaps/) | Medium | python3 |
 | 46 | [Smallest Subsequence of Distinct Characters](smallest-subsequence-of-distinct-characters/) | Medium | python3 |
-| 47 | [Time Based Key-Value Store](time-based-key-value-store/) | Medium | python3 |
-| 48 | [Two-Letter Card Game](two-letter-card-game/) | Medium | python3 |
-| 49 | [Valid Parentheses](valid-parentheses/) | Easy | python3 |
-| 50 | [Valid Parenthesis String](valid-parenthesis-string/) | Medium | python3 |
-| 51 | [Word Break](word-break/) | Medium | python3 |
-| 52 | [Word Ladder](word-ladder/) | Hard | python3 |
-| 53 | [Word Search](word-search/) | Medium | python3 |
+| 47 | [Subsequence After One Replacement](subsequence-after-one-replacement/) | Medium | python3 |
+| 48 | [Time Based Key-Value Store](time-based-key-value-store/) | Medium | python3 |
+| 49 | [Two-Letter Card Game](two-letter-card-game/) | Medium | python3 |
+| 50 | [Valid Parentheses](valid-parentheses/) | Easy | python3 |
+| 51 | [Valid Parenthesis String](valid-parenthesis-string/) | Medium | python3 |
+| 52 | [Word Break](word-break/) | Medium | python3 |
+| 53 | [Word Ladder](word-ladder/) | Hard | python3 |
+| 54 | [Word Search](word-search/) | Medium | python3 |
 
 ## String Matching
 
@@ -1196,9 +1197,10 @@ _Auto-generated. Do not edit by hand — it will be overwritten on the next sync
 | 19 | [Rotate Array](rotate-array/) | Medium | python3 |
 | 20 | [Sort Colors](sort-colors/) | Medium | python3 |
 | 21 | [Sort List](sort-list/) | Medium | python3 |
-| 22 | [Successful Pairs of Spells and Potions](successful-pairs-of-spells-and-potions/) | Medium | python3 |
-| 23 | [Trapping Rain Water](trapping-rain-water/) | Hard | python3 |
-| 24 | [Valid Triangle Number](valid-triangle-number/) | Medium | python3 |
+| 22 | [Subsequence After One Replacement](subsequence-after-one-replacement/) | Medium | python3 |
+| 23 | [Successful Pairs of Spells and Potions](successful-pairs-of-spells-and-potions/) | Medium | python3 |
+| 24 | [Trapping Rain Water](trapping-rain-water/) | Hard | python3 |
+| 25 | [Valid Triangle Number](valid-triangle-number/) | Medium | python3 |
 
 ## Union-Find
 
