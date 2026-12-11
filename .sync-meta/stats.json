@@ -3443,5 +3443,17 @@
       "Hash Table",
       "Simulation"
     ]
+  },
+  {
+    "slug": "subsequence-after-one-replacement",
+    "title": "Subsequence After One Replacement",
+    "difficulty": "Medium",
+    "language": "python3",
+    "path": "subsequence-after-one-replacement/",
+    "url": "https://leetcode.com/problems/subsequence-after-one-replacement/",
+    "topics": [
+      "Two Pointers",
+      "String"
+    ]
   }
 ]
