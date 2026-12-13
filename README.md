@@ -1,6 +1,6 @@
 # Solutions
 
-**Total solved:** 265 &nbsp;|&nbsp; 🟢 Easy: 68 &nbsp;|&nbsp; 🟡 Medium: 147 &nbsp;|&nbsp; 🔴 Hard: 50
+**Total solved:** 266 &nbsp;|&nbsp; 🟢 Easy: 69 &nbsp;|&nbsp; 🟡 Medium: 147 &nbsp;|&nbsp; 🔴 Hard: 50
 
 _Auto-generated. Do not edit by hand — it will be overwritten on the next sync._
 
@@ -1102,24 +1102,25 @@ _Auto-generated. Do not edit by hand — it will be overwritten on the next sync
 | 34 | [Regular Expression Matching](regular-expression-matching/) | Hard | python3 |
 | 35 | [Remove Invalid Parentheses](remove-invalid-parentheses/) | Hard | python3 |
 | 36 | [Remove Outermost Parentheses](remove-outermost-parentheses/) | Easy | python3 |
-| 37 | [Resulting String After Adjacent Removals](resulting-string-after-adjacent-removals/) | Medium | python3 |
-| 38 | [Reverse Degree of a String](reverse-degree-of-a-string/) | Easy | python3 |
-| 39 | [Reverse Substrings Between Each Pair of Parentheses](reverse-substrings-between-each-pair-of-parentheses/) | Medium | python3 |
-| 40 | [Roman to Integer](roman-to-integer/) | Easy | python3 |
-| 41 | [Score of Parentheses](score-of-parentheses/) | Medium | python3 |
-| 42 | [Shortest and Lexicographically Smallest Beautiful String](shortest-and-lexicographically-smallest-beautiful-string/) | Medium | python3 |
-| 43 | [Shortest Path With At Most K Consecutive Identical Characters](shortest-path-with-at-most-k-consecutive-identical-characters/) | Medium | python3 |
-| 44 | [Simplify Path](simplify-path/) | Medium | python3 |
-| 45 | [Smallest String With Swaps](smallest-string-with-swaps/) | Medium | python3 |
-| 46 | [Smallest Subsequence of Distinct Characters](smallest-subsequence-of-distinct-characters/) | Medium | python3 |
-| 47 | [Subsequence After One Replacement](subsequence-after-one-replacement/) | Medium | python3 |
-| 48 | [Time Based Key-Value Store](time-based-key-value-store/) | Medium | python3 |
-| 49 | [Two-Letter Card Game](two-letter-card-game/) | Medium | python3 |
-| 50 | [Valid Parentheses](valid-parentheses/) | Easy | python3 |
-| 51 | [Valid Parenthesis String](valid-parenthesis-string/) | Medium | python3 |
-| 52 | [Word Break](word-break/) | Medium | python3 |
-| 53 | [Word Ladder](word-ladder/) | Hard | python3 |
-| 54 | [Word Search](word-search/) | Medium | python3 |
+| 37 | [Replace All Digits with Characters](replace-all-digits-with-characters/) | Easy | python3 |
+| 38 | [Resulting String After Adjacent Removals](resulting-string-after-adjacent-removals/) | Medium | python3 |
+| 39 | [Reverse Degree of a String](reverse-degree-of-a-string/) | Easy | python3 |
+| 40 | [Reverse Substrings Between Each Pair of Parentheses](reverse-substrings-between-each-pair-of-parentheses/) | Medium | python3 |
+| 41 | [Roman to Integer](roman-to-integer/) | Easy | python3 |
+| 42 | [Score of Parentheses](score-of-parentheses/) | Medium | python3 |
+| 43 | [Shortest and Lexicographically Smallest Beautiful String](shortest-and-lexicographically-smallest-beautiful-string/) | Medium | python3 |
+| 44 | [Shortest Path With At Most K Consecutive Identical Characters](shortest-path-with-at-most-k-consecutive-identical-characters/) | Medium | python3 |
+| 45 | [Simplify Path](simplify-path/) | Medium | python3 |
+| 46 | [Smallest String With Swaps](smallest-string-with-swaps/) | Medium | python3 |
+| 47 | [Smallest Subsequence of Distinct Characters](smallest-subsequence-of-distinct-characters/) | Medium | python3 |
+| 48 | [Subsequence After One Replacement](subsequence-after-one-replacement/) | Medium | python3 |
+| 49 | [Time Based Key-Value Store](time-based-key-value-store/) | Medium | python3 |
+| 50 | [Two-Letter Card Game](two-letter-card-game/) | Medium | python3 |
+| 51 | [Valid Parentheses](valid-parentheses/) | Easy | python3 |
+| 52 | [Valid Parenthesis String](valid-parenthesis-string/) | Medium | python3 |
+| 53 | [Word Break](word-break/) | Medium | python3 |
+| 54 | [Word Ladder](word-ladder/) | Hard | python3 |
+| 55 | [Word Search](word-search/) | Medium | python3 |
 
 ## String Matching
 
