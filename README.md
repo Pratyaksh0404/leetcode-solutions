@@ -1,6 +1,6 @@
 # Solutions
 
-**Total solved:** 266 &nbsp;|&nbsp; 🟢 Easy: 69 &nbsp;|&nbsp; 🟡 Medium: 147 &nbsp;|&nbsp; 🔴 Hard: 50
+**Total solved:** 267 &nbsp;|&nbsp; 🟢 Easy: 69 &nbsp;|&nbsp; 🟡 Medium: 147 &nbsp;|&nbsp; 🔴 Hard: 51
 
 _Auto-generated. Do not edit by hand — it will be overwritten on the next sync._
 
@@ -28,131 +28,132 @@ _Auto-generated. Do not edit by hand — it will be overwritten on the next sync
 | 12 | [Construct Uniform Parity Array I](construct-uniform-parity-array-i/) | Easy | python3 |
 | 13 | [Construct Uniform Parity Array II](construct-uniform-parity-array-ii/) | Medium | python3 |
 | 14 | [Container With Most Water](container-with-most-water/) | Medium | python3 |
-| 15 | [Count Integers Appearing in a Single Block](count-integers-appearing-in-a-single-block/) | Easy | python3 |
-| 16 | [Count Islands With Total Value Divisible by K](count-islands-with-total-value-divisible-by-k/) | Medium | python3 |
-| 17 | [Count Negative Numbers in a Sorted Matrix](count-negative-numbers-in-a-sorted-matrix/) | Easy | python3 |
-| 18 | [Count Non-Decreasing Subarrays After K Operations](count-non-decreasing-subarrays-after-k-operations/) | Hard | python3 |
-| 19 | [Count Servers that Communicate](count-servers-that-communicate/) | Medium | python3 |
-| 20 | [Count Shadow Pairs I](count-shadow-pairs-i/) | Medium | python3 |
-| 21 | [Count Shadow Pairs II](count-shadow-pairs-ii/) | Hard | python3 |
-| 22 | [Count Zero Request Servers](count-zero-request-servers/) | Medium | python3 |
-| 23 | [Cyclically Shift Rows and Columns](cyclically-shift-rows-and-columns/) | Easy | python3 |
-| 24 | [Elevator Requests I](elevator-requests-i/) | Easy | python3 |
-| 25 | [Evaluate the Bracket Pairs of a String](evaluate-the-bracket-pairs-of-a-string/) | Medium | python3 |
-| 26 | [Find First and Last Position of Element in Sorted Array](find-first-and-last-position-of-element-in-sorted-array/) | Medium | python3 |
-| 27 | [Find K Closest Elements](find-k-closest-elements/) | Medium | python3 |
-| 28 | [Find Minimum in Rotated Sorted Array II](find-minimum-in-rotated-sorted-array-ii/) | Hard | python3 |
-| 29 | [Find Right Interval](find-right-interval/) | Medium | python3 |
-| 30 | [Find Servers That Handled Most Number of Requests](find-servers-that-handled-most-number-of-requests/) | Hard | python3 |
-| 31 | [Find Smallest Letter Greater Than Target](find-smallest-letter-greater-than-target/) | Easy | python3 |
-| 32 | [Find Subtree Sizes After Changes](find-subtree-sizes-after-changes/) | Medium | python3 |
-| 33 | [Find Target Indices After Sorting Array](find-target-indices-after-sorting-array/) | Easy | python3 |
-| 34 | [Find the Distance Value Between Two Arrays](find-the-distance-value-between-two-arrays/) | Easy | python3 |
-| 35 | [Find the Duplicate Number](find-the-duplicate-number/) | Medium | python3 |
-| 36 | [Find Two Non-overlapping Sub-arrays Each With Target Sum](find-two-non-overlapping-sub-arrays-each-with-target-sum/) | Medium | python3 |
-| 37 | [Find X Value of Array I](find-x-value-of-array-i/) | Medium | python3 |
-| 38 | [Find X Value of Array II](find-x-value-of-array-ii/) | Hard | python3 |
-| 39 | [First Missing Positive](first-missing-positive/) | Hard | python3 |
-| 40 | [H-Index II](h-index-ii/) | Medium | python3 |
-| 41 | [Image Overlap](image-overlap/) | Medium | python3 |
-| 42 | [Insert Interval](insert-interval/) | Medium | python3 |
-| 43 | [Jump Game](jump-game/) | Medium | python3 |
-| 44 | [Jump Game II](jump-game-ii/) | Medium | python3 |
-| 45 | [Kth Missing Positive Number](kth-missing-positive-number/) | Easy | python3 |
-| 46 | [Largest Triangle Area](largest-triangle-area/) | Easy | python3 |
-| 47 | [Last Stone Weight](last-stone-weight/) | Easy | python3 |
-| 48 | [Lexicographically Largest Power Array](lexicographically-largest-power-array/) | Hard | python3 |
-| 49 | [Longest Increasing Subsequence](longest-increasing-subsequence/) | Medium | python3 |
-| 50 | [Longest Strictly Increasing or Strictly Decreasing Subarray](longest-strictly-increasing-or-strictly-decreasing-subarray/) | Easy | python3 |
-| 51 | [Longest Subarray With Restricted Pair Sums](longest-subarray-with-restricted-pair-sums/) | Medium | python3 |
-| 52 | [Majority Element](majority-element/) | Easy | python3 |
-| 53 | [Make Lexicographically Smallest Array by Swapping Elements](make-lexicographically-smallest-array-by-swapping-elements/) | Medium | python3 |
-| 54 | [Match Substring After Replacement](match-substring-after-replacement/) | Hard | python3 |
-| 55 | [Max Points on a Line](max-points-on-a-line/) | Hard | python3 |
-| 56 | [Maximize Consecutive Elements in an Array After Modification](maximize-consecutive-elements-in-an-array-after-modification/) | Hard | python3 |
-| 57 | [Maximum Alternating Sum of Squares](maximum-alternating-sum-of-squares/) | Medium | python3 |
-| 58 | [Maximum Equal Adjacent Pairs After at Most One Replacement](maximum-equal-adjacent-pairs-after-at-most-one-replacement/) | Medium | python3 |
-| 59 | [Maximum K to Sort a Permutation](maximum-k-to-sort-a-permutation/) | Medium | python3 |
-| 60 | [Maximum Number of Items From Sale I](maximum-number-of-items-from-sale-i/) | Medium | python3 |
-| 61 | [Maximum Number of Items From Sale II](maximum-number-of-items-from-sale-ii/) | Medium | python3 |
-| 62 | [Maximum Product of Three Elements After One Replacement](maximum-product-of-three-elements-after-one-replacement/) | Medium | python3 |
-| 63 | [Maximum Product Subarray](maximum-product-subarray/) | Medium | python3 |
-| 64 | [Maximum Score of Non-overlapping Intervals](maximum-score-of-non-overlapping-intervals/) | Hard | python3 |
-| 65 | [Maximum Subarray](maximum-subarray/) | Medium | python3 |
-| 66 | [Maximum Subarray With Equal Products](maximum-subarray-with-equal-products/) | Easy | python3 |
-| 67 | [Maximum Sum of M Non-Overlapping Subarrays II](maximum-sum-of-m-non-overlapping-subarrays-ii/) | Hard | python3 |
-| 68 | [Median of Two Sorted Arrays](median-of-two-sorted-arrays/) | Hard | python3 |
-| 69 | [Merge Intervals](merge-intervals/) | Medium | python3 |
-| 70 | [Minimum Average Difference](minimum-average-difference/) | Medium | python3 |
-| 71 | [Minimum Moves to Clean the Classroom](minimum-moves-to-clean-the-classroom/) | Medium | python3 |
-| 72 | [Minimum Moves to Equal Array Elements](minimum-moves-to-equal-array-elements/) | Medium | python3 |
-| 73 | [Minimum Moves to Equal Array Elements II](minimum-moves-to-equal-array-elements-ii/) | Medium | python3 |
-| 74 | [Minimum Moves to Equal Array Elements III](minimum-moves-to-equal-array-elements-iii/) | Easy | python3 |
-| 75 | [Minimum Operations to Make Elements Within K Subarrays Equal](minimum-operations-to-make-elements-within-k-subarrays-equal/) | Hard | python3 |
-| 76 | [Minimum Operations to Make Every Element Palindromic](minimum-operations-to-make-every-element-palindromic/) | Medium | python3 |
-| 77 | [Minimum Operations to Reduce X to Zero](minimum-operations-to-reduce-x-to-zero/) | Medium | python3 |
-| 78 | [Minimum Operations to Sort a Permutation](minimum-operations-to-sort-a-permutation/) | Medium | python3 |
-| 79 | [Minimum Path Sum](minimum-path-sum/) | Medium | python3 |
-| 80 | [Minimum Positive Sum Subarray ](minimum-positive-sum-subarray/) | Easy | python3 |
-| 81 | [Minimum Score by Changing Two Elements](minimum-score-by-changing-two-elements/) | Medium | python3 |
-| 82 | [Minimum Sum of Squared Difference](minimum-sum-of-squared-difference/) | Medium | python3 |
-| 83 | [Minimum Swaps to Sort by Digit Sum](minimum-swaps-to-sort-by-digit-sum/) | Medium | python3 |
-| 84 | [Minimum XOR Path in a Grid](minimum-xor-path-in-a-grid/) | Medium | python3 |
-| 85 | [Move Zeroes](move-zeroes/) | Easy | python3 |
-| 86 | [N-Queens](n-queens/) | Hard | python3 |
-| 87 | [Next Permutation](next-permutation/) | Medium | python3 |
-| 88 | [Number of Closed Islands](number-of-closed-islands/) | Medium | python3 |
-| 89 | [Number of Intersecting Interval Pairs II](number-of-intersecting-interval-pairs-ii/) | Medium | python3 |
-| 90 | [Number of Islands](number-of-islands/) | Medium | python3 |
-| 91 | [Number of Students Unable to Eat Lunch](number-of-students-unable-to-eat-lunch/) | Easy | python3 |
-| 92 | [Number of Sub-arrays With Odd Sum](number-of-sub-arrays-with-odd-sum/) | Medium | python3 |
-| 93 | [Number of Subsequences That Satisfy the Given Sum Condition](number-of-subsequences-that-satisfy-the-given-sum-condition/) | Medium | python3 |
-| 94 | [Number of Ways to Reorder Array to Get Same BST](number-of-ways-to-reorder-array-to-get-same-bst/) | Hard | python3 |
-| 95 | [Palindromic Path Queries in a Tree](palindromic-path-queries-in-a-tree/) | Hard | python3 |
-| 96 | [Pascal's Triangle](pascals-triangle/) | Easy | python3 |
-| 97 | [Peak Index in a Mountain Array](peak-index-in-a-mountain-array/) | Medium | python3 |
-| 98 | [Permutations](permutations/) | Medium | python3 |
-| 99 | [Permutations II](permutations-ii/) | Medium | python3 |
-| 100 | [Process Tasks Using Servers](process-tasks-using-servers/) | Medium | python3 |
-| 101 | [Product of Array Except Self](product-of-array-except-self/) | Medium | python3 |
-| 102 | [Product of the Last K Numbers](product-of-the-last-k-numbers/) | Medium | python3 |
-| 103 | [Projection Area of 3D Shapes](projection-area-of-3d-shapes/) | Easy | python3 |
-| 104 | [Random Pick with Weight](random-pick-with-weight/) | Medium | python3 |
-| 105 | [Removing Minimum and Maximum From Array](removing-minimum-and-maximum-from-array/) | Medium | python3 |
-| 106 | [Replace Elements in an Array](replace-elements-in-an-array/) | Medium | python3 |
-| 107 | [Rotate Array](rotate-array/) | Medium | python3 |
-| 108 | [Rotting Oranges](rotting-oranges/) | Medium | python3 |
-| 109 | [Russian Doll Envelopes](russian-doll-envelopes/) | Hard | python3 |
-| 110 | [Search a 2D Matrix](search-a-2d-matrix/) | Medium | python3 |
-| 111 | [Search a 2D Matrix II](search-a-2d-matrix-ii/) | Medium | python3 |
-| 112 | [Search Insert Position](search-insert-position/) | Easy | python |
-| 113 | [Set Matrix Zeroes](set-matrix-zeroes/) | Medium | python3 |
-| 114 | [Single Element in a Sorted Array](single-element-in-a-sorted-array/) | Medium | python3 |
-| 115 | [Sliding Window Maximum](sliding-window-maximum/) | Hard | python3 |
-| 116 | [Smallest Index With Digit Sum Equal to Index](smallest-index-with-digit-sum-equal-to-index/) | Easy | python3 |
-| 117 | [Smallest Stable Index I](smallest-stable-index-i/) | Easy | python3 |
-| 118 | [Smallest Stable Index II](smallest-stable-index-ii/) | Medium | python3 |
-| 119 | [Smallest String With Swaps](smallest-string-with-swaps/) | Medium | python3 |
-| 120 | [Smallest Unique Subarray](smallest-unique-subarray/) | Hard | python3 |
-| 121 | [Snapshot Array](snapshot-array/) | Medium | python3 |
-| 122 | [Sort Colors](sort-colors/) | Medium | python3 |
-| 123 | [Spiral Matrix II](spiral-matrix-ii/) | Medium | python3 |
-| 124 | [Subarrays Distinct Element Sum of Squares I](subarrays-distinct-element-sum-of-squares-i/) | Easy | python3 |
-| 125 | [Subarrays Distinct Element Sum of Squares II](subarrays-distinct-element-sum-of-squares-ii/) | Hard | python3 |
-| 126 | [Subsets](subsets/) | Medium | python3 |
-| 127 | [Successful Pairs of Spells and Potions](successful-pairs-of-spells-and-potions/) | Medium | python3 |
-| 128 | [Sum of Sortable Integers](sum-of-sortable-integers/) | Hard | python3 |
-| 129 | [Sum of Squares of Special Elements ](sum-of-squares-of-special-elements/) | Easy | python3 |
-| 130 | [Time Needed to Buy Tickets](time-needed-to-buy-tickets/) | Easy | python3 |
-| 131 | [Trapping Rain Water](trapping-rain-water/) | Hard | python3 |
-| 132 | [Twisted Mirror Path Count](twisted-mirror-path-count/) | Medium | python3 |
-| 133 | [Two-Letter Card Game](two-letter-card-game/) | Medium | python3 |
-| 134 | [Unique 3-Digit Even Numbers](unique-3-digit-even-numbers/) | Easy | python3 |
-| 135 | [Valid Arrangement of Pairs](valid-arrangement-of-pairs/) | Hard | python3 |
-| 136 | [Valid Sudoku](valid-sudoku/) | Medium | python3 |
-| 137 | [Valid Triangle Number](valid-triangle-number/) | Medium | python3 |
-| 138 | [Word Break](word-break/) | Medium | python3 |
-| 139 | [Word Search](word-search/) | Medium | python3 |
+| 15 | [Count Fertile Pyramids in a Land](count-fertile-pyramids-in-a-land/) | Hard | python3 |
+| 16 | [Count Integers Appearing in a Single Block](count-integers-appearing-in-a-single-block/) | Easy | python3 |
+| 17 | [Count Islands With Total Value Divisible by K](count-islands-with-total-value-divisible-by-k/) | Medium | python3 |
+| 18 | [Count Negative Numbers in a Sorted Matrix](count-negative-numbers-in-a-sorted-matrix/) | Easy | python3 |
+| 19 | [Count Non-Decreasing Subarrays After K Operations](count-non-decreasing-subarrays-after-k-operations/) | Hard | python3 |
+| 20 | [Count Servers that Communicate](count-servers-that-communicate/) | Medium | python3 |
+| 21 | [Count Shadow Pairs I](count-shadow-pairs-i/) | Medium | python3 |
+| 22 | [Count Shadow Pairs II](count-shadow-pairs-ii/) | Hard | python3 |
+| 23 | [Count Zero Request Servers](count-zero-request-servers/) | Medium | python3 |
+| 24 | [Cyclically Shift Rows and Columns](cyclically-shift-rows-and-columns/) | Easy | python3 |
+| 25 | [Elevator Requests I](elevator-requests-i/) | Easy | python3 |
+| 26 | [Evaluate the Bracket Pairs of a String](evaluate-the-bracket-pairs-of-a-string/) | Medium | python3 |
+| 27 | [Find First and Last Position of Element in Sorted Array](find-first-and-last-position-of-element-in-sorted-array/) | Medium | python3 |
+| 28 | [Find K Closest Elements](find-k-closest-elements/) | Medium | python3 |
+| 29 | [Find Minimum in Rotated Sorted Array II](find-minimum-in-rotated-sorted-array-ii/) | Hard | python3 |
+| 30 | [Find Right Interval](find-right-interval/) | Medium | python3 |
+| 31 | [Find Servers That Handled Most Number of Requests](find-servers-that-handled-most-number-of-requests/) | Hard | python3 |
+| 32 | [Find Smallest Letter Greater Than Target](find-smallest-letter-greater-than-target/) | Easy | python3 |
+| 33 | [Find Subtree Sizes After Changes](find-subtree-sizes-after-changes/) | Medium | python3 |
+| 34 | [Find Target Indices After Sorting Array](find-target-indices-after-sorting-array/) | Easy | python3 |
+| 35 | [Find the Distance Value Between Two Arrays](find-the-distance-value-between-two-arrays/) | Easy | python3 |
+| 36 | [Find the Duplicate Number](find-the-duplicate-number/) | Medium | python3 |
+| 37 | [Find Two Non-overlapping Sub-arrays Each With Target Sum](find-two-non-overlapping-sub-arrays-each-with-target-sum/) | Medium | python3 |
+| 38 | [Find X Value of Array I](find-x-value-of-array-i/) | Medium | python3 |
+| 39 | [Find X Value of Array II](find-x-value-of-array-ii/) | Hard | python3 |
+| 40 | [First Missing Positive](first-missing-positive/) | Hard | python3 |
+| 41 | [H-Index II](h-index-ii/) | Medium | python3 |
+| 42 | [Image Overlap](image-overlap/) | Medium | python3 |
+| 43 | [Insert Interval](insert-interval/) | Medium | python3 |
+| 44 | [Jump Game](jump-game/) | Medium | python3 |
+| 45 | [Jump Game II](jump-game-ii/) | Medium | python3 |
+| 46 | [Kth Missing Positive Number](kth-missing-positive-number/) | Easy | python3 |
+| 47 | [Largest Triangle Area](largest-triangle-area/) | Easy | python3 |
+| 48 | [Last Stone Weight](last-stone-weight/) | Easy | python3 |
+| 49 | [Lexicographically Largest Power Array](lexicographically-largest-power-array/) | Hard | python3 |
+| 50 | [Longest Increasing Subsequence](longest-increasing-subsequence/) | Medium | python3 |
+| 51 | [Longest Strictly Increasing or Strictly Decreasing Subarray](longest-strictly-increasing-or-strictly-decreasing-subarray/) | Easy | python3 |
+| 52 | [Longest Subarray With Restricted Pair Sums](longest-subarray-with-restricted-pair-sums/) | Medium | python3 |
+| 53 | [Majority Element](majority-element/) | Easy | python3 |
+| 54 | [Make Lexicographically Smallest Array by Swapping Elements](make-lexicographically-smallest-array-by-swapping-elements/) | Medium | python3 |
+| 55 | [Match Substring After Replacement](match-substring-after-replacement/) | Hard | python3 |
+| 56 | [Max Points on a Line](max-points-on-a-line/) | Hard | python3 |
+| 57 | [Maximize Consecutive Elements in an Array After Modification](maximize-consecutive-elements-in-an-array-after-modification/) | Hard | python3 |
+| 58 | [Maximum Alternating Sum of Squares](maximum-alternating-sum-of-squares/) | Medium | python3 |
+| 59 | [Maximum Equal Adjacent Pairs After at Most One Replacement](maximum-equal-adjacent-pairs-after-at-most-one-replacement/) | Medium | python3 |
+| 60 | [Maximum K to Sort a Permutation](maximum-k-to-sort-a-permutation/) | Medium | python3 |
+| 61 | [Maximum Number of Items From Sale I](maximum-number-of-items-from-sale-i/) | Medium | python3 |
+| 62 | [Maximum Number of Items From Sale II](maximum-number-of-items-from-sale-ii/) | Medium | python3 |
+| 63 | [Maximum Product of Three Elements After One Replacement](maximum-product-of-three-elements-after-one-replacement/) | Medium | python3 |
+| 64 | [Maximum Product Subarray](maximum-product-subarray/) | Medium | python3 |
+| 65 | [Maximum Score of Non-overlapping Intervals](maximum-score-of-non-overlapping-intervals/) | Hard | python3 |
+| 66 | [Maximum Subarray](maximum-subarray/) | Medium | python3 |
+| 67 | [Maximum Subarray With Equal Products](maximum-subarray-with-equal-products/) | Easy | python3 |
+| 68 | [Maximum Sum of M Non-Overlapping Subarrays II](maximum-sum-of-m-non-overlapping-subarrays-ii/) | Hard | python3 |
+| 69 | [Median of Two Sorted Arrays](median-of-two-sorted-arrays/) | Hard | python3 |
+| 70 | [Merge Intervals](merge-intervals/) | Medium | python3 |
+| 71 | [Minimum Average Difference](minimum-average-difference/) | Medium | python3 |
+| 72 | [Minimum Moves to Clean the Classroom](minimum-moves-to-clean-the-classroom/) | Medium | python3 |
+| 73 | [Minimum Moves to Equal Array Elements](minimum-moves-to-equal-array-elements/) | Medium | python3 |
+| 74 | [Minimum Moves to Equal Array Elements II](minimum-moves-to-equal-array-elements-ii/) | Medium | python3 |
+| 75 | [Minimum Moves to Equal Array Elements III](minimum-moves-to-equal-array-elements-iii/) | Easy | python3 |
+| 76 | [Minimum Operations to Make Elements Within K Subarrays Equal](minimum-operations-to-make-elements-within-k-subarrays-equal/) | Hard | python3 |
+| 77 | [Minimum Operations to Make Every Element Palindromic](minimum-operations-to-make-every-element-palindromic/) | Medium | python3 |
+| 78 | [Minimum Operations to Reduce X to Zero](minimum-operations-to-reduce-x-to-zero/) | Medium | python3 |
+| 79 | [Minimum Operations to Sort a Permutation](minimum-operations-to-sort-a-permutation/) | Medium | python3 |
+| 80 | [Minimum Path Sum](minimum-path-sum/) | Medium | python3 |
+| 81 | [Minimum Positive Sum Subarray ](minimum-positive-sum-subarray/) | Easy | python3 |
+| 82 | [Minimum Score by Changing Two Elements](minimum-score-by-changing-two-elements/) | Medium | python3 |
+| 83 | [Minimum Sum of Squared Difference](minimum-sum-of-squared-difference/) | Medium | python3 |
+| 84 | [Minimum Swaps to Sort by Digit Sum](minimum-swaps-to-sort-by-digit-sum/) | Medium | python3 |
+| 85 | [Minimum XOR Path in a Grid](minimum-xor-path-in-a-grid/) | Medium | python3 |
+| 86 | [Move Zeroes](move-zeroes/) | Easy | python3 |
+| 87 | [N-Queens](n-queens/) | Hard | python3 |
+| 88 | [Next Permutation](next-permutation/) | Medium | python3 |
+| 89 | [Number of Closed Islands](number-of-closed-islands/) | Medium | python3 |
+| 90 | [Number of Intersecting Interval Pairs II](number-of-intersecting-interval-pairs-ii/) | Medium | python3 |
+| 91 | [Number of Islands](number-of-islands/) | Medium | python3 |
+| 92 | [Number of Students Unable to Eat Lunch](number-of-students-unable-to-eat-lunch/) | Easy | python3 |
+| 93 | [Number of Sub-arrays With Odd Sum](number-of-sub-arrays-with-odd-sum/) | Medium | python3 |
+| 94 | [Number of Subsequences That Satisfy the Given Sum Condition](number-of-subsequences-that-satisfy-the-given-sum-condition/) | Medium | python3 |
+| 95 | [Number of Ways to Reorder Array to Get Same BST](number-of-ways-to-reorder-array-to-get-same-bst/) | Hard | python3 |
+| 96 | [Palindromic Path Queries in a Tree](palindromic-path-queries-in-a-tree/) | Hard | python3 |
+| 97 | [Pascal's Triangle](pascals-triangle/) | Easy | python3 |
+| 98 | [Peak Index in a Mountain Array](peak-index-in-a-mountain-array/) | Medium | python3 |
+| 99 | [Permutations](permutations/) | Medium | python3 |
+| 100 | [Permutations II](permutations-ii/) | Medium | python3 |
+| 101 | [Process Tasks Using Servers](process-tasks-using-servers/) | Medium | python3 |
+| 102 | [Product of Array Except Self](product-of-array-except-self/) | Medium | python3 |
+| 103 | [Product of the Last K Numbers](product-of-the-last-k-numbers/) | Medium | python3 |
+| 104 | [Projection Area of 3D Shapes](projection-area-of-3d-shapes/) | Easy | python3 |
+| 105 | [Random Pick with Weight](random-pick-with-weight/) | Medium | python3 |
+| 106 | [Removing Minimum and Maximum From Array](removing-minimum-and-maximum-from-array/) | Medium | python3 |
+| 107 | [Replace Elements in an Array](replace-elements-in-an-array/) | Medium | python3 |
+| 108 | [Rotate Array](rotate-array/) | Medium | python3 |
+| 109 | [Rotting Oranges](rotting-oranges/) | Medium | python3 |
+| 110 | [Russian Doll Envelopes](russian-doll-envelopes/) | Hard | python3 |
+| 111 | [Search a 2D Matrix](search-a-2d-matrix/) | Medium | python3 |
+| 112 | [Search a 2D Matrix II](search-a-2d-matrix-ii/) | Medium | python3 |
+| 113 | [Search Insert Position](search-insert-position/) | Easy | python |
+| 114 | [Set Matrix Zeroes](set-matrix-zeroes/) | Medium | python3 |
+| 115 | [Single Element in a Sorted Array](single-element-in-a-sorted-array/) | Medium | python3 |
+| 116 | [Sliding Window Maximum](sliding-window-maximum/) | Hard | python3 |
+| 117 | [Smallest Index With Digit Sum Equal to Index](smallest-index-with-digit-sum-equal-to-index/) | Easy | python3 |
+| 118 | [Smallest Stable Index I](smallest-stable-index-i/) | Easy | python3 |
+| 119 | [Smallest Stable Index II](smallest-stable-index-ii/) | Medium | python3 |
+| 120 | [Smallest String With Swaps](smallest-string-with-swaps/) | Medium | python3 |
+| 121 | [Smallest Unique Subarray](smallest-unique-subarray/) | Hard | python3 |
+| 122 | [Snapshot Array](snapshot-array/) | Medium | python3 |
+| 123 | [Sort Colors](sort-colors/) | Medium | python3 |
+| 124 | [Spiral Matrix II](spiral-matrix-ii/) | Medium | python3 |
+| 125 | [Subarrays Distinct Element Sum of Squares I](subarrays-distinct-element-sum-of-squares-i/) | Easy | python3 |
+| 126 | [Subarrays Distinct Element Sum of Squares II](subarrays-distinct-element-sum-of-squares-ii/) | Hard | python3 |
+| 127 | [Subsets](subsets/) | Medium | python3 |
+| 128 | [Successful Pairs of Spells and Potions](successful-pairs-of-spells-and-potions/) | Medium | python3 |
+| 129 | [Sum of Sortable Integers](sum-of-sortable-integers/) | Hard | python3 |
+| 130 | [Sum of Squares of Special Elements ](sum-of-squares-of-special-elements/) | Easy | python3 |
+| 131 | [Time Needed to Buy Tickets](time-needed-to-buy-tickets/) | Easy | python3 |
+| 132 | [Trapping Rain Water](trapping-rain-water/) | Hard | python3 |
+| 133 | [Twisted Mirror Path Count](twisted-mirror-path-count/) | Medium | python3 |
+| 134 | [Two-Letter Card Game](two-letter-card-game/) | Medium | python3 |
+| 135 | [Unique 3-Digit Even Numbers](unique-3-digit-even-numbers/) | Easy | python3 |
+| 136 | [Valid Arrangement of Pairs](valid-arrangement-of-pairs/) | Hard | python3 |
+| 137 | [Valid Sudoku](valid-sudoku/) | Medium | python3 |
+| 138 | [Valid Triangle Number](valid-triangle-number/) | Medium | python3 |
+| 139 | [Word Break](word-break/) | Medium | python3 |
+| 140 | [Word Search](word-search/) | Medium | python3 |
 
 ## Backtracking
 
@@ -456,41 +457,42 @@ _Auto-generated. Do not edit by hand — it will be overwritten on the next sync
 | 2 | [Binary Tree Maximum Path Sum](binary-tree-maximum-path-sum/) | Hard | python3 |
 | 3 | [Climbing Stairs II](climbing-stairs-ii/) | Medium | python3 |
 | 4 | [Coin Change](coin-change/) | Medium | python3 |
-| 5 | [Distinct Subsequences](distinct-subsequences/) | Hard | python3 |
-| 6 | [Distinct Subsequences II](distinct-subsequences-ii/) | Hard | python3 |
-| 7 | [Find Maximum Number of Non Intersecting Substrings](find-maximum-number-of-non-intersecting-substrings/) | Medium | python3 |
-| 8 | [Find Two Non-overlapping Sub-arrays Each With Target Sum](find-two-non-overlapping-sub-arrays-each-with-target-sum/) | Medium | python3 |
-| 9 | [Find X Value of Array I](find-x-value-of-array-i/) | Medium | python3 |
-| 10 | [Generate Parentheses](generate-parentheses/) | Medium | python3 |
-| 11 | [Jump Game II](jump-game-ii/) | Medium | python3 |
-| 12 | [Longest Almost-Palindromic Substring](longest-almost-palindromic-substring/) | Medium | python3 |
-| 13 | [Longest Increasing Subsequence](longest-increasing-subsequence/) | Medium | python3 |
-| 14 | [Longest Valid Parentheses](longest-valid-parentheses/) | Hard | python3 |
-| 15 | [Maximize Consecutive Elements in an Array After Modification](maximize-consecutive-elements-in-an-array-after-modification/) | Hard | python3 |
-| 16 | [Maximum Number of Items From Sale I](maximum-number-of-items-from-sale-i/) | Medium | python3 |
-| 17 | [Maximum Number of Non-overlapping Palindrome Substrings](maximum-number-of-non-overlapping-palindrome-substrings/) | Hard | python3 |
-| 18 | [Maximum Product Subarray](maximum-product-subarray/) | Medium | python3 |
-| 19 | [Maximum Score of Non-overlapping Intervals](maximum-score-of-non-overlapping-intervals/) | Hard | python3 |
-| 20 | [Maximum Subarray](maximum-subarray/) | Medium | python3 |
-| 21 | [Maximum Sum of M Non-Overlapping Subarrays II](maximum-sum-of-m-non-overlapping-subarrays-ii/) | Hard | python3 |
-| 22 | [Minimum Changes to Make K Semi-palindromes](minimum-changes-to-make-k-semi-palindromes/) | Hard | python3 |
-| 23 | [Minimum Number of Food Buckets to Feed the Hamsters](minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium | python3 |
-| 24 | [Minimum Operations to Make Elements Within K Subarrays Equal](minimum-operations-to-make-elements-within-k-subarrays-equal/) | Hard | python3 |
-| 25 | [Minimum Path Sum](minimum-path-sum/) | Medium | python3 |
-| 26 | [Minimum XOR Path in a Grid](minimum-xor-path-in-a-grid/) | Medium | python3 |
-| 27 | [Number of Sets of K Non-Overlapping Line Segments](number-of-sets-of-k-non-overlapping-line-segments/) | Medium | python3 |
-| 28 | [Number of Sub-arrays With Odd Sum](number-of-sub-arrays-with-odd-sum/) | Medium | python3 |
-| 29 | [Number of Ways to Reorder Array to Get Same BST](number-of-ways-to-reorder-array-to-get-same-bst/) | Hard | python3 |
-| 30 | [Palindrome Partitioning](palindrome-partitioning/) | Medium | python3 |
-| 31 | [Pascal's Triangle](pascals-triangle/) | Easy | python3 |
-| 32 | [Perfect Squares](perfect-squares/) | Medium | python3 |
-| 33 | [Regular Expression Matching](regular-expression-matching/) | Hard | python3 |
-| 34 | [Russian Doll Envelopes](russian-doll-envelopes/) | Hard | python3 |
-| 35 | [Trapping Rain Water](trapping-rain-water/) | Hard | python3 |
-| 36 | [Twisted Mirror Path Count](twisted-mirror-path-count/) | Medium | python3 |
-| 37 | [Unique Binary Search Trees](unique-binary-search-trees/) | Medium | python3 |
-| 38 | [Valid Parenthesis String](valid-parenthesis-string/) | Medium | python3 |
-| 39 | [Word Break](word-break/) | Medium | python3 |
+| 5 | [Count Fertile Pyramids in a Land](count-fertile-pyramids-in-a-land/) | Hard | python3 |
+| 6 | [Distinct Subsequences](distinct-subsequences/) | Hard | python3 |
+| 7 | [Distinct Subsequences II](distinct-subsequences-ii/) | Hard | python3 |
+| 8 | [Find Maximum Number of Non Intersecting Substrings](find-maximum-number-of-non-intersecting-substrings/) | Medium | python3 |
+| 9 | [Find Two Non-overlapping Sub-arrays Each With Target Sum](find-two-non-overlapping-sub-arrays-each-with-target-sum/) | Medium | python3 |
+| 10 | [Find X Value of Array I](find-x-value-of-array-i/) | Medium | python3 |
+| 11 | [Generate Parentheses](generate-parentheses/) | Medium | python3 |
+| 12 | [Jump Game II](jump-game-ii/) | Medium | python3 |
+| 13 | [Longest Almost-Palindromic Substring](longest-almost-palindromic-substring/) | Medium | python3 |
+| 14 | [Longest Increasing Subsequence](longest-increasing-subsequence/) | Medium | python3 |
+| 15 | [Longest Valid Parentheses](longest-valid-parentheses/) | Hard | python3 |
+| 16 | [Maximize Consecutive Elements in an Array After Modification](maximize-consecutive-elements-in-an-array-after-modification/) | Hard | python3 |
+| 17 | [Maximum Number of Items From Sale I](maximum-number-of-items-from-sale-i/) | Medium | python3 |
+| 18 | [Maximum Number of Non-overlapping Palindrome Substrings](maximum-number-of-non-overlapping-palindrome-substrings/) | Hard | python3 |
+| 19 | [Maximum Product Subarray](maximum-product-subarray/) | Medium | python3 |
+| 20 | [Maximum Score of Non-overlapping Intervals](maximum-score-of-non-overlapping-intervals/) | Hard | python3 |
+| 21 | [Maximum Subarray](maximum-subarray/) | Medium | python3 |
+| 22 | [Maximum Sum of M Non-Overlapping Subarrays II](maximum-sum-of-m-non-overlapping-subarrays-ii/) | Hard | python3 |
+| 23 | [Minimum Changes to Make K Semi-palindromes](minimum-changes-to-make-k-semi-palindromes/) | Hard | python3 |
+| 24 | [Minimum Number of Food Buckets to Feed the Hamsters](minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium | python3 |
+| 25 | [Minimum Operations to Make Elements Within K Subarrays Equal](minimum-operations-to-make-elements-within-k-subarrays-equal/) | Hard | python3 |
+| 26 | [Minimum Path Sum](minimum-path-sum/) | Medium | python3 |
+| 27 | [Minimum XOR Path in a Grid](minimum-xor-path-in-a-grid/) | Medium | python3 |
+| 28 | [Number of Sets of K Non-Overlapping Line Segments](number-of-sets-of-k-non-overlapping-line-segments/) | Medium | python3 |
+| 29 | [Number of Sub-arrays With Odd Sum](number-of-sub-arrays-with-odd-sum/) | Medium | python3 |
+| 30 | [Number of Ways to Reorder Array to Get Same BST](number-of-ways-to-reorder-array-to-get-same-bst/) | Hard | python3 |
+| 31 | [Palindrome Partitioning](palindrome-partitioning/) | Medium | python3 |
+| 32 | [Pascal's Triangle](pascals-triangle/) | Easy | python3 |
+| 33 | [Perfect Squares](perfect-squares/) | Medium | python3 |
+| 34 | [Regular Expression Matching](regular-expression-matching/) | Hard | python3 |
+| 35 | [Russian Doll Envelopes](russian-doll-envelopes/) | Hard | python3 |
+| 36 | [Trapping Rain Water](trapping-rain-water/) | Hard | python3 |
+| 37 | [Twisted Mirror Path Count](twisted-mirror-path-count/) | Medium | python3 |
+| 38 | [Unique Binary Search Trees](unique-binary-search-trees/) | Medium | python3 |
+| 39 | [Valid Parenthesis String](valid-parenthesis-string/) | Medium | python3 |
+| 40 | [Word Break](word-break/) | Medium | python3 |
 
 ## Enumeration
 
@@ -772,25 +774,26 @@ _Auto-generated. Do not edit by hand — it will be overwritten on the next sync
 | # | My Solution | Difficulty | Language |
 |---|---|---|---|
 | 1 | [ Check if There Is a Valid Parentheses String Path](check-if-there-is-a-valid-parentheses-string-path/) | Hard | python3 |
-| 2 | [Count Islands With Total Value Divisible by K](count-islands-with-total-value-divisible-by-k/) | Medium | python3 |
-| 3 | [Count Negative Numbers in a Sorted Matrix](count-negative-numbers-in-a-sorted-matrix/) | Easy | python3 |
-| 4 | [Count Servers that Communicate](count-servers-that-communicate/) | Medium | python3 |
-| 5 | [Cyclically Shift Rows and Columns](cyclically-shift-rows-and-columns/) | Easy | python3 |
-| 6 | [Image Overlap](image-overlap/) | Medium | python3 |
-| 7 | [Minimum Moves to Clean the Classroom](minimum-moves-to-clean-the-classroom/) | Medium | python3 |
-| 8 | [Minimum Path Sum](minimum-path-sum/) | Medium | python3 |
-| 9 | [Minimum XOR Path in a Grid](minimum-xor-path-in-a-grid/) | Medium | python3 |
-| 10 | [Number of Closed Islands](number-of-closed-islands/) | Medium | python3 |
-| 11 | [Number of Islands](number-of-islands/) | Medium | python3 |
-| 12 | [Projection Area of 3D Shapes](projection-area-of-3d-shapes/) | Easy | python3 |
-| 13 | [Rotting Oranges](rotting-oranges/) | Medium | python3 |
-| 14 | [Search a 2D Matrix](search-a-2d-matrix/) | Medium | python3 |
-| 15 | [Search a 2D Matrix II](search-a-2d-matrix-ii/) | Medium | python3 |
-| 16 | [Set Matrix Zeroes](set-matrix-zeroes/) | Medium | python3 |
-| 17 | [Spiral Matrix II](spiral-matrix-ii/) | Medium | python3 |
-| 18 | [Twisted Mirror Path Count](twisted-mirror-path-count/) | Medium | python3 |
-| 19 | [Valid Sudoku](valid-sudoku/) | Medium | python3 |
-| 20 | [Word Search](word-search/) | Medium | python3 |
+| 2 | [Count Fertile Pyramids in a Land](count-fertile-pyramids-in-a-land/) | Hard | python3 |
+| 3 | [Count Islands With Total Value Divisible by K](count-islands-with-total-value-divisible-by-k/) | Medium | python3 |
+| 4 | [Count Negative Numbers in a Sorted Matrix](count-negative-numbers-in-a-sorted-matrix/) | Easy | python3 |
+| 5 | [Count Servers that Communicate](count-servers-that-communicate/) | Medium | python3 |
+| 6 | [Cyclically Shift Rows and Columns](cyclically-shift-rows-and-columns/) | Easy | python3 |
+| 7 | [Image Overlap](image-overlap/) | Medium | python3 |
+| 8 | [Minimum Moves to Clean the Classroom](minimum-moves-to-clean-the-classroom/) | Medium | python3 |
+| 9 | [Minimum Path Sum](minimum-path-sum/) | Medium | python3 |
+| 10 | [Minimum XOR Path in a Grid](minimum-xor-path-in-a-grid/) | Medium | python3 |
+| 11 | [Number of Closed Islands](number-of-closed-islands/) | Medium | python3 |
+| 12 | [Number of Islands](number-of-islands/) | Medium | python3 |
+| 13 | [Projection Area of 3D Shapes](projection-area-of-3d-shapes/) | Easy | python3 |
+| 14 | [Rotting Oranges](rotting-oranges/) | Medium | python3 |
+| 15 | [Search a 2D Matrix](search-a-2d-matrix/) | Medium | python3 |
+| 16 | [Search a 2D Matrix II](search-a-2d-matrix-ii/) | Medium | python3 |
+| 17 | [Set Matrix Zeroes](set-matrix-zeroes/) | Medium | python3 |
+| 18 | [Spiral Matrix II](spiral-matrix-ii/) | Medium | python3 |
+| 19 | [Twisted Mirror Path Count](twisted-mirror-path-count/) | Medium | python3 |
+| 20 | [Valid Sudoku](valid-sudoku/) | Medium | python3 |
+| 21 | [Word Search](word-search/) | Medium | python3 |
 
 ## Memoization
 
