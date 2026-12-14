@@ -3480,5 +3480,18 @@
     "topics": [
       "String"
     ]
+  },
+  {
+    "slug": "count-fertile-pyramids-in-a-land",
+    "title": "Count Fertile Pyramids in a Land",
+    "difficulty": "Hard",
+    "language": "python3",
+    "path": "count-fertile-pyramids-in-a-land/",
+    "url": "https://leetcode.com/problems/count-fertile-pyramids-in-a-land/",
+    "topics": [
+      "Array",
+      "Dynamic Programming",
+      "Matrix"
+    ]
   }
 ]
