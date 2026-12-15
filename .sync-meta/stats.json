@@ -3493,5 +3493,19 @@
       "Dynamic Programming",
       "Matrix"
     ]
+  },
+  {
+    "slug": "find-all-groups-of-farmland",
+    "title": "Find All Groups of Farmland",
+    "difficulty": "Medium",
+    "language": "python3",
+    "path": "find-all-groups-of-farmland/",
+    "url": "https://leetcode.com/problems/find-all-groups-of-farmland/",
+    "topics": [
+      "Array",
+      "Depth-First Search",
+      "Breadth-First Search",
+      "Matrix"
+    ]
   }
 ]
