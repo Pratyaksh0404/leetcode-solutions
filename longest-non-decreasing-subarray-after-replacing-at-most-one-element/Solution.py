@@ -6,6 +6,7 @@ class Solution:
             return 0
         if n==1:
             return 1
+            
         l = [1]*n
         r = [1]*n
         for i in range(1,n):
