@@ -3507,5 +3507,17 @@
       "Breadth-First Search",
       "Matrix"
     ]
+  },
+  {
+    "slug": "longest-non-decreasing-subarray-after-replacing-at-most-one-element",
+    "title": "Longest Non-Decreasing Subarray After Replacing at Most One Element",
+    "difficulty": "Medium",
+    "language": "python3",
+    "path": "longest-non-decreasing-subarray-after-replacing-at-most-one-element/",
+    "url": "https://leetcode.com/problems/longest-non-decreasing-subarray-after-replacing-at-most-one-element/",
+    "topics": [
+      "Array",
+      "Dynamic Programming"
+    ]
   }
 ]
