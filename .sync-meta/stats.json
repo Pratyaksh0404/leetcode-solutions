@@ -3519,5 +3519,17 @@
       "Array",
       "Dynamic Programming"
     ]
+  },
+  {
+    "slug": "longest-arithmetic-sequence-after-changing-at-most-one-element",
+    "title": "Longest Arithmetic Sequence After Changing At Most One Element",
+    "difficulty": "Medium",
+    "language": "python3",
+    "path": "longest-arithmetic-sequence-after-changing-at-most-one-element/",
+    "url": "https://leetcode.com/problems/longest-arithmetic-sequence-after-changing-at-most-one-element/",
+    "topics": [
+      "Array",
+      "Enumeration"
+    ]
   }
 ]
