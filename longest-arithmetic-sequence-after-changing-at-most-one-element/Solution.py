@@ -32,6 +32,7 @@ class Solution:
                         curr += R[i+1]
                     ans = max(ans,curr)
                 ans = max(ans,(L[i-1] if i>=1 else 0)+2)
+                
                 ans = max(ans,(R[i] if i<n-1 else 0)+2)
 
             if i==0:
@@ -40,11 +41,3 @@ class Solution:
                 ans = max(ans,L[n-2]+1)
 
         return min(ans,n)
-
-
-
-
-
-
-
-                    
