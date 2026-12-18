@@ -3531,5 +3531,19 @@
       "Array",
       "Enumeration"
     ]
+  },
+  {
+    "slug": "minimum-cost-to-divide-array-into-subarrays",
+    "title": "Minimum Cost to Divide Array Into Subarrays",
+    "difficulty": "Hard",
+    "language": "python3",
+    "path": "minimum-cost-to-divide-array-into-subarrays/",
+    "url": "https://leetcode.com/problems/minimum-cost-to-divide-array-into-subarrays/",
+    "topics": [
+      "Array",
+      "Dynamic Programming",
+      "Prefix Sum",
+      "Li Chao Tree"
+    ]
   }
 ]
