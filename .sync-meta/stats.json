@@ -3545,5 +3545,18 @@
       "Prefix Sum",
       "Li Chao Tree"
     ]
+  },
+  {
+    "slug": "check-if-string-is-a-prefix-of-array",
+    "title": "Check If String Is a Prefix of Array",
+    "difficulty": "Easy",
+    "language": "python3",
+    "path": "check-if-string-is-a-prefix-of-array/",
+    "url": "https://leetcode.com/problems/check-if-string-is-a-prefix-of-array/",
+    "topics": [
+      "Array",
+      "Two Pointers",
+      "String"
+    ]
   }
 ]
