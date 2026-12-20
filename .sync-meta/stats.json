@@ -3558,5 +3558,18 @@
       "Two Pointers",
       "String"
     ]
+  },
+  {
+    "slug": "sum-of-subarray-ranges",
+    "title": "Sum of Subarray Ranges",
+    "difficulty": "Medium",
+    "language": "python3",
+    "path": "sum-of-subarray-ranges/",
+    "url": "https://leetcode.com/problems/sum-of-subarray-ranges/",
+    "topics": [
+      "Array",
+      "Stack",
+      "Monotonic Stack"
+    ]
   }
 ]
