@@ -1,6 +1,6 @@
 # Solutions
 
-**Total solved:** 272 &nbsp;|&nbsp; 🟢 Easy: 70 &nbsp;|&nbsp; 🟡 Medium: 150 &nbsp;|&nbsp; 🔴 Hard: 52
+**Total solved:** 273 &nbsp;|&nbsp; 🟢 Easy: 70 &nbsp;|&nbsp; 🟡 Medium: 151 &nbsp;|&nbsp; 🔴 Hard: 52
 
 _Auto-generated. Do not edit by hand — it will be overwritten on the next sync._
 
@@ -149,16 +149,17 @@ _Auto-generated. Do not edit by hand — it will be overwritten on the next sync
 | 133 | [Successful Pairs of Spells and Potions](successful-pairs-of-spells-and-potions/) | Medium | python3 |
 | 134 | [Sum of Sortable Integers](sum-of-sortable-integers/) | Hard | python3 |
 | 135 | [Sum of Squares of Special Elements ](sum-of-squares-of-special-elements/) | Easy | python3 |
-| 136 | [Time Needed to Buy Tickets](time-needed-to-buy-tickets/) | Easy | python3 |
-| 137 | [Trapping Rain Water](trapping-rain-water/) | Hard | python3 |
-| 138 | [Twisted Mirror Path Count](twisted-mirror-path-count/) | Medium | python3 |
-| 139 | [Two-Letter Card Game](two-letter-card-game/) | Medium | python3 |
-| 140 | [Unique 3-Digit Even Numbers](unique-3-digit-even-numbers/) | Easy | python3 |
-| 141 | [Valid Arrangement of Pairs](valid-arrangement-of-pairs/) | Hard | python3 |
-| 142 | [Valid Sudoku](valid-sudoku/) | Medium | python3 |
-| 143 | [Valid Triangle Number](valid-triangle-number/) | Medium | python3 |
-| 144 | [Word Break](word-break/) | Medium | python3 |
-| 145 | [Word Search](word-search/) | Medium | python3 |
+| 136 | [Sum of Subarray Ranges](sum-of-subarray-ranges/) | Medium | python3 |
+| 137 | [Time Needed to Buy Tickets](time-needed-to-buy-tickets/) | Easy | python3 |
+| 138 | [Trapping Rain Water](trapping-rain-water/) | Hard | python3 |
+| 139 | [Twisted Mirror Path Count](twisted-mirror-path-count/) | Medium | python3 |
+| 140 | [Two-Letter Card Game](two-letter-card-game/) | Medium | python3 |
+| 141 | [Unique 3-Digit Even Numbers](unique-3-digit-even-numbers/) | Easy | python3 |
+| 142 | [Valid Arrangement of Pairs](valid-arrangement-of-pairs/) | Hard | python3 |
+| 143 | [Valid Sudoku](valid-sudoku/) | Medium | python3 |
+| 144 | [Valid Triangle Number](valid-triangle-number/) | Medium | python3 |
+| 145 | [Word Break](word-break/) | Medium | python3 |
+| 146 | [Word Search](word-search/) | Medium | python3 |
 
 ## Backtracking
 
@@ -842,7 +843,8 @@ _Auto-generated. Do not edit by hand — it will be overwritten on the next sync
 | 2 | [Count Shadow Pairs I](count-shadow-pairs-i/) | Medium | python3 |
 | 3 | [Count Shadow Pairs II](count-shadow-pairs-ii/) | Hard | python3 |
 | 4 | [Smallest Subsequence of Distinct Characters](smallest-subsequence-of-distinct-characters/) | Medium | python3 |
-| 5 | [Trapping Rain Water](trapping-rain-water/) | Hard | python3 |
+| 5 | [Sum of Subarray Ranges](sum-of-subarray-ranges/) | Medium | python3 |
+| 6 | [Trapping Rain Water](trapping-rain-water/) | Hard | python3 |
 
 ## Number Theory
 
@@ -1079,9 +1081,10 @@ _Auto-generated. Do not edit by hand — it will be overwritten on the next sync
 | 18 | [Score of Parentheses](score-of-parentheses/) | Medium | python3 |
 | 19 | [Simplify Path](simplify-path/) | Medium | python3 |
 | 20 | [Smallest Subsequence of Distinct Characters](smallest-subsequence-of-distinct-characters/) | Medium | python3 |
-| 21 | [Trapping Rain Water](trapping-rain-water/) | Hard | python3 |
-| 22 | [Valid Parentheses](valid-parentheses/) | Easy | python3 |
-| 23 | [Valid Parenthesis String](valid-parenthesis-string/) | Medium | python3 |
+| 21 | [Sum of Subarray Ranges](sum-of-subarray-ranges/) | Medium | python3 |
+| 22 | [Trapping Rain Water](trapping-rain-water/) | Hard | python3 |
+| 23 | [Valid Parentheses](valid-parentheses/) | Easy | python3 |
+| 24 | [Valid Parenthesis String](valid-parenthesis-string/) | Medium | python3 |
 
 ## String
 
