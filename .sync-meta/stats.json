@@ -3571,5 +3571,17 @@
       "Stack",
       "Monotonic Stack"
     ]
+  },
+  {
+    "slug": "check-if-an-original-string-exists-given-two-encoded-strings",
+    "title": "Check if an Original String Exists Given Two Encoded Strings",
+    "difficulty": "Hard",
+    "language": "python3",
+    "path": "check-if-an-original-string-exists-given-two-encoded-strings/",
+    "url": "https://leetcode.com/problems/check-if-an-original-string-exists-given-two-encoded-strings/",
+    "topics": [
+      "String",
+      "Dynamic Programming"
+    ]
   }
 ]
