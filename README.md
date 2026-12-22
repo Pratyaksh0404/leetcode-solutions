@@ -1,6 +1,6 @@
 # Solutions
 
-**Total solved:** 274 &nbsp;|&nbsp; 🟢 Easy: 70 &nbsp;|&nbsp; 🟡 Medium: 151 &nbsp;|&nbsp; 🔴 Hard: 53
+**Total solved:** 275 &nbsp;|&nbsp; 🟢 Easy: 71 &nbsp;|&nbsp; 🟡 Medium: 151 &nbsp;|&nbsp; 🔴 Hard: 53
 
 _Auto-generated. Do not edit by hand — it will be overwritten on the next sync._
 
@@ -361,8 +361,9 @@ _Auto-generated. Do not edit by hand — it will be overwritten on the next sync
 | 3 | [Lexicographically Smallest Permutation Greater Than Target](lexicographically-smallest-permutation-greater-than-target/) | Medium | python3 |
 | 4 | [Majority Element](majority-element/) | Easy | python3 |
 | 5 | [Maximum Equal Adjacent Pairs After at Most One Replacement](maximum-equal-adjacent-pairs-after-at-most-one-replacement/) | Medium | python3 |
-| 6 | [Ransom Note](ransom-note/) | Easy | python3 |
-| 7 | [Two-Letter Card Game](two-letter-card-game/) | Medium | python3 |
+| 6 | [Minimum Deletions for At Most K Distinct Characters](minimum-deletions-for-at-most-k-distinct-characters/) | Easy | python3 |
+| 7 | [Ransom Note](ransom-note/) | Easy | python3 |
+| 8 | [Two-Letter Card Game](two-letter-card-game/) | Medium | python3 |
 
 ## Data Stream
 
@@ -600,15 +601,16 @@ _Auto-generated. Do not edit by hand — it will be overwritten on the next sync
 | 14 | [Maximum Product of Three Elements After One Replacement](maximum-product-of-three-elements-after-one-replacement/) | Medium | python3 |
 | 15 | [Minimum Add to Make Parentheses Valid](minimum-add-to-make-parentheses-valid/) | Medium | python3 |
 | 16 | [Minimum Cost to Acquire Required Items](minimum-cost-to-acquire-required-items/) | Medium | python3 |
-| 17 | [Minimum Insertions to Balance a Parentheses String](minimum-insertions-to-balance-a-parentheses-string/) | Medium | python3 |
-| 18 | [Minimum Number of Food Buckets to Feed the Hamsters](minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium | python3 |
-| 19 | [Minimum Score by Changing Two Elements](minimum-score-by-changing-two-elements/) | Medium | python3 |
-| 20 | [Minimum Sum of Squared Difference](minimum-sum-of-squared-difference/) | Medium | python3 |
-| 21 | [Partition Labels](partition-labels/) | Medium | python3 |
-| 22 | [Removing Minimum and Maximum From Array](removing-minimum-and-maximum-from-array/) | Medium | python3 |
-| 23 | [Smallest Subsequence of Distinct Characters](smallest-subsequence-of-distinct-characters/) | Medium | python3 |
-| 24 | [Valid Parenthesis String](valid-parenthesis-string/) | Medium | python3 |
-| 25 | [Valid Triangle Number](valid-triangle-number/) | Medium | python3 |
+| 17 | [Minimum Deletions for At Most K Distinct Characters](minimum-deletions-for-at-most-k-distinct-characters/) | Easy | python3 |
+| 18 | [Minimum Insertions to Balance a Parentheses String](minimum-insertions-to-balance-a-parentheses-string/) | Medium | python3 |
+| 19 | [Minimum Number of Food Buckets to Feed the Hamsters](minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium | python3 |
+| 20 | [Minimum Score by Changing Two Elements](minimum-score-by-changing-two-elements/) | Medium | python3 |
+| 21 | [Minimum Sum of Squared Difference](minimum-sum-of-squared-difference/) | Medium | python3 |
+| 22 | [Partition Labels](partition-labels/) | Medium | python3 |
+| 23 | [Removing Minimum and Maximum From Array](removing-minimum-and-maximum-from-array/) | Medium | python3 |
+| 24 | [Smallest Subsequence of Distinct Characters](smallest-subsequence-of-distinct-characters/) | Medium | python3 |
+| 25 | [Valid Parenthesis String](valid-parenthesis-string/) | Medium | python3 |
+| 26 | [Valid Triangle Number](valid-triangle-number/) | Medium | python3 |
 
 ## Hash Function
 
@@ -645,27 +647,28 @@ _Auto-generated. Do not edit by hand — it will be overwritten on the next sync
 | 23 | [Max Points on a Line](max-points-on-a-line/) | Hard | python3 |
 | 24 | [Maximum Equal Adjacent Pairs After at Most One Replacement](maximum-equal-adjacent-pairs-after-at-most-one-replacement/) | Medium | python3 |
 | 25 | [Maximum Number of Non-Overlapping Substrings](maximum-number-of-non-overlapping-substrings/) | Hard | python3 |
-| 26 | [Minimum Moves to Clean the Classroom](minimum-moves-to-clean-the-classroom/) | Medium | python3 |
-| 27 | [Minimum Operations to Make Elements Within K Subarrays Equal](minimum-operations-to-make-elements-within-k-subarrays-equal/) | Hard | python3 |
-| 28 | [Minimum Operations to Reduce X to Zero](minimum-operations-to-reduce-x-to-zero/) | Medium | python3 |
-| 29 | [Minimum Swaps to Sort by Digit Sum](minimum-swaps-to-sort-by-digit-sum/) | Medium | python3 |
-| 30 | [Minimum Window Substring](minimum-window-substring/) | Hard | python3 |
-| 31 | [Partition Labels](partition-labels/) | Medium | python3 |
-| 32 | [Ransom Note](ransom-note/) | Easy | python3 |
-| 33 | [Replace Elements in an Array](replace-elements-in-an-array/) | Medium | python3 |
-| 34 | [Roman to Integer](roman-to-integer/) | Easy | python3 |
-| 35 | [Set Matrix Zeroes](set-matrix-zeroes/) | Medium | python3 |
-| 36 | [Smallest String With Swaps](smallest-string-with-swaps/) | Medium | python3 |
-| 37 | [Smallest Unique Subarray](smallest-unique-subarray/) | Hard | python3 |
-| 38 | [Snapshot Array](snapshot-array/) | Medium | python3 |
-| 39 | [Subarrays Distinct Element Sum of Squares I](subarrays-distinct-element-sum-of-squares-i/) | Easy | python3 |
-| 40 | [Subarrays Distinct Element Sum of Squares II](subarrays-distinct-element-sum-of-squares-ii/) | Hard | python3 |
-| 41 | [Time Based Key-Value Store](time-based-key-value-store/) | Medium | python3 |
-| 42 | [Two-Letter Card Game](two-letter-card-game/) | Medium | python3 |
-| 43 | [Unique 3-Digit Even Numbers](unique-3-digit-even-numbers/) | Easy | python3 |
-| 44 | [Valid Sudoku](valid-sudoku/) | Medium | python3 |
-| 45 | [Word Break](word-break/) | Medium | python3 |
-| 46 | [Word Ladder](word-ladder/) | Hard | python3 |
+| 26 | [Minimum Deletions for At Most K Distinct Characters](minimum-deletions-for-at-most-k-distinct-characters/) | Easy | python3 |
+| 27 | [Minimum Moves to Clean the Classroom](minimum-moves-to-clean-the-classroom/) | Medium | python3 |
+| 28 | [Minimum Operations to Make Elements Within K Subarrays Equal](minimum-operations-to-make-elements-within-k-subarrays-equal/) | Hard | python3 |
+| 29 | [Minimum Operations to Reduce X to Zero](minimum-operations-to-reduce-x-to-zero/) | Medium | python3 |
+| 30 | [Minimum Swaps to Sort by Digit Sum](minimum-swaps-to-sort-by-digit-sum/) | Medium | python3 |
+| 31 | [Minimum Window Substring](minimum-window-substring/) | Hard | python3 |
+| 32 | [Partition Labels](partition-labels/) | Medium | python3 |
+| 33 | [Ransom Note](ransom-note/) | Easy | python3 |
+| 34 | [Replace Elements in an Array](replace-elements-in-an-array/) | Medium | python3 |
+| 35 | [Roman to Integer](roman-to-integer/) | Easy | python3 |
+| 36 | [Set Matrix Zeroes](set-matrix-zeroes/) | Medium | python3 |
+| 37 | [Smallest String With Swaps](smallest-string-with-swaps/) | Medium | python3 |
+| 38 | [Smallest Unique Subarray](smallest-unique-subarray/) | Hard | python3 |
+| 39 | [Snapshot Array](snapshot-array/) | Medium | python3 |
+| 40 | [Subarrays Distinct Element Sum of Squares I](subarrays-distinct-element-sum-of-squares-i/) | Easy | python3 |
+| 41 | [Subarrays Distinct Element Sum of Squares II](subarrays-distinct-element-sum-of-squares-ii/) | Hard | python3 |
+| 42 | [Time Based Key-Value Store](time-based-key-value-store/) | Medium | python3 |
+| 43 | [Two-Letter Card Game](two-letter-card-game/) | Medium | python3 |
+| 44 | [Unique 3-Digit Even Numbers](unique-3-digit-even-numbers/) | Easy | python3 |
+| 45 | [Valid Sudoku](valid-sudoku/) | Medium | python3 |
+| 46 | [Word Break](word-break/) | Medium | python3 |
+| 47 | [Word Ladder](word-ladder/) | Hard | python3 |
 
 ## Heap (Priority Queue)
 
@@ -1043,20 +1046,21 @@ _Auto-generated. Do not edit by hand — it will be overwritten on the next sync
 | 17 | [Maximum Product of Three Elements After One Replacement](maximum-product-of-three-elements-after-one-replacement/) | Medium | python3 |
 | 18 | [Maximum Score of Non-overlapping Intervals](maximum-score-of-non-overlapping-intervals/) | Hard | python3 |
 | 19 | [Merge Intervals](merge-intervals/) | Medium | python3 |
-| 20 | [Minimum Moves to Equal Array Elements II](minimum-moves-to-equal-array-elements-ii/) | Medium | python3 |
-| 21 | [Minimum Score by Changing Two Elements](minimum-score-by-changing-two-elements/) | Medium | python3 |
-| 22 | [Minimum Sum of Squared Difference](minimum-sum-of-squared-difference/) | Medium | python3 |
-| 23 | [Minimum Swaps to Sort by Digit Sum](minimum-swaps-to-sort-by-digit-sum/) | Medium | python3 |
-| 24 | [Number of Intersecting Interval Pairs II](number-of-intersecting-interval-pairs-ii/) | Medium | python3 |
-| 25 | [Number of Subsequences That Satisfy the Given Sum Condition](number-of-subsequences-that-satisfy-the-given-sum-condition/) | Medium | python3 |
-| 26 | [Permutations II](permutations-ii/) | Medium | python3 |
-| 27 | [Russian Doll Envelopes](russian-doll-envelopes/) | Hard | python3 |
-| 28 | [Smallest String With Swaps](smallest-string-with-swaps/) | Medium | python3 |
-| 29 | [Sort Colors](sort-colors/) | Medium | python3 |
-| 30 | [Sort List](sort-list/) | Medium | python3 |
-| 31 | [Successful Pairs of Spells and Potions](successful-pairs-of-spells-and-potions/) | Medium | python3 |
-| 32 | [Sum of Sortable Integers](sum-of-sortable-integers/) | Hard | python3 |
-| 33 | [Valid Triangle Number](valid-triangle-number/) | Medium | python3 |
+| 20 | [Minimum Deletions for At Most K Distinct Characters](minimum-deletions-for-at-most-k-distinct-characters/) | Easy | python3 |
+| 21 | [Minimum Moves to Equal Array Elements II](minimum-moves-to-equal-array-elements-ii/) | Medium | python3 |
+| 22 | [Minimum Score by Changing Two Elements](minimum-score-by-changing-two-elements/) | Medium | python3 |
+| 23 | [Minimum Sum of Squared Difference](minimum-sum-of-squared-difference/) | Medium | python3 |
+| 24 | [Minimum Swaps to Sort by Digit Sum](minimum-swaps-to-sort-by-digit-sum/) | Medium | python3 |
+| 25 | [Number of Intersecting Interval Pairs II](number-of-intersecting-interval-pairs-ii/) | Medium | python3 |
+| 26 | [Number of Subsequences That Satisfy the Given Sum Condition](number-of-subsequences-that-satisfy-the-given-sum-condition/) | Medium | python3 |
+| 27 | [Permutations II](permutations-ii/) | Medium | python3 |
+| 28 | [Russian Doll Envelopes](russian-doll-envelopes/) | Hard | python3 |
+| 29 | [Smallest String With Swaps](smallest-string-with-swaps/) | Medium | python3 |
+| 30 | [Sort Colors](sort-colors/) | Medium | python3 |
+| 31 | [Sort List](sort-list/) | Medium | python3 |
+| 32 | [Successful Pairs of Spells and Potions](successful-pairs-of-spells-and-potions/) | Medium | python3 |
+| 33 | [Sum of Sortable Integers](sum-of-sortable-integers/) | Hard | python3 |
+| 34 | [Valid Triangle Number](valid-triangle-number/) | Medium | python3 |
 
 ## Stack
 
@@ -1117,37 +1121,38 @@ _Auto-generated. Do not edit by hand — it will be overwritten on the next sync
 | 24 | [Maximum Number of Non-Overlapping Substrings](maximum-number-of-non-overlapping-substrings/) | Hard | python3 |
 | 25 | [Minimum Add to Make Parentheses Valid](minimum-add-to-make-parentheses-valid/) | Medium | python3 |
 | 26 | [Minimum Changes to Make K Semi-palindromes](minimum-changes-to-make-k-semi-palindromes/) | Hard | python3 |
-| 27 | [Minimum Insertions to Balance a Parentheses String](minimum-insertions-to-balance-a-parentheses-string/) | Medium | python3 |
-| 28 | [Minimum Number of Changes to Make Binary String Beautiful](minimum-number-of-changes-to-make-binary-string-beautiful/) | Medium | python3 |
-| 29 | [Minimum Number of Food Buckets to Feed the Hamsters](minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium | python3 |
-| 30 | [Minimum Operations to Sort a String](minimum-operations-to-sort-a-string/) | Medium | python3 |
-| 31 | [Minimum Window Substring](minimum-window-substring/) | Hard | python3 |
-| 32 | [Palindrome Partitioning](palindrome-partitioning/) | Medium | python3 |
-| 33 | [Palindromic Path Queries in a Tree](palindromic-path-queries-in-a-tree/) | Hard | python3 |
-| 34 | [Partition Labels](partition-labels/) | Medium | python3 |
-| 35 | [Ransom Note](ransom-note/) | Easy | python3 |
-| 36 | [Regular Expression Matching](regular-expression-matching/) | Hard | python3 |
-| 37 | [Remove Invalid Parentheses](remove-invalid-parentheses/) | Hard | python3 |
-| 38 | [Remove Outermost Parentheses](remove-outermost-parentheses/) | Easy | python3 |
-| 39 | [Replace All Digits with Characters](replace-all-digits-with-characters/) | Easy | python3 |
-| 40 | [Resulting String After Adjacent Removals](resulting-string-after-adjacent-removals/) | Medium | python3 |
-| 41 | [Reverse Degree of a String](reverse-degree-of-a-string/) | Easy | python3 |
-| 42 | [Reverse Substrings Between Each Pair of Parentheses](reverse-substrings-between-each-pair-of-parentheses/) | Medium | python3 |
-| 43 | [Roman to Integer](roman-to-integer/) | Easy | python3 |
-| 44 | [Score of Parentheses](score-of-parentheses/) | Medium | python3 |
-| 45 | [Shortest and Lexicographically Smallest Beautiful String](shortest-and-lexicographically-smallest-beautiful-string/) | Medium | python3 |
-| 46 | [Shortest Path With At Most K Consecutive Identical Characters](shortest-path-with-at-most-k-consecutive-identical-characters/) | Medium | python3 |
-| 47 | [Simplify Path](simplify-path/) | Medium | python3 |
-| 48 | [Smallest String With Swaps](smallest-string-with-swaps/) | Medium | python3 |
-| 49 | [Smallest Subsequence of Distinct Characters](smallest-subsequence-of-distinct-characters/) | Medium | python3 |
-| 50 | [Subsequence After One Replacement](subsequence-after-one-replacement/) | Medium | python3 |
-| 51 | [Time Based Key-Value Store](time-based-key-value-store/) | Medium | python3 |
-| 52 | [Two-Letter Card Game](two-letter-card-game/) | Medium | python3 |
-| 53 | [Valid Parentheses](valid-parentheses/) | Easy | python3 |
-| 54 | [Valid Parenthesis String](valid-parenthesis-string/) | Medium | python3 |
-| 55 | [Word Break](word-break/) | Medium | python3 |
-| 56 | [Word Ladder](word-ladder/) | Hard | python3 |
-| 57 | [Word Search](word-search/) | Medium | python3 |
+| 27 | [Minimum Deletions for At Most K Distinct Characters](minimum-deletions-for-at-most-k-distinct-characters/) | Easy | python3 |
+| 28 | [Minimum Insertions to Balance a Parentheses String](minimum-insertions-to-balance-a-parentheses-string/) | Medium | python3 |
+| 29 | [Minimum Number of Changes to Make Binary String Beautiful](minimum-number-of-changes-to-make-binary-string-beautiful/) | Medium | python3 |
+| 30 | [Minimum Number of Food Buckets to Feed the Hamsters](minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium | python3 |
+| 31 | [Minimum Operations to Sort a String](minimum-operations-to-sort-a-string/) | Medium | python3 |
+| 32 | [Minimum Window Substring](minimum-window-substring/) | Hard | python3 |
+| 33 | [Palindrome Partitioning](palindrome-partitioning/) | Medium | python3 |
+| 34 | [Palindromic Path Queries in a Tree](palindromic-path-queries-in-a-tree/) | Hard | python3 |
+| 35 | [Partition Labels](partition-labels/) | Medium | python3 |
+| 36 | [Ransom Note](ransom-note/) | Easy | python3 |
+| 37 | [Regular Expression Matching](regular-expression-matching/) | Hard | python3 |
+| 38 | [Remove Invalid Parentheses](remove-invalid-parentheses/) | Hard | python3 |
+| 39 | [Remove Outermost Parentheses](remove-outermost-parentheses/) | Easy | python3 |
+| 40 | [Replace All Digits with Characters](replace-all-digits-with-characters/) | Easy | python3 |
+| 41 | [Resulting String After Adjacent Removals](resulting-string-after-adjacent-removals/) | Medium | python3 |
+| 42 | [Reverse Degree of a String](reverse-degree-of-a-string/) | Easy | python3 |
+| 43 | [Reverse Substrings Between Each Pair of Parentheses](reverse-substrings-between-each-pair-of-parentheses/) | Medium | python3 |
+| 44 | [Roman to Integer](roman-to-integer/) | Easy | python3 |
+| 45 | [Score of Parentheses](score-of-parentheses/) | Medium | python3 |
+| 46 | [Shortest and Lexicographically Smallest Beautiful String](shortest-and-lexicographically-smallest-beautiful-string/) | Medium | python3 |
+| 47 | [Shortest Path With At Most K Consecutive Identical Characters](shortest-path-with-at-most-k-consecutive-identical-characters/) | Medium | python3 |
+| 48 | [Simplify Path](simplify-path/) | Medium | python3 |
+| 49 | [Smallest String With Swaps](smallest-string-with-swaps/) | Medium | python3 |
+| 50 | [Smallest Subsequence of Distinct Characters](smallest-subsequence-of-distinct-characters/) | Medium | python3 |
+| 51 | [Subsequence After One Replacement](subsequence-after-one-replacement/) | Medium | python3 |
+| 52 | [Time Based Key-Value Store](time-based-key-value-store/) | Medium | python3 |
+| 53 | [Two-Letter Card Game](two-letter-card-game/) | Medium | python3 |
+| 54 | [Valid Parentheses](valid-parentheses/) | Easy | python3 |
+| 55 | [Valid Parenthesis String](valid-parenthesis-string/) | Medium | python3 |
+| 56 | [Word Break](word-break/) | Medium | python3 |
+| 57 | [Word Ladder](word-ladder/) | Hard | python3 |
+| 58 | [Word Search](word-search/) | Medium | python3 |
 
 ## String Matching
 
