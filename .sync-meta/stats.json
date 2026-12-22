@@ -3583,5 +3583,20 @@
       "String",
       "Dynamic Programming"
     ]
+  },
+  {
+    "slug": "minimum-deletions-for-at-most-k-distinct-characters",
+    "title": "Minimum Deletions for At Most K Distinct Characters",
+    "difficulty": "Easy",
+    "language": "python3",
+    "path": "minimum-deletions-for-at-most-k-distinct-characters/",
+    "url": "https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/",
+    "topics": [
+      "Hash Table",
+      "String",
+      "Greedy",
+      "Sorting",
+      "Counting"
+    ]
   }
 ]
