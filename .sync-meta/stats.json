@@ -3598,5 +3598,18 @@
       "Sorting",
       "Counting"
     ]
+  },
+  {
+    "slug": "total-appeal-of-a-string",
+    "title": "Total Appeal of A String",
+    "difficulty": "Hard",
+    "language": "python3",
+    "path": "total-appeal-of-a-string/",
+    "url": "https://leetcode.com/problems/total-appeal-of-a-string/",
+    "topics": [
+      "Hash Table",
+      "String",
+      "Dynamic Programming"
+    ]
   }
 ]
