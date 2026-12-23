@@ -1,6 +1,6 @@
 # Solutions
 
-**Total solved:** 275 &nbsp;|&nbsp; 🟢 Easy: 71 &nbsp;|&nbsp; 🟡 Medium: 151 &nbsp;|&nbsp; 🔴 Hard: 53
+**Total solved:** 276 &nbsp;|&nbsp; 🟢 Easy: 71 &nbsp;|&nbsp; 🟡 Medium: 151 &nbsp;|&nbsp; 🔴 Hard: 54
 
 _Auto-generated. Do not edit by hand — it will be overwritten on the next sync._
 
@@ -500,11 +500,12 @@ _Auto-generated. Do not edit by hand — it will be overwritten on the next sync
 | 36 | [Perfect Squares](perfect-squares/) | Medium | python3 |
 | 37 | [Regular Expression Matching](regular-expression-matching/) | Hard | python3 |
 | 38 | [Russian Doll Envelopes](russian-doll-envelopes/) | Hard | python3 |
-| 39 | [Trapping Rain Water](trapping-rain-water/) | Hard | python3 |
-| 40 | [Twisted Mirror Path Count](twisted-mirror-path-count/) | Medium | python3 |
-| 41 | [Unique Binary Search Trees](unique-binary-search-trees/) | Medium | python3 |
-| 42 | [Valid Parenthesis String](valid-parenthesis-string/) | Medium | python3 |
-| 43 | [Word Break](word-break/) | Medium | python3 |
+| 39 | [Total Appeal of A String](total-appeal-of-a-string/) | Hard | python3 |
+| 40 | [Trapping Rain Water](trapping-rain-water/) | Hard | python3 |
+| 41 | [Twisted Mirror Path Count](twisted-mirror-path-count/) | Medium | python3 |
+| 42 | [Unique Binary Search Trees](unique-binary-search-trees/) | Medium | python3 |
+| 43 | [Valid Parenthesis String](valid-parenthesis-string/) | Medium | python3 |
+| 44 | [Word Break](word-break/) | Medium | python3 |
 
 ## Enumeration
 
@@ -664,11 +665,12 @@ _Auto-generated. Do not edit by hand — it will be overwritten on the next sync
 | 40 | [Subarrays Distinct Element Sum of Squares I](subarrays-distinct-element-sum-of-squares-i/) | Easy | python3 |
 | 41 | [Subarrays Distinct Element Sum of Squares II](subarrays-distinct-element-sum-of-squares-ii/) | Hard | python3 |
 | 42 | [Time Based Key-Value Store](time-based-key-value-store/) | Medium | python3 |
-| 43 | [Two-Letter Card Game](two-letter-card-game/) | Medium | python3 |
-| 44 | [Unique 3-Digit Even Numbers](unique-3-digit-even-numbers/) | Easy | python3 |
-| 45 | [Valid Sudoku](valid-sudoku/) | Medium | python3 |
-| 46 | [Word Break](word-break/) | Medium | python3 |
-| 47 | [Word Ladder](word-ladder/) | Hard | python3 |
+| 43 | [Total Appeal of A String](total-appeal-of-a-string/) | Hard | python3 |
+| 44 | [Two-Letter Card Game](two-letter-card-game/) | Medium | python3 |
+| 45 | [Unique 3-Digit Even Numbers](unique-3-digit-even-numbers/) | Easy | python3 |
+| 46 | [Valid Sudoku](valid-sudoku/) | Medium | python3 |
+| 47 | [Word Break](word-break/) | Medium | python3 |
+| 48 | [Word Ladder](word-ladder/) | Hard | python3 |
 
 ## Heap (Priority Queue)
 
@@ -1147,12 +1149,13 @@ _Auto-generated. Do not edit by hand — it will be overwritten on the next sync
 | 50 | [Smallest Subsequence of Distinct Characters](smallest-subsequence-of-distinct-characters/) | Medium | python3 |
 | 51 | [Subsequence After One Replacement](subsequence-after-one-replacement/) | Medium | python3 |
 | 52 | [Time Based Key-Value Store](time-based-key-value-store/) | Medium | python3 |
-| 53 | [Two-Letter Card Game](two-letter-card-game/) | Medium | python3 |
-| 54 | [Valid Parentheses](valid-parentheses/) | Easy | python3 |
-| 55 | [Valid Parenthesis String](valid-parenthesis-string/) | Medium | python3 |
-| 56 | [Word Break](word-break/) | Medium | python3 |
-| 57 | [Word Ladder](word-ladder/) | Hard | python3 |
-| 58 | [Word Search](word-search/) | Medium | python3 |
+| 53 | [Total Appeal of A String](total-appeal-of-a-string/) | Hard | python3 |
+| 54 | [Two-Letter Card Game](two-letter-card-game/) | Medium | python3 |
+| 55 | [Valid Parentheses](valid-parentheses/) | Easy | python3 |
+| 56 | [Valid Parenthesis String](valid-parenthesis-string/) | Medium | python3 |
+| 57 | [Word Break](word-break/) | Medium | python3 |
+| 58 | [Word Ladder](word-ladder/) | Hard | python3 |
+| 59 | [Word Search](word-search/) | Medium | python3 |
 
 ## String Matching
 
