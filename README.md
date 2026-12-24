@@ -1,6 +1,6 @@
 # Solutions
 
-**Total solved:** 276 &nbsp;|&nbsp; 🟢 Easy: 71 &nbsp;|&nbsp; 🟡 Medium: 151 &nbsp;|&nbsp; 🔴 Hard: 54
+**Total solved:** 277 &nbsp;|&nbsp; 🟢 Easy: 71 &nbsp;|&nbsp; 🟡 Medium: 152 &nbsp;|&nbsp; 🔴 Hard: 54
 
 _Auto-generated. Do not edit by hand — it will be overwritten on the next sync._
 
@@ -302,6 +302,12 @@ _Auto-generated. Do not edit by hand — it will be overwritten on the next sync
 | 10 | [Score of Parentheses](score-of-parentheses/) | Medium | python3 |
 | 11 | [Valid Parentheses](valid-parentheses/) | Easy | python3 |
 | 12 | [Valid Parenthesis String](valid-parenthesis-string/) | Medium | python3 |
+
+## Brainteaser
+
+| # | My Solution | Difficulty | Language |
+|---|---|---|---|
+| 1 | [Bulb Switcher](bulb-switcher/) | Medium | python3 |
 
 ## Breadth-First Search
 
@@ -751,46 +757,47 @@ _Auto-generated. Do not edit by hand — it will be overwritten on the next sync
 | # | My Solution | Difficulty | Language |
 |---|---|---|---|
 | 1 | [Arranging Coins](arranging-coins/) | Easy | python3 |
-| 2 | [Circle and Rectangle Overlapping](circle-and-rectangle-overlapping/) | Medium | python3 |
-| 3 | [Closest Prime Numbers in Range](closest-prime-numbers-in-range/) | Medium | python3 |
-| 4 | [Construct Uniform Parity Array I](construct-uniform-parity-array-i/) | Easy | python3 |
-| 5 | [Construct Uniform Parity Array II](construct-uniform-parity-array-ii/) | Medium | python3 |
-| 6 | [Count Commas in Range](count-commas-in-range/) | Easy | python3 |
-| 7 | [Count Commas in Range II](count-commas-in-range-ii/) | Medium | python3 |
-| 8 | [Count Days Spent Together](count-days-spent-together/) | Easy | python3 |
-| 9 | [Divide Two Integers](divide-two-integers/) | Medium | python3 |
-| 10 | [Factorial Trailing Zeroes](factorial-trailing-zeroes/) | Medium | python3 |
-| 11 | [Find X Value of Array I](find-x-value-of-array-i/) | Medium | python3 |
-| 12 | [Find X Value of Array II](find-x-value-of-array-ii/) | Hard | python3 |
-| 13 | [Gray Code](gray-code/) | Medium | python3 |
-| 14 | [Largest Triangle Area](largest-triangle-area/) | Easy | python3 |
-| 15 | [Max Points on a Line](max-points-on-a-line/) | Hard | python3 |
-| 16 | [Maximize Sum of Squares of Digits](maximize-sum-of-squares-of-digits/) | Medium | python3 |
-| 17 | [Maximum Product of Three Elements After One Replacement](maximum-product-of-three-elements-after-one-replacement/) | Medium | python3 |
-| 18 | [Maximum Subarray With Equal Products](maximum-subarray-with-equal-products/) | Easy | python3 |
-| 19 | [Minimum Cost to Acquire Required Items](minimum-cost-to-acquire-required-items/) | Medium | python3 |
-| 20 | [Minimum Moves to Equal Array Elements](minimum-moves-to-equal-array-elements/) | Medium | python3 |
-| 21 | [Minimum Moves to Equal Array Elements II](minimum-moves-to-equal-array-elements-ii/) | Medium | python3 |
-| 22 | [Minimum Moves to Equal Array Elements III](minimum-moves-to-equal-array-elements-iii/) | Easy | python3 |
-| 23 | [Minimum Operations to Make Elements Within K Subarrays Equal](minimum-operations-to-make-elements-within-k-subarrays-equal/) | Hard | python3 |
-| 24 | [Mirror Reflection](mirror-reflection/) | Medium | python3 |
-| 25 | [Number of Sets of K Non-Overlapping Line Segments](number-of-sets-of-k-non-overlapping-line-segments/) | Medium | python3 |
-| 26 | [Number of Sub-arrays With Odd Sum](number-of-sub-arrays-with-odd-sum/) | Medium | python3 |
-| 27 | [Number of Ways to Reorder Array to Get Same BST](number-of-ways-to-reorder-array-to-get-same-bst/) | Hard | python3 |
-| 28 | [Perfect Squares](perfect-squares/) | Medium | python3 |
-| 29 | [Product of the Last K Numbers](product-of-the-last-k-numbers/) | Medium | python3 |
-| 30 | [Projection Area of 3D Shapes](projection-area-of-3d-shapes/) | Easy | python3 |
-| 31 | [Random Pick with Weight](random-pick-with-weight/) | Medium | python3 |
-| 32 | [Rectangle Area](rectangle-area/) | Medium | python3 |
-| 33 | [Rectangle Overlap](rectangle-overlap/) | Easy | python3 |
-| 34 | [Roman to Integer](roman-to-integer/) | Easy | python3 |
-| 35 | [Rotate Array](rotate-array/) | Medium | python3 |
-| 36 | [Smallest Index With Digit Sum Equal to Index](smallest-index-with-digit-sum-equal-to-index/) | Easy | python3 |
-| 37 | [Stone Removal Game](stone-removal-game/) | Easy | python3 |
-| 38 | [Sum of Sortable Integers](sum-of-sortable-integers/) | Hard | python3 |
-| 39 | [Ugly Number III](ugly-number-iii/) | Medium | python3 |
-| 40 | [Unique Binary Search Trees](unique-binary-search-trees/) | Medium | python3 |
-| 41 | [Valid Perfect Square](valid-perfect-square/) | Easy | python3 |
+| 2 | [Bulb Switcher](bulb-switcher/) | Medium | python3 |
+| 3 | [Circle and Rectangle Overlapping](circle-and-rectangle-overlapping/) | Medium | python3 |
+| 4 | [Closest Prime Numbers in Range](closest-prime-numbers-in-range/) | Medium | python3 |
+| 5 | [Construct Uniform Parity Array I](construct-uniform-parity-array-i/) | Easy | python3 |
+| 6 | [Construct Uniform Parity Array II](construct-uniform-parity-array-ii/) | Medium | python3 |
+| 7 | [Count Commas in Range](count-commas-in-range/) | Easy | python3 |
+| 8 | [Count Commas in Range II](count-commas-in-range-ii/) | Medium | python3 |
+| 9 | [Count Days Spent Together](count-days-spent-together/) | Easy | python3 |
+| 10 | [Divide Two Integers](divide-two-integers/) | Medium | python3 |
+| 11 | [Factorial Trailing Zeroes](factorial-trailing-zeroes/) | Medium | python3 |
+| 12 | [Find X Value of Array I](find-x-value-of-array-i/) | Medium | python3 |
+| 13 | [Find X Value of Array II](find-x-value-of-array-ii/) | Hard | python3 |
+| 14 | [Gray Code](gray-code/) | Medium | python3 |
+| 15 | [Largest Triangle Area](largest-triangle-area/) | Easy | python3 |
+| 16 | [Max Points on a Line](max-points-on-a-line/) | Hard | python3 |
+| 17 | [Maximize Sum of Squares of Digits](maximize-sum-of-squares-of-digits/) | Medium | python3 |
+| 18 | [Maximum Product of Three Elements After One Replacement](maximum-product-of-three-elements-after-one-replacement/) | Medium | python3 |
+| 19 | [Maximum Subarray With Equal Products](maximum-subarray-with-equal-products/) | Easy | python3 |
+| 20 | [Minimum Cost to Acquire Required Items](minimum-cost-to-acquire-required-items/) | Medium | python3 |
+| 21 | [Minimum Moves to Equal Array Elements](minimum-moves-to-equal-array-elements/) | Medium | python3 |
+| 22 | [Minimum Moves to Equal Array Elements II](minimum-moves-to-equal-array-elements-ii/) | Medium | python3 |
+| 23 | [Minimum Moves to Equal Array Elements III](minimum-moves-to-equal-array-elements-iii/) | Easy | python3 |
+| 24 | [Minimum Operations to Make Elements Within K Subarrays Equal](minimum-operations-to-make-elements-within-k-subarrays-equal/) | Hard | python3 |
+| 25 | [Mirror Reflection](mirror-reflection/) | Medium | python3 |
+| 26 | [Number of Sets of K Non-Overlapping Line Segments](number-of-sets-of-k-non-overlapping-line-segments/) | Medium | python3 |
+| 27 | [Number of Sub-arrays With Odd Sum](number-of-sub-arrays-with-odd-sum/) | Medium | python3 |
+| 28 | [Number of Ways to Reorder Array to Get Same BST](number-of-ways-to-reorder-array-to-get-same-bst/) | Hard | python3 |
+| 29 | [Perfect Squares](perfect-squares/) | Medium | python3 |
+| 30 | [Product of the Last K Numbers](product-of-the-last-k-numbers/) | Medium | python3 |
+| 31 | [Projection Area of 3D Shapes](projection-area-of-3d-shapes/) | Easy | python3 |
+| 32 | [Random Pick with Weight](random-pick-with-weight/) | Medium | python3 |
+| 33 | [Rectangle Area](rectangle-area/) | Medium | python3 |
+| 34 | [Rectangle Overlap](rectangle-overlap/) | Easy | python3 |
+| 35 | [Roman to Integer](roman-to-integer/) | Easy | python3 |
+| 36 | [Rotate Array](rotate-array/) | Medium | python3 |
+| 37 | [Smallest Index With Digit Sum Equal to Index](smallest-index-with-digit-sum-equal-to-index/) | Easy | python3 |
+| 38 | [Stone Removal Game](stone-removal-game/) | Easy | python3 |
+| 39 | [Sum of Sortable Integers](sum-of-sortable-integers/) | Hard | python3 |
+| 40 | [Ugly Number III](ugly-number-iii/) | Medium | python3 |
+| 41 | [Unique Binary Search Trees](unique-binary-search-trees/) | Medium | python3 |
+| 42 | [Valid Perfect Square](valid-perfect-square/) | Easy | python3 |
 
 ## Matrix
 
