@@ -3611,5 +3611,17 @@
       "String",
       "Dynamic Programming"
     ]
+  },
+  {
+    "slug": "bulb-switcher",
+    "title": "Bulb Switcher",
+    "difficulty": "Medium",
+    "language": "python3",
+    "path": "bulb-switcher/",
+    "url": "https://leetcode.com/problems/bulb-switcher/",
+    "topics": [
+      "Math",
+      "Brainteaser"
+    ]
   }
 ]
