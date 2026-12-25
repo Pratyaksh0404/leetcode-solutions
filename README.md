@@ -1,6 +1,6 @@
 # Solutions
 
-**Total solved:** 277 &nbsp;|&nbsp; 🟢 Easy: 71 &nbsp;|&nbsp; 🟡 Medium: 152 &nbsp;|&nbsp; 🔴 Hard: 54
+**Total solved:** 278 &nbsp;|&nbsp; 🟢 Easy: 71 &nbsp;|&nbsp; 🟡 Medium: 153 &nbsp;|&nbsp; 🔴 Hard: 54
 
 _Auto-generated. Do not edit by hand — it will be overwritten on the next sync._
 
@@ -269,16 +269,17 @@ _Auto-generated. Do not edit by hand — it will be overwritten on the next sync
 | # | My Solution | Difficulty | Language |
 |---|---|---|---|
 | 1 | [Apply Operations on Array to Maximize Sum of Squares](apply-operations-on-array-to-maximize-sum-of-squares/) | Hard | python3 |
-| 2 | [Divide Two Integers](divide-two-integers/) | Medium | python3 |
-| 3 | [Find the Duplicate Number](find-the-duplicate-number/) | Medium | python3 |
-| 4 | [Gray Code](gray-code/) | Medium | python3 |
-| 5 | [Hamming Distance](hamming-distance/) | Easy | python3 |
-| 6 | [Lexicographically Largest Power Array](lexicographically-largest-power-array/) | Hard | python3 |
-| 7 | [Maximum K to Sort a Permutation](maximum-k-to-sort-a-permutation/) | Medium | python3 |
-| 8 | [Minimum Moves to Clean the Classroom](minimum-moves-to-clean-the-classroom/) | Medium | python3 |
-| 9 | [Minimum XOR Path in a Grid](minimum-xor-path-in-a-grid/) | Medium | python3 |
-| 10 | [Palindromic Path Queries in a Tree](palindromic-path-queries-in-a-tree/) | Hard | python3 |
-| 11 | [Subsets](subsets/) | Medium | python3 |
+| 2 | [Bulb Switcher II](bulb-switcher-ii/) | Medium | python3 |
+| 3 | [Divide Two Integers](divide-two-integers/) | Medium | python3 |
+| 4 | [Find the Duplicate Number](find-the-duplicate-number/) | Medium | python3 |
+| 5 | [Gray Code](gray-code/) | Medium | python3 |
+| 6 | [Hamming Distance](hamming-distance/) | Easy | python3 |
+| 7 | [Lexicographically Largest Power Array](lexicographically-largest-power-array/) | Hard | python3 |
+| 8 | [Maximum K to Sort a Permutation](maximum-k-to-sort-a-permutation/) | Medium | python3 |
+| 9 | [Minimum Moves to Clean the Classroom](minimum-moves-to-clean-the-classroom/) | Medium | python3 |
+| 10 | [Minimum XOR Path in a Grid](minimum-xor-path-in-a-grid/) | Medium | python3 |
+| 11 | [Palindromic Path Queries in a Tree](palindromic-path-queries-in-a-tree/) | Hard | python3 |
+| 12 | [Subsets](subsets/) | Medium | python3 |
 
 ## Boyer–Moore Majority Vote Algorithm
 
@@ -315,21 +316,22 @@ _Auto-generated. Do not edit by hand — it will be overwritten on the next sync
 |---|---|---|---|
 | 1 | [Binary Tree Level Order Traversal](binary-tree-level-order-traversal/) | Medium | python3 |
 | 2 | [Brace Expansion II](brace-expansion-ii/) | Hard | python3 |
-| 3 | [Coin Change](coin-change/) | Medium | python3 |
-| 4 | [Count Islands With Total Value Divisible by K](count-islands-with-total-value-divisible-by-k/) | Medium | python3 |
-| 5 | [Count Servers that Communicate](count-servers-that-communicate/) | Medium | python3 |
-| 6 | [Course Schedule](course-schedule/) | Medium | python3 |
-| 7 | [Find All Groups of Farmland](find-all-groups-of-farmland/) | Medium | python3 |
-| 8 | [Invert Binary Tree](invert-binary-tree/) | Easy | python3 |
-| 9 | [Minimum Moves to Clean the Classroom](minimum-moves-to-clean-the-classroom/) | Medium | python3 |
-| 10 | [Number of Closed Islands](number-of-closed-islands/) | Medium | python3 |
-| 11 | [Number of Islands](number-of-islands/) | Medium | python3 |
-| 12 | [Perfect Squares](perfect-squares/) | Medium | python3 |
-| 13 | [Remove Invalid Parentheses](remove-invalid-parentheses/) | Hard | python3 |
-| 14 | [Rotting Oranges](rotting-oranges/) | Medium | python3 |
-| 15 | [Smallest String With Swaps](smallest-string-with-swaps/) | Medium | python3 |
-| 16 | [Sort Items by Groups Respecting Dependencies](sort-items-by-groups-respecting-dependencies/) | Hard | python3 |
-| 17 | [Word Ladder](word-ladder/) | Hard | python3 |
+| 3 | [Bulb Switcher II](bulb-switcher-ii/) | Medium | python3 |
+| 4 | [Coin Change](coin-change/) | Medium | python3 |
+| 5 | [Count Islands With Total Value Divisible by K](count-islands-with-total-value-divisible-by-k/) | Medium | python3 |
+| 6 | [Count Servers that Communicate](count-servers-that-communicate/) | Medium | python3 |
+| 7 | [Course Schedule](course-schedule/) | Medium | python3 |
+| 8 | [Find All Groups of Farmland](find-all-groups-of-farmland/) | Medium | python3 |
+| 9 | [Invert Binary Tree](invert-binary-tree/) | Easy | python3 |
+| 10 | [Minimum Moves to Clean the Classroom](minimum-moves-to-clean-the-classroom/) | Medium | python3 |
+| 11 | [Number of Closed Islands](number-of-closed-islands/) | Medium | python3 |
+| 12 | [Number of Islands](number-of-islands/) | Medium | python3 |
+| 13 | [Perfect Squares](perfect-squares/) | Medium | python3 |
+| 14 | [Remove Invalid Parentheses](remove-invalid-parentheses/) | Hard | python3 |
+| 15 | [Rotting Oranges](rotting-oranges/) | Medium | python3 |
+| 16 | [Smallest String With Swaps](smallest-string-with-swaps/) | Medium | python3 |
+| 17 | [Sort Items by Groups Respecting Dependencies](sort-items-by-groups-respecting-dependencies/) | Hard | python3 |
+| 18 | [Word Ladder](word-ladder/) | Hard | python3 |
 
 ## Brute-Force Search
 
@@ -397,24 +399,25 @@ _Auto-generated. Do not edit by hand — it will be overwritten on the next sync
 | # | My Solution | Difficulty | Language |
 |---|---|---|---|
 | 1 | [Binary Tree Maximum Path Sum](binary-tree-maximum-path-sum/) | Hard | python3 |
-| 2 | [Count Islands With Total Value Divisible by K](count-islands-with-total-value-divisible-by-k/) | Medium | python3 |
-| 3 | [Count Nodes Equal to Average of Subtree](count-nodes-equal-to-average-of-subtree/) | Medium | python3 |
-| 4 | [Count Servers that Communicate](count-servers-that-communicate/) | Medium | python3 |
-| 5 | [Course Schedule](course-schedule/) | Medium | python3 |
-| 6 | [Diameter of Binary Tree](diameter-of-binary-tree/) | Easy | python3 |
-| 7 | [Find All Groups of Farmland](find-all-groups-of-farmland/) | Medium | python3 |
-| 8 | [Find Subtree Sizes After Changes](find-subtree-sizes-after-changes/) | Medium | python3 |
-| 9 | [Flatten Binary Tree to Linked List](flatten-binary-tree-to-linked-list/) | Medium | python3 |
-| 10 | [Invert Binary Tree](invert-binary-tree/) | Easy | python3 |
-| 11 | [Kth Smallest Element in a BST](kth-smallest-element-in-a-bst/) | Medium | python3 |
-| 12 | [Number of Closed Islands](number-of-closed-islands/) | Medium | python3 |
-| 13 | [Number of Islands](number-of-islands/) | Medium | python3 |
-| 14 | [Palindromic Path Queries in a Tree](palindromic-path-queries-in-a-tree/) | Hard | python3 |
-| 15 | [Smallest String With Swaps](smallest-string-with-swaps/) | Medium | python3 |
-| 16 | [Sort Items by Groups Respecting Dependencies](sort-items-by-groups-respecting-dependencies/) | Hard | python3 |
-| 17 | [Valid Arrangement of Pairs](valid-arrangement-of-pairs/) | Hard | python3 |
-| 18 | [Validate Binary Search Tree](validate-binary-search-tree/) | Medium | python3 |
-| 19 | [Word Search](word-search/) | Medium | python3 |
+| 2 | [Bulb Switcher II](bulb-switcher-ii/) | Medium | python3 |
+| 3 | [Count Islands With Total Value Divisible by K](count-islands-with-total-value-divisible-by-k/) | Medium | python3 |
+| 4 | [Count Nodes Equal to Average of Subtree](count-nodes-equal-to-average-of-subtree/) | Medium | python3 |
+| 5 | [Count Servers that Communicate](count-servers-that-communicate/) | Medium | python3 |
+| 6 | [Course Schedule](course-schedule/) | Medium | python3 |
+| 7 | [Diameter of Binary Tree](diameter-of-binary-tree/) | Easy | python3 |
+| 8 | [Find All Groups of Farmland](find-all-groups-of-farmland/) | Medium | python3 |
+| 9 | [Find Subtree Sizes After Changes](find-subtree-sizes-after-changes/) | Medium | python3 |
+| 10 | [Flatten Binary Tree to Linked List](flatten-binary-tree-to-linked-list/) | Medium | python3 |
+| 11 | [Invert Binary Tree](invert-binary-tree/) | Easy | python3 |
+| 12 | [Kth Smallest Element in a BST](kth-smallest-element-in-a-bst/) | Medium | python3 |
+| 13 | [Number of Closed Islands](number-of-closed-islands/) | Medium | python3 |
+| 14 | [Number of Islands](number-of-islands/) | Medium | python3 |
+| 15 | [Palindromic Path Queries in a Tree](palindromic-path-queries-in-a-tree/) | Hard | python3 |
+| 16 | [Smallest String With Swaps](smallest-string-with-swaps/) | Medium | python3 |
+| 17 | [Sort Items by Groups Respecting Dependencies](sort-items-by-groups-respecting-dependencies/) | Hard | python3 |
+| 18 | [Valid Arrangement of Pairs](valid-arrangement-of-pairs/) | Hard | python3 |
+| 19 | [Validate Binary Search Tree](validate-binary-search-tree/) | Medium | python3 |
+| 20 | [Word Search](word-search/) | Medium | python3 |
 
 ## Design
 
@@ -758,46 +761,47 @@ _Auto-generated. Do not edit by hand — it will be overwritten on the next sync
 |---|---|---|---|
 | 1 | [Arranging Coins](arranging-coins/) | Easy | python3 |
 | 2 | [Bulb Switcher](bulb-switcher/) | Medium | python3 |
-| 3 | [Circle and Rectangle Overlapping](circle-and-rectangle-overlapping/) | Medium | python3 |
-| 4 | [Closest Prime Numbers in Range](closest-prime-numbers-in-range/) | Medium | python3 |
-| 5 | [Construct Uniform Parity Array I](construct-uniform-parity-array-i/) | Easy | python3 |
-| 6 | [Construct Uniform Parity Array II](construct-uniform-parity-array-ii/) | Medium | python3 |
-| 7 | [Count Commas in Range](count-commas-in-range/) | Easy | python3 |
-| 8 | [Count Commas in Range II](count-commas-in-range-ii/) | Medium | python3 |
-| 9 | [Count Days Spent Together](count-days-spent-together/) | Easy | python3 |
-| 10 | [Divide Two Integers](divide-two-integers/) | Medium | python3 |
-| 11 | [Factorial Trailing Zeroes](factorial-trailing-zeroes/) | Medium | python3 |
-| 12 | [Find X Value of Array I](find-x-value-of-array-i/) | Medium | python3 |
-| 13 | [Find X Value of Array II](find-x-value-of-array-ii/) | Hard | python3 |
-| 14 | [Gray Code](gray-code/) | Medium | python3 |
-| 15 | [Largest Triangle Area](largest-triangle-area/) | Easy | python3 |
-| 16 | [Max Points on a Line](max-points-on-a-line/) | Hard | python3 |
-| 17 | [Maximize Sum of Squares of Digits](maximize-sum-of-squares-of-digits/) | Medium | python3 |
-| 18 | [Maximum Product of Three Elements After One Replacement](maximum-product-of-three-elements-after-one-replacement/) | Medium | python3 |
-| 19 | [Maximum Subarray With Equal Products](maximum-subarray-with-equal-products/) | Easy | python3 |
-| 20 | [Minimum Cost to Acquire Required Items](minimum-cost-to-acquire-required-items/) | Medium | python3 |
-| 21 | [Minimum Moves to Equal Array Elements](minimum-moves-to-equal-array-elements/) | Medium | python3 |
-| 22 | [Minimum Moves to Equal Array Elements II](minimum-moves-to-equal-array-elements-ii/) | Medium | python3 |
-| 23 | [Minimum Moves to Equal Array Elements III](minimum-moves-to-equal-array-elements-iii/) | Easy | python3 |
-| 24 | [Minimum Operations to Make Elements Within K Subarrays Equal](minimum-operations-to-make-elements-within-k-subarrays-equal/) | Hard | python3 |
-| 25 | [Mirror Reflection](mirror-reflection/) | Medium | python3 |
-| 26 | [Number of Sets of K Non-Overlapping Line Segments](number-of-sets-of-k-non-overlapping-line-segments/) | Medium | python3 |
-| 27 | [Number of Sub-arrays With Odd Sum](number-of-sub-arrays-with-odd-sum/) | Medium | python3 |
-| 28 | [Number of Ways to Reorder Array to Get Same BST](number-of-ways-to-reorder-array-to-get-same-bst/) | Hard | python3 |
-| 29 | [Perfect Squares](perfect-squares/) | Medium | python3 |
-| 30 | [Product of the Last K Numbers](product-of-the-last-k-numbers/) | Medium | python3 |
-| 31 | [Projection Area of 3D Shapes](projection-area-of-3d-shapes/) | Easy | python3 |
-| 32 | [Random Pick with Weight](random-pick-with-weight/) | Medium | python3 |
-| 33 | [Rectangle Area](rectangle-area/) | Medium | python3 |
-| 34 | [Rectangle Overlap](rectangle-overlap/) | Easy | python3 |
-| 35 | [Roman to Integer](roman-to-integer/) | Easy | python3 |
-| 36 | [Rotate Array](rotate-array/) | Medium | python3 |
-| 37 | [Smallest Index With Digit Sum Equal to Index](smallest-index-with-digit-sum-equal-to-index/) | Easy | python3 |
-| 38 | [Stone Removal Game](stone-removal-game/) | Easy | python3 |
-| 39 | [Sum of Sortable Integers](sum-of-sortable-integers/) | Hard | python3 |
-| 40 | [Ugly Number III](ugly-number-iii/) | Medium | python3 |
-| 41 | [Unique Binary Search Trees](unique-binary-search-trees/) | Medium | python3 |
-| 42 | [Valid Perfect Square](valid-perfect-square/) | Easy | python3 |
+| 3 | [Bulb Switcher II](bulb-switcher-ii/) | Medium | python3 |
+| 4 | [Circle and Rectangle Overlapping](circle-and-rectangle-overlapping/) | Medium | python3 |
+| 5 | [Closest Prime Numbers in Range](closest-prime-numbers-in-range/) | Medium | python3 |
+| 6 | [Construct Uniform Parity Array I](construct-uniform-parity-array-i/) | Easy | python3 |
+| 7 | [Construct Uniform Parity Array II](construct-uniform-parity-array-ii/) | Medium | python3 |
+| 8 | [Count Commas in Range](count-commas-in-range/) | Easy | python3 |
+| 9 | [Count Commas in Range II](count-commas-in-range-ii/) | Medium | python3 |
+| 10 | [Count Days Spent Together](count-days-spent-together/) | Easy | python3 |
+| 11 | [Divide Two Integers](divide-two-integers/) | Medium | python3 |
+| 12 | [Factorial Trailing Zeroes](factorial-trailing-zeroes/) | Medium | python3 |
+| 13 | [Find X Value of Array I](find-x-value-of-array-i/) | Medium | python3 |
+| 14 | [Find X Value of Array II](find-x-value-of-array-ii/) | Hard | python3 |
+| 15 | [Gray Code](gray-code/) | Medium | python3 |
+| 16 | [Largest Triangle Area](largest-triangle-area/) | Easy | python3 |
+| 17 | [Max Points on a Line](max-points-on-a-line/) | Hard | python3 |
+| 18 | [Maximize Sum of Squares of Digits](maximize-sum-of-squares-of-digits/) | Medium | python3 |
+| 19 | [Maximum Product of Three Elements After One Replacement](maximum-product-of-three-elements-after-one-replacement/) | Medium | python3 |
+| 20 | [Maximum Subarray With Equal Products](maximum-subarray-with-equal-products/) | Easy | python3 |
+| 21 | [Minimum Cost to Acquire Required Items](minimum-cost-to-acquire-required-items/) | Medium | python3 |
+| 22 | [Minimum Moves to Equal Array Elements](minimum-moves-to-equal-array-elements/) | Medium | python3 |
+| 23 | [Minimum Moves to Equal Array Elements II](minimum-moves-to-equal-array-elements-ii/) | Medium | python3 |
+| 24 | [Minimum Moves to Equal Array Elements III](minimum-moves-to-equal-array-elements-iii/) | Easy | python3 |
+| 25 | [Minimum Operations to Make Elements Within K Subarrays Equal](minimum-operations-to-make-elements-within-k-subarrays-equal/) | Hard | python3 |
+| 26 | [Mirror Reflection](mirror-reflection/) | Medium | python3 |
+| 27 | [Number of Sets of K Non-Overlapping Line Segments](number-of-sets-of-k-non-overlapping-line-segments/) | Medium | python3 |
+| 28 | [Number of Sub-arrays With Odd Sum](number-of-sub-arrays-with-odd-sum/) | Medium | python3 |
+| 29 | [Number of Ways to Reorder Array to Get Same BST](number-of-ways-to-reorder-array-to-get-same-bst/) | Hard | python3 |
+| 30 | [Perfect Squares](perfect-squares/) | Medium | python3 |
+| 31 | [Product of the Last K Numbers](product-of-the-last-k-numbers/) | Medium | python3 |
+| 32 | [Projection Area of 3D Shapes](projection-area-of-3d-shapes/) | Easy | python3 |
+| 33 | [Random Pick with Weight](random-pick-with-weight/) | Medium | python3 |
+| 34 | [Rectangle Area](rectangle-area/) | Medium | python3 |
+| 35 | [Rectangle Overlap](rectangle-overlap/) | Easy | python3 |
+| 36 | [Roman to Integer](roman-to-integer/) | Easy | python3 |
+| 37 | [Rotate Array](rotate-array/) | Medium | python3 |
+| 38 | [Smallest Index With Digit Sum Equal to Index](smallest-index-with-digit-sum-equal-to-index/) | Easy | python3 |
+| 39 | [Stone Removal Game](stone-removal-game/) | Easy | python3 |
+| 40 | [Sum of Sortable Integers](sum-of-sortable-integers/) | Hard | python3 |
+| 41 | [Ugly Number III](ugly-number-iii/) | Medium | python3 |
+| 42 | [Unique Binary Search Trees](unique-binary-search-trees/) | Medium | python3 |
+| 43 | [Valid Perfect Square](valid-perfect-square/) | Easy | python3 |
 
 ## Matrix
 
