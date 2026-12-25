@@ -3623,5 +3623,19 @@
       "Math",
       "Brainteaser"
     ]
+  },
+  {
+    "slug": "bulb-switcher-ii",
+    "title": "Bulb Switcher II",
+    "difficulty": "Medium",
+    "language": "python3",
+    "path": "bulb-switcher-ii/",
+    "url": "https://leetcode.com/problems/bulb-switcher-ii/",
+    "topics": [
+      "Math",
+      "Bit Manipulation",
+      "Depth-First Search",
+      "Breadth-First Search"
+    ]
   }
 ]
