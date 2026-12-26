@@ -1,6 +1,6 @@
 # Solutions
 
-**Total solved:** 278 &nbsp;|&nbsp; 🟢 Easy: 71 &nbsp;|&nbsp; 🟡 Medium: 153 &nbsp;|&nbsp; 🔴 Hard: 54
+**Total solved:** 279 &nbsp;|&nbsp; 🟢 Easy: 72 &nbsp;|&nbsp; 🟡 Medium: 153 &nbsp;|&nbsp; 🔴 Hard: 54
 
 _Auto-generated. Do not edit by hand — it will be overwritten on the next sync._
 
@@ -151,15 +151,16 @@ _Auto-generated. Do not edit by hand — it will be overwritten on the next sync
 | 135 | [Sum of Squares of Special Elements ](sum-of-squares-of-special-elements/) | Easy | python3 |
 | 136 | [Sum of Subarray Ranges](sum-of-subarray-ranges/) | Medium | python3 |
 | 137 | [Time Needed to Buy Tickets](time-needed-to-buy-tickets/) | Easy | python3 |
-| 138 | [Trapping Rain Water](trapping-rain-water/) | Hard | python3 |
-| 139 | [Twisted Mirror Path Count](twisted-mirror-path-count/) | Medium | python3 |
-| 140 | [Two-Letter Card Game](two-letter-card-game/) | Medium | python3 |
-| 141 | [Unique 3-Digit Even Numbers](unique-3-digit-even-numbers/) | Easy | python3 |
-| 142 | [Valid Arrangement of Pairs](valid-arrangement-of-pairs/) | Hard | python3 |
-| 143 | [Valid Sudoku](valid-sudoku/) | Medium | python3 |
-| 144 | [Valid Triangle Number](valid-triangle-number/) | Medium | python3 |
-| 145 | [Word Break](word-break/) | Medium | python3 |
-| 146 | [Word Search](word-search/) | Medium | python3 |
+| 138 | [Toggle Light Bulbs](toggle-light-bulbs/) | Easy | python3 |
+| 139 | [Trapping Rain Water](trapping-rain-water/) | Hard | python3 |
+| 140 | [Twisted Mirror Path Count](twisted-mirror-path-count/) | Medium | python3 |
+| 141 | [Two-Letter Card Game](two-letter-card-game/) | Medium | python3 |
+| 142 | [Unique 3-Digit Even Numbers](unique-3-digit-even-numbers/) | Easy | python3 |
+| 143 | [Valid Arrangement of Pairs](valid-arrangement-of-pairs/) | Hard | python3 |
+| 144 | [Valid Sudoku](valid-sudoku/) | Medium | python3 |
+| 145 | [Valid Triangle Number](valid-triangle-number/) | Medium | python3 |
+| 146 | [Word Break](word-break/) | Medium | python3 |
+| 147 | [Word Search](word-search/) | Medium | python3 |
 
 ## Backtracking
 
@@ -674,12 +675,13 @@ _Auto-generated. Do not edit by hand — it will be overwritten on the next sync
 | 40 | [Subarrays Distinct Element Sum of Squares I](subarrays-distinct-element-sum-of-squares-i/) | Easy | python3 |
 | 41 | [Subarrays Distinct Element Sum of Squares II](subarrays-distinct-element-sum-of-squares-ii/) | Hard | python3 |
 | 42 | [Time Based Key-Value Store](time-based-key-value-store/) | Medium | python3 |
-| 43 | [Total Appeal of A String](total-appeal-of-a-string/) | Hard | python3 |
-| 44 | [Two-Letter Card Game](two-letter-card-game/) | Medium | python3 |
-| 45 | [Unique 3-Digit Even Numbers](unique-3-digit-even-numbers/) | Easy | python3 |
-| 46 | [Valid Sudoku](valid-sudoku/) | Medium | python3 |
-| 47 | [Word Break](word-break/) | Medium | python3 |
-| 48 | [Word Ladder](word-ladder/) | Hard | python3 |
+| 43 | [Toggle Light Bulbs](toggle-light-bulbs/) | Easy | python3 |
+| 44 | [Total Appeal of A String](total-appeal-of-a-string/) | Hard | python3 |
+| 45 | [Two-Letter Card Game](two-letter-card-game/) | Medium | python3 |
+| 46 | [Unique 3-Digit Even Numbers](unique-3-digit-even-numbers/) | Easy | python3 |
+| 47 | [Valid Sudoku](valid-sudoku/) | Medium | python3 |
+| 48 | [Word Break](word-break/) | Medium | python3 |
+| 49 | [Word Ladder](word-ladder/) | Hard | python3 |
 
 ## Heap (Priority Queue)
 
@@ -1016,6 +1018,7 @@ _Auto-generated. Do not edit by hand — it will be overwritten on the next sync
 | 9 | [Spiral Matrix II](spiral-matrix-ii/) | Medium | python3 |
 | 10 | [Stone Removal Game](stone-removal-game/) | Easy | python3 |
 | 11 | [Time Needed to Buy Tickets](time-needed-to-buy-tickets/) | Easy | python3 |
+| 12 | [Toggle Light Bulbs](toggle-light-bulbs/) | Easy | python3 |
 
 ## Sliding Window
 
@@ -1073,7 +1076,8 @@ _Auto-generated. Do not edit by hand — it will be overwritten on the next sync
 | 31 | [Sort List](sort-list/) | Medium | python3 |
 | 32 | [Successful Pairs of Spells and Potions](successful-pairs-of-spells-and-potions/) | Medium | python3 |
 | 33 | [Sum of Sortable Integers](sum-of-sortable-integers/) | Hard | python3 |
-| 34 | [Valid Triangle Number](valid-triangle-number/) | Medium | python3 |
+| 34 | [Toggle Light Bulbs](toggle-light-bulbs/) | Easy | python3 |
+| 35 | [Valid Triangle Number](valid-triangle-number/) | Medium | python3 |
 
 ## Stack
 
