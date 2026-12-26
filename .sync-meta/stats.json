@@ -3637,5 +3637,19 @@
       "Depth-First Search",
       "Breadth-First Search"
     ]
+  },
+  {
+    "slug": "toggle-light-bulbs",
+    "title": "Toggle Light Bulbs",
+    "difficulty": "Easy",
+    "language": "python3",
+    "path": "toggle-light-bulbs/",
+    "url": "https://leetcode.com/problems/toggle-light-bulbs/",
+    "topics": [
+      "Array",
+      "Hash Table",
+      "Sorting",
+      "Simulation"
+    ]
   }
 ]
