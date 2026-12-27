@@ -3651,5 +3651,18 @@
       "Sorting",
       "Simulation"
     ]
+  },
+  {
+    "slug": "traffic-signal-color",
+    "title": "Traffic Signal Color",
+    "difficulty": "Easy",
+    "language": "python3",
+    "path": "traffic-signal-color/",
+    "url": "https://leetcode.com/problems/traffic-signal-color/",
+    "topics": [
+      "Math",
+      "String",
+      "Simulation"
+    ]
   }
 ]
