@@ -1,6 +1,6 @@
 # Solutions
 
-**Total solved:** 279 &nbsp;|&nbsp; 🟢 Easy: 72 &nbsp;|&nbsp; 🟡 Medium: 153 &nbsp;|&nbsp; 🔴 Hard: 54
+**Total solved:** 280 &nbsp;|&nbsp; 🟢 Easy: 73 &nbsp;|&nbsp; 🟡 Medium: 153 &nbsp;|&nbsp; 🔴 Hard: 54
 
 _Auto-generated. Do not edit by hand — it will be overwritten on the next sync._
 
@@ -801,9 +801,10 @@ _Auto-generated. Do not edit by hand — it will be overwritten on the next sync
 | 38 | [Smallest Index With Digit Sum Equal to Index](smallest-index-with-digit-sum-equal-to-index/) | Easy | python3 |
 | 39 | [Stone Removal Game](stone-removal-game/) | Easy | python3 |
 | 40 | [Sum of Sortable Integers](sum-of-sortable-integers/) | Hard | python3 |
-| 41 | [Ugly Number III](ugly-number-iii/) | Medium | python3 |
-| 42 | [Unique Binary Search Trees](unique-binary-search-trees/) | Medium | python3 |
-| 43 | [Valid Perfect Square](valid-perfect-square/) | Easy | python3 |
+| 41 | [Traffic Signal Color](traffic-signal-color/) | Easy | python3 |
+| 42 | [Ugly Number III](ugly-number-iii/) | Medium | python3 |
+| 43 | [Unique Binary Search Trees](unique-binary-search-trees/) | Medium | python3 |
+| 44 | [Valid Perfect Square](valid-perfect-square/) | Easy | python3 |
 
 ## Matrix
 
@@ -1019,6 +1020,7 @@ _Auto-generated. Do not edit by hand — it will be overwritten on the next sync
 | 10 | [Stone Removal Game](stone-removal-game/) | Easy | python3 |
 | 11 | [Time Needed to Buy Tickets](time-needed-to-buy-tickets/) | Easy | python3 |
 | 12 | [Toggle Light Bulbs](toggle-light-bulbs/) | Easy | python3 |
+| 13 | [Traffic Signal Color](traffic-signal-color/) | Easy | python3 |
 
 ## Sliding Window
 
@@ -1165,12 +1167,13 @@ _Auto-generated. Do not edit by hand — it will be overwritten on the next sync
 | 51 | [Subsequence After One Replacement](subsequence-after-one-replacement/) | Medium | python3 |
 | 52 | [Time Based Key-Value Store](time-based-key-value-store/) | Medium | python3 |
 | 53 | [Total Appeal of A String](total-appeal-of-a-string/) | Hard | python3 |
-| 54 | [Two-Letter Card Game](two-letter-card-game/) | Medium | python3 |
-| 55 | [Valid Parentheses](valid-parentheses/) | Easy | python3 |
-| 56 | [Valid Parenthesis String](valid-parenthesis-string/) | Medium | python3 |
-| 57 | [Word Break](word-break/) | Medium | python3 |
-| 58 | [Word Ladder](word-ladder/) | Hard | python3 |
-| 59 | [Word Search](word-search/) | Medium | python3 |
+| 54 | [Traffic Signal Color](traffic-signal-color/) | Easy | python3 |
+| 55 | [Two-Letter Card Game](two-letter-card-game/) | Medium | python3 |
+| 56 | [Valid Parentheses](valid-parentheses/) | Easy | python3 |
+| 57 | [Valid Parenthesis String](valid-parenthesis-string/) | Medium | python3 |
+| 58 | [Word Break](word-break/) | Medium | python3 |
+| 59 | [Word Ladder](word-ladder/) | Hard | python3 |
+| 60 | [Word Search](word-search/) | Medium | python3 |
 
 ## String Matching
 
