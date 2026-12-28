@@ -3664,5 +3664,17 @@
       "String",
       "Simulation"
     ]
+  },
+  {
+    "slug": "minimum-lights-to-illuminate-a-road",
+    "title": "Minimum Lights to Illuminate a Road",
+    "difficulty": "Medium",
+    "language": "python3",
+    "path": "minimum-lights-to-illuminate-a-road/",
+    "url": "https://leetcode.com/problems/minimum-lights-to-illuminate-a-road/",
+    "topics": [
+      "Array",
+      "Prefix Sum"
+    ]
   }
 ]
