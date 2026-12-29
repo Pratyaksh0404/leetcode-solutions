@@ -3676,5 +3676,21 @@
       "Array",
       "Prefix Sum"
     ]
+  },
+  {
+    "slug": "maximum-profit-from-valid-topological-order-in-dag",
+    "title": "Maximum Profit from Valid Topological Order in DAG",
+    "difficulty": "Hard",
+    "language": "python3",
+    "path": "maximum-profit-from-valid-topological-order-in-dag/",
+    "url": "https://leetcode.com/problems/maximum-profit-from-valid-topological-order-in-dag/",
+    "topics": [
+      "Array",
+      "Dynamic Programming",
+      "Bit Manipulation",
+      "Graph Theory",
+      "Topological Sort",
+      "Bitmask"
+    ]
   }
 ]
