@@ -3692,5 +3692,19 @@
       "Topological Sort",
       "Bitmask"
     ]
+  },
+  {
+    "slug": "kth-distinct-string-in-an-array",
+    "title": "Kth Distinct String in an Array",
+    "difficulty": "Easy",
+    "language": "python3",
+    "path": "kth-distinct-string-in-an-array/",
+    "url": "https://leetcode.com/problems/kth-distinct-string-in-an-array/",
+    "topics": [
+      "Array",
+      "Hash Table",
+      "String",
+      "Counting"
+    ]
   }
 ]
