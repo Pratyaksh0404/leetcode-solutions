@@ -1,6 +1,6 @@
 # Solutions
 
-**Total solved:** 283 &nbsp;|&nbsp; 🟢 Easy: 74 &nbsp;|&nbsp; 🟡 Medium: 154 &nbsp;|&nbsp; 🔴 Hard: 55
+**Total solved:** 284 &nbsp;|&nbsp; 🟢 Easy: 75 &nbsp;|&nbsp; 🟡 Medium: 154 &nbsp;|&nbsp; 🔴 Hard: 55
 
 _Auto-generated. Do not edit by hand — it will be overwritten on the next sync._
 
@@ -591,11 +591,12 @@ _Auto-generated. Do not edit by hand — it will be overwritten on the next sync
 | # | My Solution | Difficulty | Language |
 |---|---|---|---|
 | 1 | [Course Schedule](course-schedule/) | Medium | python3 |
-| 2 | [Maximum Profit from Valid Topological Order in DAG](maximum-profit-from-valid-topological-order-in-dag/) | Hard | python3 |
-| 3 | [Process Restricted Friend Requests](process-restricted-friend-requests/) | Hard | python3 |
-| 4 | [Shortest Path With At Most K Consecutive Identical Characters](shortest-path-with-at-most-k-consecutive-identical-characters/) | Medium | python3 |
-| 5 | [Sort Items by Groups Respecting Dependencies](sort-items-by-groups-respecting-dependencies/) | Hard | python3 |
-| 6 | [Valid Arrangement of Pairs](valid-arrangement-of-pairs/) | Hard | python3 |
+| 2 | [Find Center of Star Graph](find-center-of-star-graph/) | Easy | python3 |
+| 3 | [Maximum Profit from Valid Topological Order in DAG](maximum-profit-from-valid-topological-order-in-dag/) | Hard | python3 |
+| 4 | [Process Restricted Friend Requests](process-restricted-friend-requests/) | Hard | python3 |
+| 5 | [Shortest Path With At Most K Consecutive Identical Characters](shortest-path-with-at-most-k-consecutive-identical-characters/) | Medium | python3 |
+| 6 | [Sort Items by Groups Respecting Dependencies](sort-items-by-groups-respecting-dependencies/) | Hard | python3 |
+| 7 | [Valid Arrangement of Pairs](valid-arrangement-of-pairs/) | Hard | python3 |
 
 ## Greatest Common Divisor
 
