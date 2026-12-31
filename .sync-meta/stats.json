@@ -3706,5 +3706,16 @@
       "String",
       "Counting"
     ]
+  },
+  {
+    "slug": "find-center-of-star-graph",
+    "title": "Find Center of Star Graph",
+    "difficulty": "Easy",
+    "language": "python3",
+    "path": "find-center-of-star-graph/",
+    "url": "https://leetcode.com/problems/find-center-of-star-graph/",
+    "topics": [
+      "Graph Theory"
+    ]
   }
 ]
