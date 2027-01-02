@@ -1,6 +1,6 @@
 # Solutions
 
-**Total solved:** 284 &nbsp;|&nbsp; 🟢 Easy: 75 &nbsp;|&nbsp; 🟡 Medium: 154 &nbsp;|&nbsp; 🔴 Hard: 55
+**Total solved:** 285 &nbsp;|&nbsp; 🟢 Easy: 76 &nbsp;|&nbsp; 🟡 Medium: 154 &nbsp;|&nbsp; 🔴 Hard: 55
 
 _Auto-generated. Do not edit by hand — it will be overwritten on the next sync._
 
@@ -683,20 +683,21 @@ _Auto-generated. Do not edit by hand — it will be overwritten on the next sync
 | 34 | [Ransom Note](ransom-note/) | Easy | python3 |
 | 35 | [Replace Elements in an Array](replace-elements-in-an-array/) | Medium | python3 |
 | 36 | [Roman to Integer](roman-to-integer/) | Easy | python3 |
-| 37 | [Set Matrix Zeroes](set-matrix-zeroes/) | Medium | python3 |
-| 38 | [Smallest String With Swaps](smallest-string-with-swaps/) | Medium | python3 |
-| 39 | [Smallest Unique Subarray](smallest-unique-subarray/) | Hard | python3 |
-| 40 | [Snapshot Array](snapshot-array/) | Medium | python3 |
-| 41 | [Subarrays Distinct Element Sum of Squares I](subarrays-distinct-element-sum-of-squares-i/) | Easy | python3 |
-| 42 | [Subarrays Distinct Element Sum of Squares II](subarrays-distinct-element-sum-of-squares-ii/) | Hard | python3 |
-| 43 | [Time Based Key-Value Store](time-based-key-value-store/) | Medium | python3 |
-| 44 | [Toggle Light Bulbs](toggle-light-bulbs/) | Easy | python3 |
-| 45 | [Total Appeal of A String](total-appeal-of-a-string/) | Hard | python3 |
-| 46 | [Two-Letter Card Game](two-letter-card-game/) | Medium | python3 |
-| 47 | [Unique 3-Digit Even Numbers](unique-3-digit-even-numbers/) | Easy | python3 |
-| 48 | [Valid Sudoku](valid-sudoku/) | Medium | python3 |
-| 49 | [Word Break](word-break/) | Medium | python3 |
-| 50 | [Word Ladder](word-ladder/) | Hard | python3 |
+| 37 | [Second Largest Digit in a String](second-largest-digit-in-a-string/) | Easy | python3 |
+| 38 | [Set Matrix Zeroes](set-matrix-zeroes/) | Medium | python3 |
+| 39 | [Smallest String With Swaps](smallest-string-with-swaps/) | Medium | python3 |
+| 40 | [Smallest Unique Subarray](smallest-unique-subarray/) | Hard | python3 |
+| 41 | [Snapshot Array](snapshot-array/) | Medium | python3 |
+| 42 | [Subarrays Distinct Element Sum of Squares I](subarrays-distinct-element-sum-of-squares-i/) | Easy | python3 |
+| 43 | [Subarrays Distinct Element Sum of Squares II](subarrays-distinct-element-sum-of-squares-ii/) | Hard | python3 |
+| 44 | [Time Based Key-Value Store](time-based-key-value-store/) | Medium | python3 |
+| 45 | [Toggle Light Bulbs](toggle-light-bulbs/) | Easy | python3 |
+| 46 | [Total Appeal of A String](total-appeal-of-a-string/) | Hard | python3 |
+| 47 | [Two-Letter Card Game](two-letter-card-game/) | Medium | python3 |
+| 48 | [Unique 3-Digit Even Numbers](unique-3-digit-even-numbers/) | Easy | python3 |
+| 49 | [Valid Sudoku](valid-sudoku/) | Medium | python3 |
+| 50 | [Word Break](word-break/) | Medium | python3 |
+| 51 | [Word Ladder](word-ladder/) | Hard | python3 |
 
 ## Heap (Priority Queue)
 
@@ -1176,21 +1177,22 @@ _Auto-generated. Do not edit by hand — it will be overwritten on the next sync
 | 44 | [Reverse Substrings Between Each Pair of Parentheses](reverse-substrings-between-each-pair-of-parentheses/) | Medium | python3 |
 | 45 | [Roman to Integer](roman-to-integer/) | Easy | python3 |
 | 46 | [Score of Parentheses](score-of-parentheses/) | Medium | python3 |
-| 47 | [Shortest and Lexicographically Smallest Beautiful String](shortest-and-lexicographically-smallest-beautiful-string/) | Medium | python3 |
-| 48 | [Shortest Path With At Most K Consecutive Identical Characters](shortest-path-with-at-most-k-consecutive-identical-characters/) | Medium | python3 |
-| 49 | [Simplify Path](simplify-path/) | Medium | python3 |
-| 50 | [Smallest String With Swaps](smallest-string-with-swaps/) | Medium | python3 |
-| 51 | [Smallest Subsequence of Distinct Characters](smallest-subsequence-of-distinct-characters/) | Medium | python3 |
-| 52 | [Subsequence After One Replacement](subsequence-after-one-replacement/) | Medium | python3 |
-| 53 | [Time Based Key-Value Store](time-based-key-value-store/) | Medium | python3 |
-| 54 | [Total Appeal of A String](total-appeal-of-a-string/) | Hard | python3 |
-| 55 | [Traffic Signal Color](traffic-signal-color/) | Easy | python3 |
-| 56 | [Two-Letter Card Game](two-letter-card-game/) | Medium | python3 |
-| 57 | [Valid Parentheses](valid-parentheses/) | Easy | python3 |
-| 58 | [Valid Parenthesis String](valid-parenthesis-string/) | Medium | python3 |
-| 59 | [Word Break](word-break/) | Medium | python3 |
-| 60 | [Word Ladder](word-ladder/) | Hard | python3 |
-| 61 | [Word Search](word-search/) | Medium | python3 |
+| 47 | [Second Largest Digit in a String](second-largest-digit-in-a-string/) | Easy | python3 |
+| 48 | [Shortest and Lexicographically Smallest Beautiful String](shortest-and-lexicographically-smallest-beautiful-string/) | Medium | python3 |
+| 49 | [Shortest Path With At Most K Consecutive Identical Characters](shortest-path-with-at-most-k-consecutive-identical-characters/) | Medium | python3 |
+| 50 | [Simplify Path](simplify-path/) | Medium | python3 |
+| 51 | [Smallest String With Swaps](smallest-string-with-swaps/) | Medium | python3 |
+| 52 | [Smallest Subsequence of Distinct Characters](smallest-subsequence-of-distinct-characters/) | Medium | python3 |
+| 53 | [Subsequence After One Replacement](subsequence-after-one-replacement/) | Medium | python3 |
+| 54 | [Time Based Key-Value Store](time-based-key-value-store/) | Medium | python3 |
+| 55 | [Total Appeal of A String](total-appeal-of-a-string/) | Hard | python3 |
+| 56 | [Traffic Signal Color](traffic-signal-color/) | Easy | python3 |
+| 57 | [Two-Letter Card Game](two-letter-card-game/) | Medium | python3 |
+| 58 | [Valid Parentheses](valid-parentheses/) | Easy | python3 |
+| 59 | [Valid Parenthesis String](valid-parenthesis-string/) | Medium | python3 |
+| 60 | [Word Break](word-break/) | Medium | python3 |
+| 61 | [Word Ladder](word-ladder/) | Hard | python3 |
+| 62 | [Word Search](word-search/) | Medium | python3 |
 
 ## String Matching
 
