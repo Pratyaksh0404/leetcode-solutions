@@ -3717,5 +3717,17 @@
     "topics": [
       "Graph Theory"
     ]
+  },
+  {
+    "slug": "second-largest-digit-in-a-string",
+    "title": "Second Largest Digit in a String",
+    "difficulty": "Easy",
+    "language": "python3",
+    "path": "second-largest-digit-in-a-string/",
+    "url": "https://leetcode.com/problems/second-largest-digit-in-a-string/",
+    "topics": [
+      "Hash Table",
+      "String"
+    ]
   }
 ]
